@@ -1,0 +1,30 @@
+{
+  "task": "S01",
+  "title": "Serial chest X-ray comparison",
+  "role": "radiologist",
+  "mrn": "N931656",
+  "model": "opus",
+  "branch": "gb-opus-s01-285d24",
+  "started": "2026-12-16T02:51:03.784Z",
+  "exit": 0,
+  "seconds": 106,
+  "turns": 61,
+  "cost_usd": 1.0547007999999998,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 19,
+    "mcp__browser__browser_click": 18,
+    "mcp__browser__browser_snapshot": 6,
+    "mcp__browser__browser_type": 4,
+    "mcp__browser__browser_take_screenshot": 10,
+    "mcp__browser__browser_press_key": 1,
+    "mcp__browser__browser_tabs": 1
+  },
+  "tool_calls_total": 60,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 10,
+  "experienced_count": 8,
+  "predicted_count": 2
+}

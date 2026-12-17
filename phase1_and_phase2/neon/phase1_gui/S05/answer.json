@@ -1,0 +1,50 @@
+{
+  "task_id": "S05",
+  "answer": {
+    "task_id": "S05",
+    "patient_mrn": "N931695",
+    "admission_start": "2148-09-10 13:19",
+    "metoprolol_administered": true,
+    "doses_administered_count": 5,
+    "dose_per_administration": "5 mg (recorded in EHR as 5.000000353902578 mg; route not recorded)",
+    "administration_records": [
+      {
+        "when": "2148-09-10 14:56",
+        "dose": "5.000000353902578 mg",
+        "route": null,
+        "status": "completed"
+      },
+      {
+        "when": "2148-09-11",
+        "dose": "5.000000353902578 mg",
+        "route": null,
+        "status": "completed"
+      },
+      {
+        "when": "2148-09-15 09:23",
+        "dose": "5.000000353902578 mg",
+        "route": null,
+        "status": "completed"
+      },
+      {
+        "when": "2148-09-15 13:31",
+        "dose": "5.000000353902578 mg",
+        "route": null,
+        "status": "completed"
+      },
+      {
+        "when": "2148-09-15 19:07",
+        "dose": "5.000000353902578 mg",
+        "route": null,
+        "status": "completed"
+      }
+    ],
+    "last_dose_time": "2148-09-15 19:07",
+    "gui_actions": [
+      "Signed in as Physician on ?branch=gb-neon-s05-ced6fa",
+      "Opened EHR and searched for patient MRN N931695",
+      "Checked MAR (no active orders; current shift only), History -> Medications, History -> Administrations (loaded all 232 records, sorted by Description, inspected Metoprolol rows in Preview), Encounters (verified ACUTE admission start 2148-09-10 13:19 and bed stay through 2148-09-15 21:50), and Medications tab",
+      "Created and signed Progress note (LOINC 11506-3) titled 'Metoprolol Administration Check (Admission 2148-09-10)' in EHR Notes tab (confirmed status: final / signed)"
+    ]
+  }
+}

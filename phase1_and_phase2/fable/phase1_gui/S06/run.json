@@ -1,0 +1,28 @@
+{
+  "task": "S06",
+  "title": "Troponin review",
+  "role": "physician",
+  "mrn": "N931688",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s06-405dda",
+  "started": "2026-12-16T05:05:10.445Z",
+  "exit": 0,
+  "seconds": 110,
+  "turns": 52,
+  "cost_usd": 1.0284582000000002,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 9,
+    "mcp__browser__browser_click": 14,
+    "mcp__browser__browser_type": 4,
+    "mcp__browser__browser_find": 22,
+    "mcp__browser__browser_take_screenshot": 1
+  },
+  "tool_calls_total": 51,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 8,
+  "predicted_count": 3
+}

@@ -1,0 +1,28 @@
+{
+  "task": "S19",
+  "title": "Compare two same-day ECGs",
+  "role": "physician",
+  "mrn": "N931731",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s19-1337fb",
+  "started": "2026-12-16T05:18:13.203Z",
+  "exit": 0,
+  "seconds": 92,
+  "turns": 36,
+  "cost_usd": 0.8874783999999998,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 10,
+    "mcp__browser__browser_click": 12,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_find": 5,
+    "mcp__browser__browser_take_screenshot": 5
+  },
+  "tool_calls_total": 35,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 7,
+  "predicted_count": 4
+}

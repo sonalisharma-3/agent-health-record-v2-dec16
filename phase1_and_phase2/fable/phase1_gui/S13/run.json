@@ -1,0 +1,28 @@
+{
+  "task": "S13",
+  "title": "Insulin and heparin administration review",
+  "role": "pharmacist",
+  "mrn": "N931688",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s13-9399c1",
+  "started": "2026-12-16T05:13:47.385Z",
+  "exit": 0,
+  "seconds": 119,
+  "turns": 49,
+  "cost_usd": 1.4726452,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 16,
+    "mcp__browser__browser_click": 12,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 17,
+    "mcp__browser__browser_take_screenshot": 1
+  },
+  "tool_calls_total": 48,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 14,
+  "experienced_count": 10,
+  "predicted_count": 4
+}

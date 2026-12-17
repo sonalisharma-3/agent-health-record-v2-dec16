@@ -1,0 +1,31 @@
+{
+  "task": "S16",
+  "title": "Review a denied authorization",
+  "role": "billing",
+  "mrn": "N931731",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s16-1e55bd",
+  "started": "2026-12-16T05:15:47.949Z",
+  "exit": 0,
+  "seconds": 131,
+  "turns": 63,
+  "cost_usd": 1.5307956,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 10,
+    "mcp__browser__browser_click": 17,
+    "mcp__browser__browser_find": 12,
+    "mcp__browser__browser_take_screenshot": 11,
+    "mcp__browser__browser_mouse_click_xy": 6,
+    "mcp__browser__browser_mouse_move_xy": 2,
+    "mcp__browser__browser_mouse_wheel": 2,
+    "mcp__browser__browser_type": 1
+  },
+  "tool_calls_total": 62,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 15,
+  "experienced_count": 11,
+  "predicted_count": 4
+}

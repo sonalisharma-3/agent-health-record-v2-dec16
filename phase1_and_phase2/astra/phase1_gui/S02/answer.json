@@ -1,0 +1,12 @@
+{
+  "task_id": "S02",
+  "answer": {
+    "patient": "N931756",
+    "study": "Portable AP chest X-ray, 2019-04-11 07:00",
+    "accession": "CXP09458006",
+    "comparison": "Reviewed the 2019-03-24 portable AP image and its report. The intervening 2019-04-02 chest study was unread.",
+    "impression": "Interval resolution of the right basilar opacity and small right pleural effusion. No acute cardiopulmonary abnormality evident.",
+    "action": "Saved the preliminary report using Save draft.",
+    "confirmation": "Draft saved 23:33"
+  }
+}

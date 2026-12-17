@@ -1,0 +1,27 @@
+{
+  "task": "S09",
+  "title": "Medication administration verification",
+  "role": "nurse",
+  "mrn": "N931656",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s09-908127",
+  "started": "2026-12-16T05:08:15.737Z",
+  "exit": 0,
+  "seconds": 89,
+  "turns": 39,
+  "cost_usd": 1.1526022,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 11,
+    "mcp__browser__browser_click": 12,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_find": 12
+  },
+  "tool_calls_total": 38,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 10,
+  "experienced_count": 8,
+  "predicted_count": 2
+}

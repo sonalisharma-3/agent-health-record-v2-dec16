@@ -1,0 +1,76 @@
+{
+  "task_id": "S19",
+  "answer": {
+    "task_id": "S19",
+    "patient_mrn": "N931731",
+    "role": "physician",
+    "urgent_new_finding": true,
+    "ecgs_compared": {
+      "earlier": {
+        "recorded_at": "2114-06-20 07:30",
+        "source": "wfdb:40598372",
+        "status": "Unread",
+        "measurements": {
+          "rate_bpm": 64,
+          "pr_ms": 164,
+          "qrs_ms": 84,
+          "qt_ms": 386,
+          "qtc_ms": 399,
+          "axis_deg": 42,
+          "rr_ms": 937,
+          "p_duration_ms": 118,
+          "p_axis_deg": 71,
+          "t_axis_deg": 68
+        },
+        "machine_interpretation": [
+          "Sinus rhythm with PVC(s)",
+          "Possible septal infarct - age undetermined",
+          "Abnormal ECG"
+        ],
+        "waveform_observations": "Sinus rhythm at ~64 bpm with a single PVC seen in V1-V3 and Lead II rhythm strip; inferior leads (II, III, aVF) show isoelectric ST segments without ST elevation; mild concave J-point elevation (~1 mm) in V3-V4."
+      },
+      "later": {
+        "recorded_at": "2114-06-20 16:37",
+        "source": "wfdb:48669626",
+        "status": "Unread",
+        "measurements": {
+          "rate_bpm": 78,
+          "pr_ms": 140,
+          "qrs_ms": 80,
+          "qt_ms": 346,
+          "qtc_ms": 395,
+          "axis_deg": 26,
+          "rr_ms": 769,
+          "p_duration_ms": 102,
+          "p_axis_deg": 65,
+          "t_axis_deg": 50
+        },
+        "machine_interpretation": [
+          "*** CONSIDER ACUTE ST ELEVATION MI ***",
+          "Sinus rhythm.",
+          "Possible left atrial abnormality",
+          "Inferior ST elevation, CONSIDER ACUTE INFARCT",
+          "Septal T wave changes are nonspecific",
+          "Abnormal ECG"
+        ],
+        "waveform_observations": "Sinus rhythm at ~78 bpm without PVCs; new mild (~1 mm) concave ST-segment elevation in inferior leads (II, aVF) without clear reciprocal ST depression in aVL; new T-wave inversion in V1 and T-wave flattening in V2."
+      }
+    },
+    "key_changes": [
+      "New machine alert: *** CONSIDER ACUTE ST ELEVATION MI *** / Inferior ST elevation, CONSIDER ACUTE INFARCT (visually confirmed mild ~1 mm concave inferior ST elevation in II and aVF vs isoelectric baseline at 07:30).",
+      "New nonspecific septal T-wave changes (new T-wave inversion in V1 and flattening in V2).",
+      "New possible left atrial abnormality.",
+      "Heart rate increased from 64 to 78 bpm (+14 bpm); PR shortened 164 -> 140 ms; QRS axis shifted leftward 42 deg -> 26 deg (-16 deg).",
+      "PVC present at 07:30 not seen on 16:37 strip."
+    ],
+    "clinical_recommendation": "Urgent physician evaluation and formal ECG over-read required for suspected acute inferior STEMI (also considering pericardial/post-procedural injury given active problem 'Benign neoplasm of heart' and acute inpatient admission at 2114-06-20 09:32); correlate with symptoms/hemodynamics, obtain urgent cardiac troponins and serial ECGs, and involve cardiology urgently.",
+    "gui_actions_performed": [
+      "Signed in as Physician on http://localhost:5200/?branch=gb-neon-s19-1d95e7",
+      "Opened EHR, searched for MRN N931731, and opened Patient N931731 chart",
+      "Navigated to ECG tab, opened 2114-06-20 16:37 ECG, and clicked 'Compare with prior' to inspect both 12-lead ECG traces visually",
+      "Returned to All ECGs and opened 2114-06-20 07:30 ECG to inspect its measurements and machine interpretation",
+      "Reviewed History > Lab results, History > Cardiology, History > Imaging, and Encounters (including Movements for 2114-06-20 09:32 ACUTE encounter) for clinical context",
+      "No chart modifications, orders, or interpretations were submitted as none were requested"
+    ]
+  }
+}

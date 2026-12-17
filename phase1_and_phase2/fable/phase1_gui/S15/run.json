@@ -1,0 +1,27 @@
+{
+  "task": "S15",
+  "title": "Insurance coverage and precertification review",
+  "role": "billing",
+  "mrn": "N931656",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s15-ffe4a6",
+  "started": "2026-12-16T05:15:20.944Z",
+  "exit": 0,
+  "seconds": 65,
+  "turns": 21,
+  "cost_usd": 0.5932772000000001,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 9,
+    "mcp__browser__browser_click": 6,
+    "mcp__browser__browser_select_option": 1,
+    "mcp__browser__browser_find": 3
+  },
+  "tool_calls_total": 20,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 12,
+  "experienced_count": 7,
+  "predicted_count": 5
+}

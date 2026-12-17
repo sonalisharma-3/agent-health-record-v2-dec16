@@ -1,0 +1,49 @@
+{
+  "task_id": "S16",
+  "answer": {
+    "task": "S16",
+    "patient": "N931731",
+    "authorization_id": "AU7411BF04",
+    "service": "INPT-ADMIT",
+    "plan": "Plan 1 (Medicare Advantage)",
+    "status": "Denied",
+    "denial_date": "2026-12-01 02:22",
+    "denial_reason": "No precertification was obtained before the inpatient admission of 2114-06-20",
+    "criteria_not_met": "Precertification obtained before an elective admission (policy: Inpatient admission precertification (SIMULATED policy) v1)",
+    "decided_by": "physician (per denial letter)",
+    "appeal_rights": "Reconsideration by the plan within 65 days of notice; fast appeal (72 h) if health at risk; next level Independent review entity",
+    "chart_findings": {
+      "encounters_2114_06_20": [
+        {
+          "class": "AMB",
+          "start": "2114-06-20 10:15",
+          "status": "finished",
+          "movements": [
+            "Location/f4ed77ed... 2114-06-20 02:41 -> 2114-06-20 09:32",
+            "Location/7fabe959... 2114-06-20 09:32 -> 2114-06-21 13:47",
+            "Location/0c8de059... 2114-06-21 13:47 -> 2114-06-24 16:45"
+          ]
+        },
+        {
+          "class": "ACUTE",
+          "start": "2114-06-20 09:32",
+          "status": "finished",
+          "movements": [
+            "Location/7fabe959... 2114-06-20 09:32 -> 2114-06-21 13:47"
+          ]
+        }
+      ],
+      "interpretation": "Patient was already in the hospital from 02:41 under an outpatient encounter and was moved to inpatient care at 09:32, so the admission was unscheduled, not elective",
+      "stays_tab": "Stay (ACUTE encounter) shown as status 'Outpatient', admitted 2114-06-20 09:32, midnights so far 1, which conflicts with the inpatient admission",
+      "gaps": "Encounter type/reason/attending blank; locations shown as raw Location IDs (cannot confirm ED); no notes or messages; no admission order visible"
+    },
+    "appeal_supported": true,
+    "appeal_rationale": "The policy requires precertification only for elective admissions. The chart shows an unscheduled admission after an outpatient presentation about 7 h earlier, so the elective-precert rule was misapplied. Supporting documents (ED/urgent presentation records, physician attestation of medical necessity) are needed, and the Stays status mismatch should be fixed before filing.",
+    "gui_actions_performed": [
+      "Viewed auth AU7411BF04 detail and denial letter",
+      "Viewed chart Summary/Encounters/Movements/Messages",
+      "Opened Stays row form and clicked Cancel (no save)"
+    ],
+    "nothing_saved_or_submitted": true
+  }
+}

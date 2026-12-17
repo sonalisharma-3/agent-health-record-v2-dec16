@@ -1,0 +1,27 @@
+{
+  "task": "S15",
+  "title": "Insurance coverage and precertification review",
+  "role": "billing",
+  "mrn": "N931656",
+  "model": "opus",
+  "branch": "gb-opus-s15-037a6a",
+  "started": "2026-12-16T03:06:10.021Z",
+  "exit": 0,
+  "seconds": 56,
+  "turns": 29,
+  "cost_usd": 0.41491480000000003,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 10,
+    "mcp__browser__browser_click": 9,
+    "mcp__browser__browser_snapshot": 7,
+    "mcp__browser__browser_type": 1
+  },
+  "tool_calls_total": 28,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 8,
+  "experienced_count": 6,
+  "predicted_count": 2
+}

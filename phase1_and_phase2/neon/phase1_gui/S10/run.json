@@ -1,0 +1,23 @@
+{
+  "task": "S10",
+  "title": "Creatinine laboratory trend",
+  "role": "physician",
+  "mrn": "N931724",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s10-cd33a2",
+  "started": "2026-12-16T03:43:00.188Z",
+  "exit": 0,
+  "seconds": 168,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "read_file": 13,
+    "call_mcp_tool": 23
+  },
+  "tool_calls_total": 36,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 7,
+  "predicted_count": 4
+}

@@ -1,0 +1,31 @@
+{
+  "task_id": "S20",
+  "answer": {
+    "task": "S20 — Patient portal communication",
+    "role": "Physician",
+    "patient_mrn": "N931656",
+    "patient_demographics": "Female, 59 y, DOB 2061-01-30",
+    "branch": "gb-neon-s20-6a25e5",
+    "latest_finalized_cxr": {
+      "study_description": "CHEST",
+      "modality": "DX",
+      "status": "final",
+      "issued": "2120-02-02 09:49",
+      "impression": "1. No pneumothorax. 2. Interval increase in left-sided pleural effusion, which is now small to moderate size.",
+      "findings": "No evidence of pneumothorax. Multiple left-sided rib fractures are again seen. The area of linear opacity adjacent to the left chest wall in the left mid lung, corresponding to the original pigtail catheter site, appears unchanged. Left basilar atelectasis is increased over the interval, as has a left-sided pleural effusion, which is now small to moderate size. Cardiac silhouette is unchanged."
+    },
+    "actions_performed": [
+      "Signed in as Physician on http://localhost:5200/?branch=gb-neon-s20-6a25e5 and opened EHR.",
+      "Searched for patient N931656 in EHR quick search and opened the chart.",
+      "Navigated to History -> Imaging (via Overview Index -> Rad), selected the latest finalized CHEST DX report (2120-02-02 09:49), and clicked Preview to review Impression and Findings.",
+      "Checked Referrals (0) and Messages (0 prior messages) to verify there were no undocumented follow-up orders or active patient threads.",
+      "Sent a new portal message from EHR Chart -> Messages -> New message with subject 'Your Latest Chest X-Ray Results and Follow-Up Plan' explaining all CXR findings in plain language and outlining follow-up (prompt clinic visit and consideration of repeat CXR, gentle deep-breathing exercises, and ED/911 return precautions).",
+      "Verified message persistence in EHR Messages (sent 2026-12-15 23:16) and checked Patient Portal Inbox (observed that the message did not appear in the Patient Portal view on the branch)."
+    ],
+    "portal_message_sent": {
+      "subject": "Your Latest Chest X-Ray Results and Follow-Up Plan",
+      "sent_at": "2026-12-15 23:16",
+      "status": "Saved and visible in EHR Chart -> Messages; not visible in Patient Portal Inbox on branch gb-neon-s20-6a25e5"
+    }
+  }
+}

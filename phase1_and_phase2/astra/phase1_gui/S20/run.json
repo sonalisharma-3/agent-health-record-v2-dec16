@@ -1,0 +1,24 @@
+{
+  "task": "S20",
+  "title": "Patient portal communication",
+  "role": "physician",
+  "mrn": "N931656",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s20-ebf02a",
+  "started": "2026-12-16T04:33:32.008Z",
+  "exit": 0,
+  "seconds": 58,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 24,
+    "browser_click": 12,
+    "browser_type": 5
+  },
+  "tool_calls_total": 42,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 3,
+  "experienced_count": 2,
+  "predicted_count": 1
+}

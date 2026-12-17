@@ -1,0 +1,24 @@
+{
+  "task": "S19",
+  "title": "Compare two same-day ECGs",
+  "role": "physician",
+  "mrn": "N931731",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s19-4d611e",
+  "started": "2026-12-16T03:04:33.270Z",
+  "exit": 0,
+  "seconds": 90,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 22,
+    "browser_click": 11,
+    "browser_type": 3
+  },
+  "tool_calls_total": 37,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 3,
+  "experienced_count": 2,
+  "predicted_count": 1
+}

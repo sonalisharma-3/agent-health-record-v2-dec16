@@ -1,0 +1,25 @@
+{
+  "task": "S02",
+  "title": "Interpret and report a new chest X-ray",
+  "role": "radiologist",
+  "mrn": "N931756",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s02-13d790",
+  "started": "2026-12-16T04:32:44.681Z",
+  "exit": 0,
+  "seconds": 45,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 13,
+    "browser_click": 9,
+    "browser_take_screenshot": 2,
+    "browser_fill_form": 1
+  },
+  "tool_calls_total": 26,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 3,
+  "experienced_count": 2,
+  "predicted_count": 1
+}

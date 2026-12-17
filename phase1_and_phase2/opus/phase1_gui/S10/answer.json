@@ -1,0 +1,40 @@
+{
+  "task_id": "S10",
+  "answer": {
+    "task": "S10",
+    "patient_mrn": "N931724",
+    "analyte": "Serum creatinine",
+    "three_most_recent": [
+      {
+        "datetime": "2125-06-17 01:45",
+        "value": 1.3,
+        "unit": "mg/dL"
+      },
+      {
+        "datetime": "2125-06-18 02:30",
+        "value": 1.3,
+        "unit": "mg/dL"
+      },
+      {
+        "datetime": "2125-06-19 05:20",
+        "value": 0.9,
+        "unit": "mg/dL"
+      }
+    ],
+    "trend": "improving",
+    "rationale": "Creatinine stable at 1.3 mg/dL for two draws then fell to 0.9 mg/dL (~31% decrease); BUN fell in parallel 38 -> 37 -> 28 mg/dL.",
+    "caveats": [
+      "Reference column blank for all tests; no reference range shown",
+      "Only eGFR (MDRD) cell (2125-06-17 01:45) displays 'undefined'; no eGFR values for later draws"
+    ],
+    "gui_actions_performed": [
+      "Signed in via Try as Physician",
+      "Opened EHR",
+      "Searched MRN N931724",
+      "Opened chart",
+      "Opened Overview > Labs (review/labs)",
+      "Clicked creatinine 0.9 cell (read-only)"
+    ],
+    "data_modified": false
+  }
+}

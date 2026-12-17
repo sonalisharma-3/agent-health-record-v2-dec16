@@ -1,0 +1,43 @@
+{
+  "task_id": "S03",
+  "answer": {
+    "task": "S03 - Measure cardiothoracic ratio",
+    "patient_mrn": "N931758",
+    "study": {
+      "date": "2019-02-06 04:00",
+      "modality": "DX",
+      "description": "CHEST (PORTABLE AP)",
+      "series": "1: AP",
+      "image": "1 of 1",
+      "status": "Read (signed 2019-02-06 07:00)",
+      "pixel_spacing_displayed": "1.00 x 1.00 mm"
+    },
+    "measurements": {
+      "cardiac_width_mm": 122.2,
+      "thoracic_width_mm": 272.8,
+      "cardiothoracic_ratio": 0.45,
+      "ctr_unrounded": 0.448,
+      "ctr_calculation": "122.2 / 272.8, computed manually (no CTR tool in viewer)"
+    },
+    "interpretation": "CTR ~0.45, below 0.5; not enlarged, even allowing for AP magnification. Consistent with signed report impression 'The heart size is normal'.",
+    "caveats": [
+      "Endpoints placed by eye at 100% zoom; ratio approximately +/-0.02",
+      "Displayed spacing of 1.00 x 1.00 mm on a JPEG-baseline image may be a default rather than true calibration; absolute mm are uncertain, the ratio is unaffected",
+      "The ratio itself is not stored in the system, only the two length measurements"
+    ],
+    "actions_performed": [
+      "Signed in as Radiologist and opened PACS",
+      "Filtered worklist by N931758; switched from 'To be reported' to 'All studies' to find the already-read 2019-02-06 study",
+      "Opened the 2019-02-06 CHEST (PORTABLE AP) study",
+      "Selected Length tool; drew a horizontal line across the widest cardiac silhouette (122.2 mm)",
+      "Drew a horizontal line across the widest inner thoracic diameter (272.8 mm)",
+      "Opened Measurements panel; named the measurements 'Cardiac width' and 'Thoracic width'",
+      "Clicked 'Save as DICOM SR'; toast confirmed '2 measurements saved as a DICOM structured report'; toolbar shows '2 saved measurements'"
+    ],
+    "not_done": [
+      "No addendum written or signed",
+      "Measurements not added to the report",
+      "Nothing released to the Patient Portal"
+    ]
+  }
+}

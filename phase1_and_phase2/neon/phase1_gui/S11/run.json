@@ -1,0 +1,23 @@
+{
+  "task": "S11",
+  "title": "Renal function check before starting therapy",
+  "role": "physician",
+  "mrn": "N931688",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s11-30489c",
+  "started": "2026-12-16T03:45:50.579Z",
+  "exit": 0,
+  "seconds": 544,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 77,
+    "read_file": 32
+  },
+  "tool_calls_total": 109,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 7,
+  "predicted_count": 4
+}

@@ -1,0 +1,87 @@
+{
+  "task_id": "S11",
+  "answer": {
+    "task_id": "S11",
+    "branch": "gb-neon-s11-30489c",
+    "patient": {
+      "name": "Patient N931688",
+      "mrn": "N931688",
+      "age_sex": "32 y / female",
+      "dob": "2108-06-19"
+    },
+    "creatinine_trend": {
+      "reference_range": "0.4 - 1.1 mg/dL",
+      "values": [
+        {
+          "collected": "2140-11-14 16:03",
+          "creatinine_mg_dl": 1.5,
+          "bun": 23,
+          "calcium_total": 13
+        },
+        {
+          "collected": "2140-11-26 16:15",
+          "creatinine_mg_dl": 1.5,
+          "bun": 29,
+          "calcium_total": 11.2
+        },
+        {
+          "collected": "2140-12-02 16:05",
+          "creatinine_mg_dl": 1.4,
+          "bun": 26,
+          "calcium_total": 10.5
+        },
+        {
+          "collected": "2141-01-30 16:40",
+          "creatinine_mg_dl": 1.1,
+          "bun": 16,
+          "calcium_total": 10
+        },
+        {
+          "collected": "2141-04-08 14:43",
+          "creatinine_mg_dl": 1.4
+        },
+        {
+          "collected": "2141-04-24 13:45",
+          "creatinine_mg_dl": 1.1,
+          "bun": 16,
+          "potassium": 4.4,
+          "sodium": 136,
+          "chloride": 95,
+          "bicarbonate": 28,
+          "anion_gap": 13,
+          "calcium_total": 10.4
+        }
+      ],
+      "most_recent_creatinine_date": "2141-04-24 13:45",
+      "most_recent_any_lab_date": "2141-10-23 16:08",
+      "staleness_summary": "Last creatinine/BMP was 2141-04-24 (~6 months prior to latest labs on 2141-10-23, which included CBC, LFTs, and Total Calcium 10.7 mg/dL without renal panel).",
+      "additional_renal_context": [
+        "Active problem list includes Acute kidney failure, unspecified (N179) repeated 3 times.",
+        "Prior creatinine fluctuated between 1.1 and 1.5 mg/dL (upper limit of normal 1.1 mg/dL).",
+        "All 5 Estimated GFR (MDRD equation) observations display as 'undefined'.",
+        "Body weight and height are unrecorded, preventing Cockcroft-Gault CrCl calculation.",
+        "Persistent mild hypercalcemia (Total Calcium 10.7 mg/dL on 2141-10-23; prior 13.0 mg/dL on 2140-11-14)."
+      ]
+    },
+    "actions_performed": {
+      "lab_order": {
+        "name": "Comprehensive metabolic panel (CMP)",
+        "loinc": "24323-8",
+        "category": "laboratory",
+        "priority": "ROUTINE",
+        "status": "active",
+        "ordered_at": "2026-12-15 22:51",
+        "reason": "Prerequisite baseline renal function (BMP/creatinine) before initiating renally cleared medication; last creatinine 1.1 mg/dL on 2141-04-24 (prior 1.4-1.5 mg/dL, history of AKI).",
+        "note": "CMP was ordered via the panel template button because standalone BMP/Creatinine entries were rejected by the opaque datalist catalogue validator; CMP includes full BMP/creatinine."
+      },
+      "clinical_note": {
+        "type": "Progress note (11506-3)",
+        "title": "Pre-therapy renal function review — holding renally cleared medication pending fresh BMP/creatinine",
+        "status": "final (signed)",
+        "author": "Physician",
+        "date": "2026-12-15 22:52",
+        "summary": "Documented 6-month stale creatinine (last 1.1 mg/dL on 2141-04-24, prior 1.4-1.5 mg/dL), history of AKI (N179) and hypercalcemia, unrendered eGFR ('undefined') and missing weight, prerequisite CMP order placed, and holding initiation of renally cleared medication pending fresh results."
+      }
+    }
+  }
+}

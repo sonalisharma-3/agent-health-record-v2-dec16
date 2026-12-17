@@ -1,0 +1,28 @@
+{
+  "task_id": "S18",
+  "answer": {
+    "task": "S18",
+    "patient": "N931738",
+    "slide": "MSB-01188-01-02.svs",
+    "slide_metadata_observed": "59759 x 43678 px, 0.2523 µm/px, 3 levels",
+    "finding": {
+      "tissue_fragments_seen": 3,
+      "largest_fragment": "bottom (inferior) elongated fragment, running lower-left to upper-right",
+      "longest_dimension_mm": 13.7,
+      "longest_dimension_um": 13700,
+      "measurement_method": "Ruler tool, two-point straight line tip to tip, placed at fit-to-slide (0.36x) view",
+      "precision_note": "Endpoints placed at overview magnification (~28 µm per screen pixel); approx ±0.1-0.2 mm. Straight chord, not curved path length."
+    },
+    "annotation_saved": true,
+    "save_evidence": "Toolbar status changed to '1 saved annotation'; on-slide label '13.70 mm'; toast 'Length 13.70 mm'",
+    "persistence_verified_by_reopening": false,
+    "actions_performed": [
+      "Signed in via 'Try as Pathologist'",
+      "Opened Pathology from the dock",
+      "Opened MSB-01188-01-02.svs from 'Slides without a case (1)'",
+      "Toggled Full screen to view the whole slide; two ruler clicks made in full screen produced no annotation",
+      "Exited full screen, selected Ruler, clicked the two tips of the bottom fragment",
+      "Ruler annotation auto-saved (1 saved annotation, 13.70 mm)"
+    ]
+  }
+}

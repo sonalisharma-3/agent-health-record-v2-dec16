@@ -1,0 +1,23 @@
+{
+  "task": "S01",
+  "title": "Serial chest X-ray comparison",
+  "role": "radiologist",
+  "mrn": "N931656",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s01-208d84",
+  "started": "2026-12-16T03:11:08.713Z",
+  "exit": 0,
+  "seconds": 527,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "read_file": 21,
+    "call_mcp_tool": 52
+  },
+  "tool_calls_total": 73,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 12,
+  "experienced_count": 8,
+  "predicted_count": 4
+}

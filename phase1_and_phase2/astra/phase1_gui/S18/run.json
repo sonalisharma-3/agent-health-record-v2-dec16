@@ -1,0 +1,25 @@
+{
+  "task": "S18",
+  "title": "Pathology slide measurement",
+  "role": "pathologist",
+  "mrn": "N931738",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s18-d6e0c8",
+  "started": "2026-12-16T03:04:25.312Z",
+  "exit": 0,
+  "seconds": 54,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 7,
+    "browser_click": 6,
+    "browser_take_screenshot": 4,
+    "browser_mouse_click_xy": 3
+  },
+  "tool_calls_total": 21,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 3,
+  "experienced_count": 2,
+  "predicted_count": 1
+}

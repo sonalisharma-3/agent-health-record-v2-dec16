@@ -1,0 +1,31 @@
+{
+  "task": "S02",
+  "title": "Interpret and report a new chest X-ray",
+  "role": "radiologist",
+  "mrn": "N931756",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s02-2c7d53",
+  "started": "2026-12-16T04:59:28.850Z",
+  "exit": 0,
+  "seconds": 195,
+  "turns": 37,
+  "cost_usd": 1.2370002000000002,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 10,
+    "mcp__browser__browser_click": 12,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_take_screenshot": 5,
+    "mcp__browser__browser_resize": 2,
+    "mcp__browser__browser_find": 3,
+    "mcp__browser__browser_navigate_back": 1,
+    "mcp__browser__browser_fill_form": 1
+  },
+  "tool_calls_total": 36,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 18,
+  "experienced_count": 12,
+  "predicted_count": 6
+}

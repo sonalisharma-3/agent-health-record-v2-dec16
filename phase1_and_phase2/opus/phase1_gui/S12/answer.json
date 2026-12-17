@@ -1,0 +1,39 @@
+{
+  "task_id": "S12",
+  "answer": {
+    "task": "S12",
+    "patient": "N931695",
+    "latest_lfts": {
+      "datetime": "2148-09-19 13:33",
+      "AST": "84 IU/L (ref 0-40, H)",
+      "ALT": "64 IU/L (ref 0-40, H)",
+      "alkaline_phosphatase": "167 IU/L (ref 40-130, H)",
+      "total_bilirubin": "0.8 mg/dL (ref 0-1.5, normal)",
+      "albumin": "4 (units/range not checked)",
+      "INR": "1.2-1.4 between 2148-09-17 and 2148-09-20"
+    },
+    "relevant_history": [
+      "Alcohol dependence (30390)",
+      "Alcohol withdrawal delirium (2910)",
+      "Encephalopathy, unspecified",
+      "Fall with cerebral contusion and LOC",
+      "Aspiration pneumonitis",
+      "Hyponatremia (Na 128-129 on 09-16/17, 137-140 by 09-19/20, 134 on 09-21)",
+      "Type 2 diabetes",
+      "Essential hypertension",
+      "Dysphagia",
+      "Oral candidiasis",
+      "Urinary retention",
+      "No current meds, allergies not recorded, no vitals"
+    ],
+    "assessment": "Mild mixed hepatocellular/cholestatic enzyme elevation (AST/ALT <3x ULN, AST:ALT ~1.3, ALP ~1.3x ULN) with normal bilirubin and albumin; most consistent with alcohol-related liver injury, MASLD possible; no evidence of synthetic failure on available data. Only one LFT set in the displayed lab grid, so no trend.",
+    "actions_performed": [
+      "Saved Consult note (LOINC 11488-4) titled 'Hepatology consult - abnormal liver tests' as DRAFT (unsigned) on 2026-12-15 22:03",
+      "Placed ROUTINE lab order 'Comprehensive metabolic panel (CMP)' via the CMP panel template, reason 'Follow-up of elevated AST/ALT/ALP (2148-09-19); alcohol dependence'; status active, 2026-12-15 22:05"
+    ],
+    "deviations": [
+      "A dedicated hepatic function panel could not be ordered: free-text order search rejected every typed name ('Choose an order from the catalogue list') and the catalogue suggestion list was never visible; CMP (which contains AST, ALT, ALP, total bilirubin, albumin) was used instead",
+      "Note left unsigned (task asked only to save)"
+    ]
+  }
+}

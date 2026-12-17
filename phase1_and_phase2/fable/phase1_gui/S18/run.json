@@ -1,0 +1,29 @@
+{
+  "task": "S18",
+  "title": "Pathology slide measurement",
+  "role": "pathologist",
+  "mrn": "N931738",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s18-f5e01a",
+  "started": "2026-12-16T05:18:02.259Z",
+  "exit": 0,
+  "seconds": 70,
+  "turns": 27,
+  "cost_usd": 0.6281352,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 5,
+    "mcp__browser__browser_click": 6,
+    "mcp__browser__browser_take_screenshot": 6,
+    "mcp__browser__browser_press_key": 3,
+    "mcp__browser__browser_find": 1,
+    "mcp__browser__browser_mouse_click_xy": 4
+  },
+  "tool_calls_total": 26,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 7,
+  "predicted_count": 4
+}

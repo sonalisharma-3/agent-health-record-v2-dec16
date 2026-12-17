@@ -1,0 +1,30 @@
+{
+  "task": "S06",
+  "title": "Troponin review",
+  "role": "physician",
+  "mrn": "N931688",
+  "model": "opus",
+  "branch": "gb-opus-s06-8ee127",
+  "started": "2026-12-16T02:56:56.066Z",
+  "exit": 0,
+  "seconds": 203,
+  "turns": 84,
+  "cost_usd": 1.1442924,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 44,
+    "mcp__browser__browser_click": 22,
+    "mcp__browser__browser_snapshot": 7,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_take_screenshot": 5,
+    "mcp__browser__browser_fill_form": 1,
+    "mcp__browser__browser_navigate_back": 1
+  },
+  "tool_calls_total": 83,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 8,
+  "experienced_count": 6,
+  "predicted_count": 2
+}

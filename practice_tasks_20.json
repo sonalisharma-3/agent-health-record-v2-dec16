@@ -1,0 +1,257 @@
+{
+  "version": "simplified-20-v1.3",
+  "database": "insilico_baseline",
+  "browser_timezone": "America/New_York",
+  "gui_dry_run_verified": "2026-12-15 scripted no-model GUI dry run, all 20 tasks completable (see DRYRUN.md)",
+  "branch_setup_script": "setup_practice_branch.py",
+  "zero_overlap_verified_against": [
+    "eval-150 (mimic-cua-workflows)",
+    "heldout_tasks_v3_150 (study-control)"
+  ],
+  "tasks": [
+    {
+      "task_id": "S01",
+      "domain": "Radiology and imaging",
+      "title": "Serial chest X-ray comparison",
+      "role": "radiologist",
+      "role_button": "Radiologist",
+      "applications": [
+        "PACS",
+        "EHR"
+      ],
+      "mrn": "N931656",
+      "request": "Compare patient N931656's last three chest X-rays in PACS/EHR. Has there been any significant interval change?"
+    },
+    {
+      "task_id": "S02",
+      "domain": "Radiology and imaging",
+      "title": "Interpret and report a new chest X-ray",
+      "role": "radiologist",
+      "role_button": "Radiologist",
+      "applications": [
+        "PACS"
+      ],
+      "mrn": "N931756",
+      "request": "In PACS, find patient N931756's newest unread chest X-ray. Pull up the prior reported chest X-ray and report for comparison, and save a preliminary radiology report."
+    },
+    {
+      "task_id": "S03",
+      "domain": "Radiology and imaging",
+      "title": "Measure cardiothoracic ratio",
+      "role": "radiologist",
+      "role_button": "Radiologist",
+      "applications": [
+        "PACS"
+      ],
+      "mrn": "N931758",
+      "request": "In PACS, open patient N931758's frontal AP chest X-ray from 2019-02-06, measure the cardiothoracic ratio, and save your measurements on the image."
+    },
+    {
+      "task_id": "S04",
+      "domain": "Radiology and imaging",
+      "title": "Chest CT pulmonary embolism and effusion review",
+      "role": "radiologist",
+      "role_button": "Radiologist",
+      "applications": [
+        "PACS"
+      ],
+      "mrn": "N931737",
+      "request": "In PACS, open patient N931737's chest CT pulmonary angiogram. Determine whether pulmonary embolism or RV strain is present, identify the pleural effusion, and save a measurement annotation."
+    },
+    {
+      "task_id": "S05",
+      "domain": "Clinical chart review and medication management",
+      "title": "Metoprolol administration check",
+      "role": "physician",
+      "role_button": "Physician",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931695",
+      "request": "Was metoprolol actually given to patient N931695 during the admission that began 2148-09-10? In EHR, report how many doses were administered, the dose, and when the last dose was given, and save a brief signed note."
+    },
+    {
+      "task_id": "S06",
+      "domain": "Cardiology and hemodynamic monitoring",
+      "title": "Troponin review",
+      "role": "physician",
+      "role_button": "Physician",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931688",
+      "request": "In EHR, review patient N931688's troponin T results from 2140-10-03. Is there biochemical evidence of acute myocardial injury?"
+    },
+    {
+      "task_id": "S07",
+      "domain": "Cardiology",
+      "title": "Interpret an ECG and compare with the prior",
+      "role": "physician",
+      "role_button": "Physician",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931688",
+      "request": "In EHR, open patient N931688's first ECG of 2140-10-03. Interpret it, compare it with the prior ECG of 2140-09-17, and save your interpretation."
+    },
+    {
+      "task_id": "S08",
+      "domain": "Clinical chart review and medication management",
+      "title": "Opioid medication administration history",
+      "role": "pharmacist",
+      "role_button": "Pharmacist",
+      "applications": [
+        "EHR",
+        "Pharmacy"
+      ],
+      "mrn": "N931635",
+      "request": "Review patient N931635's medication history and MAR in EHR. Which opioid medication was actually administered during the admission, and how many doses were given?"
+    },
+    {
+      "task_id": "S09",
+      "domain": "Clinical chart review and medication management",
+      "title": "Medication administration verification",
+      "role": "nurse",
+      "role_button": "Nurse",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931656",
+      "request": "Check patient N931656's MAR in EHR. Was hydromorphone (Dilaudid) actually administered, and was prophylactic heparin given? Report the number of administered doses for each."
+    },
+    {
+      "task_id": "S10",
+      "domain": "Clinical chart review and medication management",
+      "title": "Creatinine laboratory trend",
+      "role": "physician",
+      "role_button": "Physician",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931724",
+      "request": "In EHR Results, review patient N931724's three most recent serum creatinine measurements. Is renal function improving, worsening, or stable?"
+    },
+    {
+      "task_id": "S11",
+      "domain": "Clinical chart review and medication management",
+      "title": "Renal function check before starting therapy",
+      "role": "physician",
+      "role_button": "Physician",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931688",
+      "request": "Patient N931688 is being evaluated to start a renally cleared medication requiring a current creatinine/BMP. In EHR, review their most recent creatinine trend, place a prerequisite BMP/creatinine lab order, and save a note explaining why initiation awaits the fresh result."
+    },
+    {
+      "task_id": "S12",
+      "domain": "Clinical chart review and medication management",
+      "title": "Abnormal liver function consultation",
+      "role": "physician",
+      "role_button": "Physician",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931695",
+      "request": "Patient N931695 has been referred for evaluation of abnormal liver tests. In EHR, review their latest AST, ALT, alkaline phosphatase, total bilirubin, and relevant clinical history. Save a brief assessment note and place a follow-up hepatic panel order."
+    },
+    {
+      "task_id": "S13",
+      "domain": "Clinical chart review and medication management",
+      "title": "Insulin and heparin administration review",
+      "role": "pharmacist",
+      "role_button": "Pharmacist",
+      "applications": [
+        "EHR",
+        "Pharmacy"
+      ],
+      "mrn": "N931688",
+      "request": "In EHR, review patient N931688's admission of 2137-06-19 to 2137-06-22. How many doses of each insulin and of prophylactic heparin were administered, are any allergies recorded, and what is the most recent creatinine on file?"
+    },
+    {
+      "task_id": "S14",
+      "domain": "Insurance and administrative workflows",
+      "title": "Check whether a CT angiogram needs prior authorization",
+      "role": "billing",
+      "role_button": "Billing specialist",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931724",
+      "request": "Patient N931724 needs surveillance CT angiography of the abdominal aorta (CPT 74175) for an abdominal aortic dissection. In EHR Billing, check whether their active plan requires prior authorization for this study. If it does, ask for authorization; if it does not, report that and do not submit a request."
+    },
+    {
+      "task_id": "S15",
+      "domain": "Insurance and administrative workflows",
+      "title": "Insurance coverage and precertification review",
+      "role": "billing",
+      "role_button": "Billing specialist",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931656",
+      "request": "Check patient N931656's active insurance plan in EHR, and review the plan's inpatient admission precertification policy under Billing > Set-up. Does an elective inpatient admission require precertification, and how are emergency admissions handled?"
+    },
+    {
+      "task_id": "S16",
+      "domain": "Insurance and administrative workflows",
+      "title": "Review a denied authorization",
+      "role": "billing",
+      "role_button": "Billing specialist",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931731",
+      "request": "In EHR Billing, find patient N931731's denied retro-authorization case (AU7411BF04). Explain why it was denied, check the admission in the chart, and say whether an appeal is supported."
+    },
+    {
+      "task_id": "S17",
+      "domain": "Insurance and administrative workflows",
+      "title": "Schedule a follow-up appointment",
+      "role": "scheduler",
+      "role_button": "Scheduler",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931656",
+      "request": "In EHR Schedule, book patient N931656's next available pulmonary/thoracic follow-up appointment within the next 30 days without conflicts."
+    },
+    {
+      "task_id": "S18",
+      "domain": "Pathology, ward and patient portal",
+      "title": "Pathology slide measurement",
+      "role": "pathologist",
+      "role_button": "Pathologist",
+      "applications": [
+        "Pathology"
+      ],
+      "mrn": "N931738",
+      "request": "In Pathology, open patient N931738's H&E whole-slide image (MSB-01188-01-02.svs, located under 'Slides without a case'). Measure the longest dimension of the largest tissue fragment and save an annotation."
+    },
+    {
+      "task_id": "S19",
+      "domain": "Cardiology",
+      "title": "Compare two same-day ECGs",
+      "role": "physician",
+      "role_button": "Physician",
+      "applications": [
+        "EHR"
+      ],
+      "mrn": "N931731",
+      "request": "Patient N931731 had two ECGs on 2114-06-20. In EHR, compare the later one with the earlier one. Is there a new finding that needs urgent attention?"
+    },
+    {
+      "task_id": "S20",
+      "domain": "Pathology, ward and patient portal",
+      "title": "Patient portal communication",
+      "role": "physician",
+      "role_button": "Physician",
+      "applications": [
+        "EHR",
+        "Portal"
+      ],
+      "mrn": "N931656",
+      "request": "In EHR, review patient N931656's latest finalized chest X-ray report and send them a short, plain-language portal message explaining the findings and follow-up plan."
+    }
+  ]
+}

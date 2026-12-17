@@ -1,0 +1,19 @@
+{
+  "task_id": "S14",
+  "answer": {
+    "task": "S14",
+    "patient": "N931724",
+    "service": "CPT 74175 (CT angiography, abdomen) - surveillance of abdominal aortic dissection",
+    "active_plan": "Primary: Plan 2 (Medicaid managed care), member 291060517, effective 2026-01-01",
+    "prior_authorization_required": false,
+    "evidence": "Ask for authorization dialog > 'Check if authorization is needed' with Patient N931724 and service code 74175 returned: 'No authorization needed. None of these services is on this plan's list of services that need authorization'",
+    "actions_performed": [
+      "Signed in as Billing specialist; opened EHR > Billing",
+      "Coverage tab: selected Patient N931724 and read the active plan",
+      "Clicked 'Check eligibility', which was blocked with a toast: 'This is done by: administrator, physician, nurse, coder'",
+      "Authorization work queue > 'Ask for authorization': patient N931724, service 74175, ran 'Check if authorization is needed'",
+      "Cancelled and discarded the form; no request was sent to the insurer"
+    ],
+    "authorization_request_submitted": false
+  }
+}

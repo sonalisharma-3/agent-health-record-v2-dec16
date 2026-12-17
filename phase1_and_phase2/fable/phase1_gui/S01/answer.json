@@ -1,0 +1,78 @@
+{
+  "task_id": "S01",
+  "answer": {
+    "task": "S01",
+    "patient": "N931656 (F, DOB 2061-01-30, 59 y)",
+    "question": "Any significant interval change across the last three chest X-rays?",
+    "answer": "YES - significant interval change",
+    "basis": "Signed radiology reports (PACS impression + EHR Imaging preview findings). Pixel data could not be reviewed: all studies show 'image not in this archive - 0 img' and the PACS viewer crashes ('Cannot read properties of undefined (reading 'num')').",
+    "studies_compared": [
+      {
+        "accession": "56124175",
+        "datetime": "2120-01-31 00:55",
+        "views": "AP (upright)",
+        "report_signed": "2120-01-31 03:55",
+        "impression": "Slight change in position of left chest tube, tip now along inner surface of left mid chest wall, question slight interval retraction. No pneumothorax. Faint right base opacity (question atelectasis); minimal atelectasis at left costophrenic angle and left mid zone. Multiple rib fractures again noted.",
+        "findings_extra": "No right effusion. No CHF or frank consolidation. Cardiomediastinal silhouette unchanged. Old healed right proximal humeral fracture."
+      },
+      {
+        "accession": "58665413",
+        "datetime": "2120-01-31 05:58",
+        "views": "PA + lateral",
+        "report_signed": "2120-01-31 08:58",
+        "impression": "Left pigtail catheter no longer visualized. No pneumothorax. New focal somewhat rounded opacity in left mid chest laterally - question new hemorrhage or contusion at previous catheter site; attention on follow-up requested. New epidural catheter. Otherwise doubt significant interval change.",
+        "findings_extra": "Bibasilar atelectasis again noted; right base haze less pronounced. Minimal blunting of both costophrenic angles without gross effusion. Probable background COPD. Cardiomediastinal silhouette unchanged."
+      },
+      {
+        "accession": "59892630",
+        "datetime": "2120-02-02 06:49",
+        "views": "PA + lateral",
+        "report_signed": "2120-02-02 09:49",
+        "impression": "No pneumothorax. Interval increase in left-sided pleural effusion, now small to moderate.",
+        "findings_extra": "Left basilar atelectasis increased. Linear opacity at original pigtail site in left mid lung unchanged. Multiple left rib fractures again seen. Cardiac silhouette unchanged."
+      }
+    ],
+    "baseline_context": {
+      "accession": "52687854",
+      "datetime": "2120-01-30 15:04",
+      "views": "AP (supine)",
+      "impression": "Interval placement of left pigtail chest tube. No residual pneumothorax on this supine radiograph."
+    },
+    "interval_changes": {
+      "worsening": [
+        "Left pleural effusion: none/minimal costophrenic blunting on 01-31 -> small-to-moderate on 02-02",
+        "Left basilar atelectasis increased on 02-02"
+      ],
+      "device_changes": [
+        "Left pigtail chest tube: repositioned/possibly retracted (01-31 00:55) -> no longer visualized (01-31 05:58)",
+        "New epidural catheter on 01-31 05:58"
+      ],
+      "new_then_stable": [
+        "Rounded opacity in left mid chest at former catheter site (question contusion/hemorrhage): new on 01-31 05:58, reported unchanged on 02-02"
+      ],
+      "stable": [
+        "No pneumothorax on any of the three studies, including after tube removal",
+        "Multiple left rib fractures",
+        "Cardiomediastinal silhouette"
+      ],
+      "improved": [
+        "Right base hazy opacity less pronounced on 01-31 05:58"
+      ]
+    },
+    "clinical_context_from_ehr": "Active problems: closed fracture of seven ribs, traumatic pneumothorax, fall on stairs, hypertension, alcohol abuse.",
+    "radiologist_inference_not_in_reports": "An enlarging left effusion after chest tube removal with left rib fractures and a possible chest wall hemorrhage/contusion raises concern for hemothorax; clinical correlation and follow-up imaging would be reasonable.",
+    "limitations": [
+      "Comparison rests on report text only; no images were viewable",
+      "Reports contain de-identification blanks ('___'), including the size of the left mid chest opacity and the epidural correlation phrase",
+      "Technique differs across the three studies (upright AP vs PA + lateral), which limits direct comparison of effusion size"
+    ],
+    "gui_actions": [
+      "Signed in as Radiologist",
+      "PACS: filtered worklist by N931656, switched to 'All studies', selected each of the 4 chest studies to read request and impression",
+      "PACS: attempted to open study 58665413 in the viewer twice (once via a Patient History row, once via 'Open study'); both crashed",
+      "EHR: searched MRN, opened chart, Rad/Imaging, previewed the reports for 2120-02-02, 2120-01-31 05:58 and 2120-01-31 00:55"
+    ],
+    "saved_or_submitted": "Nothing saved, signed, released or submitted",
+    "unintended_side_effect": "Study 58665413 now shows a 'Being read by radiologist' (R) flag in the PACS worklist after the viewer open attempt; no GUI control found to clear it"
+  }
+}

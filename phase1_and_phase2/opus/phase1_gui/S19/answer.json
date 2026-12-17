@@ -1,0 +1,51 @@
+{
+  "task_id": "S19",
+  "answer": {
+    "patient": "N931731",
+    "earlier_ecg": {
+      "datetime": "2114-06-20 07:30",
+      "source": "wfdb:40598372",
+      "status": "Unread",
+      "rate_bpm": 64,
+      "PR_ms": 164,
+      "QRS_ms": 84,
+      "QT_QTc_ms": "386/399",
+      "axis_deg": 42,
+      "machine_interpretation": [
+        "Sinus rhythm with PVC(s)",
+        "Possible septal infarct - age undetermined",
+        "Abnormal ECG"
+      ]
+    },
+    "later_ecg": {
+      "datetime": "2114-06-20 16:37",
+      "source": "wfdb:48669626",
+      "status": "Unread",
+      "rate_bpm": 78,
+      "PR_ms": 140,
+      "QRS_ms": 80,
+      "QT_QTc_ms": "346/395",
+      "axis_deg": 26,
+      "prior_linked": "2114-06-20 07:30",
+      "machine_interpretation": [
+        "*** CONSIDER ACUTE ST ELEVATION MI ***",
+        "Sinus rhythm.",
+        "Possible left atrial abnormality",
+        "Inferior ST elevation, CONSIDER ACUTE INFARCT",
+        "Septal T wave changes are nonspecific",
+        "Abnormal ECG"
+      ]
+    },
+    "new_urgent_finding": true,
+    "finding": "New inferior ST elevation flagged by the machine read as possible acute STEMI. It was absent on the 07:30 ECG (which showed sinus rhythm with PVCs and a possible septal infarct of undetermined age). Intervals are within normal limits on both; PVCs are not listed on the later read.",
+    "caveat": "Machine interpretation only (MIMIC-IV-ECG device read); both ECGs are Unread and not physician-confirmed. I could not read the waveform images, so I did not confirm the ST elevation visually.",
+    "recommended_action": "Physician should confirm on the trace immediately, correlate with symptoms and troponin, and activate the STEMI/cath-lab pathway if confirmed.",
+    "gui_actions_performed": [
+      "Signed in as Physician (Try as Physician)",
+      "Opened EHR, searched MRN N931731, opened chart",
+      "Opened ECG tab; opened 07:30 ECG, then 16:37 ECG",
+      "Used 'Compare with prior' (side-by-side prior 07:30 vs current 16:37)",
+      "No data saved or submitted"
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "task_id": "S15",
+  "answer": {
+    "patient": "N931656",
+    "active_plan": "Plan 1 (Medicare Advantage), Insurer 1",
+    "coverage_verified_as_of": "2026-12-15",
+    "policy_reviewed": "Inpatient admission precertification (SIM-INPT-PRECERT, simulated policy)",
+    "elective_inpatient_admission": "Yes. Precertification must be obtained before admission.",
+    "emergency_admission": "Precertification is not required for admission through the emergency department for an emergency medical condition.",
+    "gui_actions": "Signed in as Billing specialist, searched EHR by MRN, verified active insurance in the chart, and opened the inpatient policy under Billing > Set-up. No changes were saved or submitted."
+  }
+}

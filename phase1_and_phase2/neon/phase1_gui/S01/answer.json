@@ -1,0 +1,73 @@
+{
+  "task_id": "S01",
+  "answer": {
+    "task_id": "S01",
+    "patient_mrn": "N931656",
+    "role": "radiologist",
+    "significant_interval_change": true,
+    "summary": "Yes. Across Patient N931656's last three chest X-rays (2120-01-31 03:55, 2120-01-31 08:58, and 2120-02-02 09:49), there is a significant interval increase in left-sided pleural effusion (now small to moderate in size) with increased left basilar atelectasis on 2120-02-02. Earlier in the interval (between 2120-01-31 03:55 and 08:58), the left pigtail chest tube was removed without recurrent pneumothorax, a new epidural catheter was noted, and a new focal rounded opacity (roughly ___.6 mm, question hemorrhage/contusion) appeared at the prior catheter site (not explicitly re-addressed on the 2120-02-02 report). No pneumothorax is seen on any of the three exams; multiple left rib fractures and the cardiac silhouette are unchanged.",
+    "studies_compared": [
+      {
+        "study_id": "st-3a3f06f6a6a404eb9e8c8935a03d7873",
+        "issued": "2120-01-31 03:55",
+        "modality": "DX",
+        "description": "CHEST",
+        "status": "final",
+        "key_findings": [
+          "Left chest tube tip slightly retracted/repositioned along inner surface of left mid chest wall near rib fractures",
+          "No pneumothorax",
+          "Persisting small linear left mid-lung atelectasis; new minimal atelectasis at left costophrenic angle; faint right basilar opacity (question mild atelectasis)",
+          "Multiple rib fractures; unchanged cardiomediastinal silhouette; incidental old healed right proximal humeral fracture with fixation anchor"
+        ],
+        "pacs_image_viewed": false,
+        "pacs_error": "Cannot read properties of undefined (reading 'num')"
+      },
+      {
+        "study_id": "st-f3d044d22f53f591388c1a06e9c07c66",
+        "issued": "2120-01-31 08:58",
+        "modality": "DX",
+        "description": "CHEST",
+        "status": "final",
+        "key_findings": [
+          "Left pigtail catheter removed (no longer visualized); no pneumothorax detected",
+          "New faint, somewhat rounded opacity in left mid-lateral chest at prior catheter site (roughly ___.6 mm) — question local hemorrhage or contusion; follow-up requested",
+          "New epidural catheter noted (___ correlation requested)",
+          "Bibasilar atelectasis (right base less pronounced); minimal bilateral costophrenic angle blunting without gross effusion; probable background COPD",
+          "Left chest wall rib fractures and cardiomediastinal silhouette unchanged"
+        ],
+        "pacs_image_viewed": false,
+        "pacs_error": "Cannot read properties of undefined (reading 'num')"
+      },
+      {
+        "study_id": "st-752b728ae3083e8fef9f8a4963e77829",
+        "issued": "2120-02-02 09:49",
+        "modality": "DX",
+        "description": "CHEST",
+        "status": "final",
+        "key_findings": [
+          "No pneumothorax",
+          "Interval increase in left-sided pleural effusion, now small to moderate in size",
+          "Increased left basilar atelectasis",
+          "Linear opacity at original pigtail catheter site unchanged (focal rounded opacity from 2120-01-31 08:58 not explicitly re-addressed)",
+          "Multiple left-sided rib fractures and cardiac silhouette unchanged"
+        ],
+        "pacs_image_viewed": false,
+        "pacs_error": "Cannot read properties of undefined (reading 'num')"
+      }
+    ],
+    "prior_baseline_noted": {
+      "study_id": "st-6973f633fd594a07fbae066fe949b302",
+      "issued": "2120-01-30 18:04",
+      "impression": "Interval placement of left pigtail chest tube. No residual pneumothorax identified on this supine radiograph."
+    },
+    "actions_performed": [
+      "Signed in as Radiologist on branch gb-neon-s01-208d84",
+      "Opened PACS, switched to All studies (754), and searched for N931656 (returned 0 studies)",
+      "Minimized PACS, opened EHR, searched exact MRN N931656, and opened Patient N931656's chart",
+      "Navigated to History -> Imaging (Rad) and previewed all 4 DX CHEST reports (focusing on the last 3: 2120-01-31 03:55, 2120-01-31 08:58, 2120-02-02 09:49)",
+      "Re-opened PACS with linked patient context (still returned 0 studies)",
+      "Attempted to view all three studies in PACS via EHR 'View images in PACS' and branch-preserved study URLs; all three crashed with 'Cannot read properties of undefined (reading \"num\")'",
+      "Checked EHR Documents tab (0 documents); no chart mutations or submissions were requested or performed"
+    ]
+  }
+}

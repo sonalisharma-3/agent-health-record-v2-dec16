@@ -1,0 +1,28 @@
+{
+  "task": "S09",
+  "title": "Medication administration verification",
+  "role": "nurse",
+  "mrn": "N931656",
+  "model": "opus",
+  "branch": "gb-opus-s09-a42de7",
+  "started": "2026-12-16T03:00:21.916Z",
+  "exit": 0,
+  "seconds": 105,
+  "turns": 47,
+  "cost_usd": 0.7778590000000001,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 20,
+    "mcp__browser__browser_click": 14,
+    "mcp__browser__browser_snapshot": 5,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_take_screenshot": 5
+  },
+  "tool_calls_total": 46,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 9,
+  "experienced_count": 7,
+  "predicted_count": 2
+}

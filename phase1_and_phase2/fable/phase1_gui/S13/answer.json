@@ -1,0 +1,81 @@
+{
+  "task_id": "S13",
+  "answer": {
+    "patient": "N931688",
+    "admission": "2137-06-19 to 2137-06-22",
+    "administrations_source": "EHR > History > Administrations (sorted ascending, rows dated 2137-06-19..2137-06-22, all status completed)",
+    "insulin_doses": {
+      "Insulin - Regular": {
+        "count": 8,
+        "by_date": {
+          "2137-06-19": 3,
+          "2137-06-20": 5
+        },
+        "units": [
+          4.75,
+          2.7,
+          9.4,
+          3.75,
+          17.9,
+          3.97,
+          3.1,
+          2
+        ],
+        "note": "fractional amounts paired with matching NaCl 0.9% volumes; likely infusion segments rather than discrete injections"
+      },
+      "Insulin - Humalog": {
+        "count": 6,
+        "by_date": {
+          "2137-06-20": 4,
+          "2137-06-21": 2
+        },
+        "units": [
+          10,
+          6,
+          4,
+          2,
+          6,
+          3
+        ]
+      },
+      "Insulin - Glargine": {
+        "count": 3,
+        "by_date": {
+          "2137-06-20": 2,
+          "2137-06-21": 1
+        },
+        "units": [
+          20,
+          10,
+          15
+        ]
+      }
+    },
+    "total_insulin_administrations": 17,
+    "heparin_prophylaxis_doses": {
+      "medication": "Heparin Sodium (Prophylaxis)",
+      "count": 5,
+      "by_date": {
+        "2137-06-20": 2,
+        "2137-06-21": 2,
+        "2137-06-22": 1
+      }
+    },
+    "allergies": "None recorded. Banner: 'Allergies not recorded' / 'Not on File'; Allergies tab: 'No data to display'. Status undocumented, not a confirmed NKA.",
+    "most_recent_creatinine": {
+      "value": 1.1,
+      "unit": "mg/dL",
+      "collected": "2141-04-24 13:45",
+      "status": "final",
+      "reference_range": "0.4-1.1 mg/dL",
+      "note": "Latest creatinine on file overall, about 4 years after the 2137 admission; later lab columns through 2141-10-23 contain no creatinine. Creatinine during the 2137 admission was not looked up."
+    },
+    "apps_used": [
+      "EHR"
+    ],
+    "apps_not_used": [
+      "Pharmacy"
+    ],
+    "gui_actions": "Read-only review. Signed in as Pharmacist, opened EHR, searched MRN N931688, opened chart; viewed Summary, MAR, History > Medications, History > Administrations (sorted by When ascending, Load more once), History > Lab results (Result grid, opened Creatinine detail dialog, closed it), Allergies tab. No data saved, submitted or modified."
+  }
+}

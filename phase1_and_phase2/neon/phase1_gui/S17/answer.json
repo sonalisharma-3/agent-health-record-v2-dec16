@@ -1,0 +1,37 @@
+{
+  "task_id": "S17",
+  "answer": {
+    "task_id": "S17",
+    "status": "completed",
+    "branch": "gb-neon-s17-74af2d",
+    "role": "Scheduler",
+    "patient": {
+      "name": "Patient N931656",
+      "mrn": "N931656",
+      "demographics": "59 y female (DOB 2061-01-30)",
+      "primary_coverage": "Plan 1 (Medicare Advantage), Member #514111106",
+      "relevant_active_problems": [
+        "Traumatic pneumothorax without mention of open wound into thorax (8600)",
+        "Closed fracture of seven ribs (80707)",
+        "FX MULT RIBS NOS-CLOSED (80709)"
+      ]
+    },
+    "appointment_booked": {
+      "start": "2026-12-16 09:00",
+      "duration_minutes": 30,
+      "type": "Follow-up",
+      "provider": "Pulmonary/Thoracic Clinic",
+      "location": "Pulmonary/Thoracic Outpatient Clinic",
+      "reason": "Pulmonary/thoracic follow-up (traumatic pneumothorax and multiple closed rib fractures)",
+      "status": "booked",
+      "conflicts_found": false
+    },
+    "actions_performed": [
+      "Signed in as Scheduler and opened EHR",
+      "Searched for MRN N931656 and reviewed chart Summary, Encounters, and Messages",
+      "Checked EHR Schedule week grid (2026-12-14 to 2026-12-27) for existing appointments/conflicts",
+      "Clicked slot 2026-12-16 09:00 and submitted the Book appointment form for Patient N931656",
+      "Verified the booked appointment card and details modal on the Schedule grid"
+    ]
+  }
+}

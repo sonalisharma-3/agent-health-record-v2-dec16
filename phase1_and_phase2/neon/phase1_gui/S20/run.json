@@ -1,0 +1,23 @@
+{
+  "task": "S20",
+  "title": "Patient portal communication",
+  "role": "physician",
+  "mrn": "N931656",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s20-6a25e5",
+  "started": "2026-12-16T04:13:06.758Z",
+  "exit": 0,
+  "seconds": 331,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 50,
+    "read_file": 13
+  },
+  "tool_calls_total": 63,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 7,
+  "predicted_count": 4
+}

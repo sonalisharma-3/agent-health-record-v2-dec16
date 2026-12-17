@@ -1,0 +1,23 @@
+{
+  "task": "S04",
+  "title": "Chest CT pulmonary embolism and effusion review",
+  "role": "radiologist",
+  "mrn": "N931737",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s04-6ae2f8",
+  "started": "2026-12-16T03:19:57.222Z",
+  "exit": 0,
+  "seconds": 454,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 91,
+    "read_file": 37
+  },
+  "tool_calls_total": 128,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 12,
+  "experienced_count": 8,
+  "predicted_count": 4
+}

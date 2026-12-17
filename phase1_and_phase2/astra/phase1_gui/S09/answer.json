@@ -1,0 +1,26 @@
+{
+  "task_id": "S09",
+  "answer": {
+    "patient": "N931656",
+    "hydromorphone_dilaudid": {
+      "administered": true,
+      "explicitly_named_completed_doses": 2,
+      "doses_mg": [
+        0.3,
+        0.2
+      ],
+      "count_including_apparent_code_match": 3,
+      "additional_record": "One completed HYDR2 2 mg entry is consistent with the charted 2 mg Dilaudid tablet. The administration row displays only the code."
+    },
+    "prophylactic_heparin": {
+      "administered": true,
+      "explicitly_labeled_prophylaxis_doses": 1,
+      "count_including_apparent_code_matches": 6,
+      "additional_records": "Five completed HEPA5I 5000 UNIT entries are consistent with the charted heparin order. Those rows do not explicitly label the indication."
+    },
+    "actions": [
+      "Signed in as Nurse and opened the patient’s EHR by exact MRN.",
+      "Checked the shift MAR, reviewed medication orders, and loaded all 77 historical administration records. Chart review was read-only."
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "task_id": "S05",
+  "answer": {
+    "patient": "N931695",
+    "admission_start": "2148-09-10",
+    "medication": "Metoprolol",
+    "administered": true,
+    "completed_doses": 5,
+    "dose_each": "5 mg",
+    "last_given": "2148-09-15 19:07",
+    "actions": "Reviewed all 232 administration records, verified the last dose time in Preview, and signed the EHR note “Metoprolol administration check.” The chart confirmed final status."
+  }
+}

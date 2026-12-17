@@ -1,0 +1,27 @@
+{
+  "task": "S10",
+  "title": "Creatinine laboratory trend",
+  "role": "physician",
+  "mrn": "N931724",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s10-724c2a",
+  "started": "2026-12-16T05:08:36.824Z",
+  "exit": 0,
+  "seconds": 61,
+  "turns": 21,
+  "cost_usd": 0.5877298000000001,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 7,
+    "mcp__browser__browser_click": 6,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_find": 4
+  },
+  "tool_calls_total": 20,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 9,
+  "experienced_count": 6,
+  "predicted_count": 3
+}

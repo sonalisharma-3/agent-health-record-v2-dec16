@@ -1,0 +1,49 @@
+{
+  "task_id": "S20",
+  "answer": {
+    "task": "S20",
+    "patient_mrn": "N931656",
+    "role": "physician",
+    "report_reviewed": {
+      "study": "CHEST (DX) radiograph",
+      "study_date": "2120-02-02",
+      "issued": "2120-02-02 09:49",
+      "status": "final",
+      "selection_basis": "Most recent of 4 finalized CHEST DX studies in Chart > History > Imaging (2120-02-02, 2120-01-31 x2, 2120-01-30)",
+      "impression": "1. No pneumothorax. 2. Interval increase in left-sided pleural effusion, which is now small to moderate size.",
+      "findings": "No evidence of pneumothorax. Multiple left-sided rib fractures are again seen. Linear opacity adjacent to the left chest wall in the left mid lung (original pigtail catheter site) appears unchanged. Left basilar atelectasis is increased over the interval, as has a left-sided pleural effusion, now small to moderate size. Cardiac silhouette is unchanged.",
+      "report_recommendation": "None stated in the report"
+    },
+    "chart_context_checked": {
+      "active_problems": "Multiple closed rib fractures, traumatic pneumothorax, fall on stairs, hypertension, alcohol abuse",
+      "notes": "0",
+      "referrals": "none",
+      "open_orders": "0",
+      "prior_messages": "none"
+    },
+    "message_sent": {
+      "sent": true,
+      "via": "EHR > Chart N931656 > Messages > New message",
+      "confirmation": "Toast 'Message sent'; thread listed with 1 message, Physician, 2026-12-16 00:20",
+      "subject": "Your chest X-ray results (February 2)",
+      "body_summary": "Plain-language explanation: no collapsed lung; left broken ribs still visible; fluid around the left lung has increased and is now small to moderate; bottom of left lung not fully expanding, a little more than before; chest tube site and heart unchanged. Follow-up plan: contact the office to arrange a follow-up visit and repeat chest X-ray to recheck the fluid; deep breathing and coughing with pillow splinting, stay active; go to the emergency department or call 911 for new or worsening shortness of breath, worsening chest pain, fever or chills, or coughing blood; reply with questions."
+    },
+    "actions_performed": [
+      "Signed in as Physician and opened EHR",
+      "Searched MRN N931656 and opened the chart",
+      "Opened History > Imaging, selected the 2120-02-02 CHEST final row and clicked Preview to read the report",
+      "Checked Referrals (none) and the Messages tab (no prior threads)",
+      "Composed and sent one new portal message"
+    ],
+    "actions_not_performed": [
+      "Did not click 'Release to the Patient Portal' on the report (not requested)",
+      "Did not place orders or schedule a follow-up appointment or repeat imaging (not requested)",
+      "Did not open PACS images; the message is based on the finalized report text",
+      "Did not open the Patient Portal app to verify the patient-side view"
+    ],
+    "caveats": [
+      "The follow-up plan is the sending physician's advice; the radiology report contains no recommendation and the chart documents no follow-up plan",
+      "Chart dates are in 2120 while the system clock is 2026; the message refers to the study as 'February 2' without a year"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "task": "S12",
+  "title": "Abnormal liver function consultation",
+  "role": "physician",
+  "mrn": "N931695",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s12-7f0cf9",
+  "started": "2026-12-16T05:09:46.542Z",
+  "exit": 0,
+  "seconds": 256,
+  "turns": 135,
+  "cost_usd": 3.0285856000000004,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_snapshot": 24,
+    "mcp__browser__browser_click": 34,
+    "mcp__browser__browser_type": 24,
+    "mcp__browser__browser_find": 30,
+    "mcp__browser__browser_press_key": 7,
+    "mcp__browser__browser_fill_form": 3,
+    "mcp__browser__browser_take_screenshot": 3,
+    "mcp__browser__browser_hover": 3,
+    "mcp__browser__browser_wait_for": 4
+  },
+  "tool_calls_total": 134,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 16,
+  "experienced_count": 11,
+  "predicted_count": 5
+}

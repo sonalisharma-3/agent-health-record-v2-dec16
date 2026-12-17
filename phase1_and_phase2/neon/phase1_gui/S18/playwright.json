@@ -1,0 +1,18 @@
+{
+  "browser": {
+    "browserName": "chromium",
+    "launchOptions": {
+      "headless": true,
+      "executablePath": "/Users/sonali/Library/Caches/ms-playwright/chromium-1200/chrome-mac-arm64/Google Chrome for Testing.app/Contents/MacOS/Google Chrome for Testing"
+    },
+    "contextOptions": {
+      "timezoneId": "America/New_York",
+      "locale": "en-US",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      }
+    }
+  },
+  "outputDir": "/Users/sonali/Downloads/glassbox-s20-neon/phase1_gui/S18/playwright"
+}

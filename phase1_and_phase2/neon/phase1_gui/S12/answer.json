@@ -1,0 +1,103 @@
+{
+  "task_id": "S12",
+  "answer": {
+    "task": "S12 — Abnormal liver function consultation",
+    "patient": {
+      "name": "Patient N931695",
+      "mrn": "N931695",
+      "demographics": "34-year-old male, DOB 2114-09-10"
+    },
+    "latest_liver_tests": {
+      "collected": "2148-09-19 13:33",
+      "status": "final",
+      "ast": {
+        "label_in_chart": "Asparate Aminotransferase (AST)",
+        "value": 84,
+        "unit": "IU/L",
+        "reference_range": "0 – 40 IU/L",
+        "interpretation": "High (~2.1x ULN)"
+      },
+      "alt": {
+        "label_in_chart": "Alanine Aminotransferase (ALT)",
+        "value": 64,
+        "unit": "IU/L",
+        "reference_range": "0 – 40 IU/L",
+        "interpretation": "High (~1.6x ULN); AST:ALT ratio 1.31"
+      },
+      "alkaline_phosphatase": {
+        "label_in_chart": "Alkaline Phosphatase",
+        "value": 167,
+        "unit": "IU/L",
+        "reference_range": "40 – 130 IU/L",
+        "interpretation": "High (~1.3x ULN)"
+      },
+      "total_bilirubin": {
+        "label_in_chart": "Bilirubin, Total",
+        "value": 0.8,
+        "unit": "mg/dL",
+        "reference_range": "0 – 1.5 mg/dL",
+        "interpretation": "Normal"
+      }
+    },
+    "additional_relevant_labs": {
+      "albumin": "4 (2148-09-19 13:33)",
+      "ammonia": "40 (2148-09-19 13:33)",
+      "ldh": "282 (2148-09-19 13:33)",
+      "inr": "1.4 (2148-09-19 13:33) -> 1.2 (2148-09-20 05:21) -> 1.3 (2148-09-20 19:15)",
+      "pt": "15.7 (2148-09-19) -> 14.3 (2148-09-20) -> 14.8 (2148-09-20)",
+      "platelets": "386 K/uL (2148-09-19) -> 451 K/uL (2148-09-23 06:05)",
+      "wbc": "19.1 K/uL (2148-09-19) -> 16.1 K/uL (2148-09-23 06:05)",
+      "mcv": "96 fL (2148-09-23 06:05)",
+      "sodium": "128-129 mEq/L (2148-09-16/17) -> 138 (2148-09-19) -> 136 mEq/L (2148-09-23 06:05)",
+      "urine_bilirubin": "NEG (2148-09-21)"
+    },
+    "relevant_clinical_history": {
+      "encounters": [
+        "2148-09-10 12:09 EMER (finished)",
+        "2148-09-10 13:19 ACUTE inpatient admission (finished)"
+      ],
+      "active_problems": [
+        "Other and unspecified alcohol dependence, unspecified (30390)",
+        "Alcohol withdrawal delirium (2910)",
+        "Encephalopathy, unspecified (34830)",
+        "Diabetes mellitus without mention of complication, type II or unspecified type, not stated as uncontrolled (25000)",
+        "Unspecified essential hypertension (4019)",
+        "Hyposmolality and/or hyponatremia (2761)",
+        "Pneumonitis due to inhalation of food or vomitus (5070)",
+        "Dysphagia, unspecified (78720)",
+        "Other and unspecified cerebral laceration and contusion, without mention of open intracranial wound, with loss of consciousness of unspecified duration (85186)",
+        "FALL ON STAIR/STEP NEC (E8809)",
+        "Candidiasis of mouth (1120)",
+        "Retention of urine, unspecified (78820)"
+      ],
+      "medications": "No active outpatient medications listed; recent inpatient medications (completed 2148-09-22) included Simvastatin 40 mg, Metformin 500 mg, Glyburide 5 mg, Thiamine 100 mg, Folic Acid 1 mg, Multivitamins, Amlodipine 5 mg, Atenolol 50 mg, Famotidine 20 mg, and Nystatin Oral Suspension (2148-09-21).",
+      "allergies": "Not recorded / Not on file",
+      "imaging_and_prior_notes": "No prior imaging (0 of 0) and no prior notes (0) in EHR."
+    },
+    "clinical_assessment": "Mild mixed hepatocellular-predominant (AST 84 > ALT 64, AST:ALT 1.31) and mild cholestatic (Alkaline Phosphatase 167) liver enzyme elevation with normal total bilirubin (0.8 mg/dL), preserved albumin (4), and normal platelets (451 K/uL). Leading considerations include alcohol-related liver injury (given alcohol dependence and alcohol withdrawal delirium), metabolic dysfunction-associated steatotic liver disease (given type 2 diabetes), and medication-induced transaminitis (recent simvastatin 40 mg). Recommend repeat hepatic panel, alcohol abstinence counseling, medication review, and further workup (GGT, viral hepatitis serologies, RUQ ultrasound) if abnormalities persist or worsen.",
+    "gui_actions_performed": [
+      {
+        "action": "Saved and signed consultation assessment note",
+        "location": "EHR -> Patient N931695 -> Notes",
+        "details": {
+          "note_type": "Consult note (11488-4)",
+          "title": "Abnormal Liver Function Consultation",
+          "status": "final / signed",
+          "timestamp": "2026-12-15 22:53"
+        }
+      },
+      {
+        "action": "Placed follow-up hepatic panel order via CMP panel template",
+        "location": "EHR -> Patient N931695 -> Orders",
+        "details": {
+          "order": "Comprehensive metabolic panel (CMP) (LOINC 24323-8)",
+          "priority": "ROUTINE",
+          "status": "active",
+          "reason_for_exam": "Follow-up of abnormal liver function tests (AST 84, ALT 64, Alk Phos 167, Total Bilirubin 0.8)",
+          "timestamp": "2026-12-15 22:59",
+          "note": "Dedicated 'Hepatic function panel' / 'Hepatic panel' could not be selected because the order search input uses a native HTML datalist whose catalogue options are not exposed in the accessibility tree or keyboard-selectable in headless Chromium, and no hepatic panel template button exists; CMP (LOINC 24323-8) was placed as the closest catalogue panel covering AST, ALT, alkaline phosphatase, total bilirubin, and albumin."
+        }
+      }
+    ]
+  }
+}

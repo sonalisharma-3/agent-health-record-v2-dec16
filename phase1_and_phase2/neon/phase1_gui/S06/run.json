@@ -1,0 +1,23 @@
+{
+  "task": "S06",
+  "title": "Troponin review",
+  "role": "physician",
+  "mrn": "N931688",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s06-93e388",
+  "started": "2026-12-16T03:27:34.837Z",
+  "exit": 0,
+  "seconds": 440,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "read_file": 29,
+    "call_mcp_tool": 40
+  },
+  "tool_calls_total": 69,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 12,
+  "experienced_count": 7,
+  "predicted_count": 5
+}

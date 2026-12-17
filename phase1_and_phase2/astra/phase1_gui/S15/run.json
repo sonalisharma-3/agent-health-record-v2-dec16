@@ -1,0 +1,24 @@
+{
+  "task": "S15",
+  "title": "Insurance coverage and precertification review",
+  "role": "billing",
+  "mrn": "N931656",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s15-347342",
+  "started": "2026-12-16T03:02:06.743Z",
+  "exit": 0,
+  "seconds": 63,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 14,
+    "browser_click": 8,
+    "browser_type": 2
+  },
+  "tool_calls_total": 25,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 4,
+  "experienced_count": 3,
+  "predicted_count": 1
+}

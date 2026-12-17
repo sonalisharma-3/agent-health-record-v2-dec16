@@ -1,0 +1,25 @@
+{
+  "task_id": "S05",
+  "answer": {
+    "task": "S05",
+    "patient": "N931695",
+    "admission_start": "2148-09-10",
+    "metoprolol_given": true,
+    "doses_administered": 5,
+    "dose_per_administration": "5 mg (displayed as 5.000000353902578 mg; route not recorded)",
+    "administration_dates": [
+      "2148-09-10",
+      "2148-09-11",
+      "2148-09-15 09:23",
+      "2148-09-15 13:31",
+      "2148-09-15 19:07"
+    ],
+    "last_dose": "2148-09-15 19:07",
+    "source": "EHR > Chart > History > Administrations (all 232 records loaded), row Preview for times",
+    "additional_observation": "Metoprolol tartrate orders dated 2148-09-16, 2148-09-17 (25mg tab) and 2148-09-20 in Medications > Past have no matching administration records; ACUTE encounter discharge 2148-09-15 vs EMER discharge 2148-09-23 is inconsistent",
+    "actions_performed": [
+      "Created Progress note (11506-3) titled 'Metoprolol administration check - admission 2148-09-10' on branch gb-opus-s05-64c521",
+      "Signed note (status final/signed)"
+    ]
+  }
+}

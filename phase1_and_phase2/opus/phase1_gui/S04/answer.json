@@ -1,0 +1,26 @@
+{
+  "task_id": "S04",
+  "answer": {
+    "patient": "N931737",
+    "study": "CT pulmonary angiogram, 2026-11-14, accession NII261114201532, 1 series / 358 images",
+    "pulmonary_embolism": "Not seen. Main, right and left PAs and visualized lobar/segmental branches opacified without filling defect (sampled images 160-200). Not every slice reviewed; small segmental or subsegmental clot not excluded, especially in the collapsed LLL.",
+    "rv_strain": "Not seen on visual assessment: RV about the same size as LV, no septal bowing, main PA not enlarged (image 140, 200). RV/LV ratio not formally measured.",
+    "pleural_effusion": "Large left posterior (dependent) pleural effusion from about image 200 down to image 130 and below, with collapse/consolidation of the left lower lobe (air bronchograms image 160). Possible thin right posterior layer of fluid, uncertain.",
+    "measurement": {
+      "tool": "Length",
+      "value_mm": 39.8,
+      "location": "series 1, image 140 (Loc -122.1 mm), left effusion depth from edge of collapsed lobe to posterior chest wall",
+      "label": "Left pleural effusion depth"
+    },
+    "gui_actions": [
+      "Signed in as Radiologist (demo)",
+      "Opened PACS, filtered worklist by N931737, opened CT pulmonary angiogram",
+      "Switched layout 2x2 to 1x1, set window preset Mediastinum",
+      "Paged through axial slices (130-200)",
+      "Drew Length measurement 39.8 mm on image 140",
+      "Named measurement 'Left pleural effusion depth' in Measurements panel",
+      "Clicked 'Save as DICOM SR' -> status '1 measurement saved as a DICOM structured report'"
+    ],
+    "not_done": "Report not drafted, signed or modified (not requested)"
+  }
+}

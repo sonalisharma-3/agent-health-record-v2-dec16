@@ -1,0 +1,12 @@
+{
+  "task_id": "S14",
+  "answer": {
+    "patient": "N931724",
+    "study": "Surveillance CT angiography of the abdominal aorta for abdominal aortic dissection",
+    "cpt": "74175",
+    "prior_authorization_required": false,
+    "ehr_result": "No authorization needed.",
+    "actions": "Selected the patient in EHR Billing, entered CPT 74175, checked the requirement, and closed the form with Cancel.",
+    "request_submitted": false
+  }
+}

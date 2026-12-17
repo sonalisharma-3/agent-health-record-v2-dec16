@@ -1,0 +1,24 @@
+{
+  "task": "S05",
+  "title": "Metoprolol administration check",
+  "role": "physician",
+  "mrn": "N931695",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s05-09b97f",
+  "started": "2026-12-16T02:53:11.553Z",
+  "exit": 0,
+  "seconds": 156,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 44,
+    "browser_click": 22,
+    "browser_type": 4
+  },
+  "tool_calls_total": 71,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 6,
+  "experienced_count": 5,
+  "predicted_count": 1
+}

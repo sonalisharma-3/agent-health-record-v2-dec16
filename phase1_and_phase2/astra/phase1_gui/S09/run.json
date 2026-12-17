@@ -1,0 +1,24 @@
+{
+  "task": "S09",
+  "title": "Medication administration verification",
+  "role": "nurse",
+  "mrn": "N931656",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s09-985a0e",
+  "started": "2026-12-16T02:57:20.932Z",
+  "exit": 0,
+  "seconds": 72,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 15,
+    "browser_click": 9,
+    "browser_type": 2
+  },
+  "tool_calls_total": 27,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 4,
+  "experienced_count": 3,
+  "predicted_count": 1
+}

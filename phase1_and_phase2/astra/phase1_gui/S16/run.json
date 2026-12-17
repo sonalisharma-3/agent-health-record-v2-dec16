@@ -1,0 +1,24 @@
+{
+  "task": "S16",
+  "title": "Review a denied authorization",
+  "role": "billing",
+  "mrn": "N931731",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s16-a044a1",
+  "started": "2026-12-16T03:03:11.348Z",
+  "exit": 0,
+  "seconds": 80,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 20,
+    "browser_click": 13,
+    "browser_type": 2
+  },
+  "tool_calls_total": 36,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 3,
+  "experienced_count": 2,
+  "predicted_count": 1
+}

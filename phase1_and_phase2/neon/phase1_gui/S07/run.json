@@ -1,0 +1,23 @@
+{
+  "task": "S07",
+  "title": "Interpret an ECG and compare with the prior",
+  "role": "physician",
+  "mrn": "N931688",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s07-1589e7",
+  "started": "2026-12-16T03:31:13.341Z",
+  "exit": 0,
+  "seconds": 328,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 39,
+    "read_file": 22
+  },
+  "tool_calls_total": 61,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 8,
+  "predicted_count": 3
+}

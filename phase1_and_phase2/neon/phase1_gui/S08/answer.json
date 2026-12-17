@@ -1,0 +1,78 @@
+{
+  "task_id": "S08",
+  "answer": {
+    "task_id": "S08",
+    "patient_mrn": "N931635",
+    "opioid_administered": "Morphine Sulfate",
+    "doses_given": 5,
+    "dose_amount_per_administration_mg": 2.5,
+    "total_dose_mg": 12.5,
+    "administrations": [
+      {
+        "medication": "Morphine Sulfate",
+        "time": "2146-12-15 14:10",
+        "dose_displayed": "2.500000176951289 mg",
+        "route": null,
+        "status": "completed"
+      },
+      {
+        "medication": "Morphine Sulfate",
+        "time": "2146-12-15 14:26",
+        "dose_displayed": "2.500000176951289 mg",
+        "route": null,
+        "status": "completed"
+      },
+      {
+        "medication": "Morphine Sulfate",
+        "time": "2146-12-15 14:42",
+        "dose_displayed": "2.500000176951289 mg",
+        "route": null,
+        "status": "completed"
+      },
+      {
+        "medication": "Morphine Sulfate",
+        "time": "2146-12-15 15:31",
+        "dose_displayed": "2.500000176951289 mg",
+        "route": null,
+        "status": "completed"
+      },
+      {
+        "medication": "Morphine Sulfate",
+        "time": "2146-12-15 17:56",
+        "dose_displayed": "2.500000176951289 mg",
+        "route": null,
+        "status": "completed"
+      }
+    ],
+    "ordered_opioids_not_administered": [
+      {
+        "medication": "Oxycodone-Acetaminophen",
+        "sig": "5mg/325mg Tablet",
+        "ordered_times": [
+          "2146-12-15 10:17",
+          "2146-12-16 11:36"
+        ],
+        "order_status": "completed"
+      },
+      {
+        "medication": "TraMADOL (Ultram)",
+        "sig": "50mg Tablet",
+        "ordered_times": [
+          "2146-12-17 19:02"
+        ],
+        "order_status": "completed"
+      }
+    ],
+    "gui_actions_performed": [
+      "Signed in as Pharmacist via 'Try as Pharmacist'",
+      "Opened EHR from Workstation dock",
+      "Searched MRN N931635 and opened chart for Patient N931635",
+      "Reviewed EHR > Medications (Current and Past tables)",
+      "Checked EHR > MAR (showed 'No active medication orders' for current 2026-12-15 shift)",
+      "Navigated to EHR > History > Medications and EHR > History > Administrations",
+      "Clicked 'Load more' to load all 58 of 58 administration records",
+      "Opened Preview pane and inspected all 5 Morphine Sulfate administration rows to confirm distinct timestamps and completed status",
+      "Minimized EHR and opened Pharmacy (Verification and Dispense queues) to verify no additional patient-specific administration or dispensing details"
+    ]
+  }
+}

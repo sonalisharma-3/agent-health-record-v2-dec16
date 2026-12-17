@@ -1,0 +1,30 @@
+{
+  "task": "S17",
+  "title": "Schedule a follow-up appointment",
+  "role": "scheduler",
+  "mrn": "N931656",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s17-4891fa",
+  "started": "2026-12-16T05:16:27.856Z",
+  "exit": 0,
+  "seconds": 103,
+  "turns": 41,
+  "cost_usd": 1.0886224000000002,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 10,
+    "mcp__browser__browser_click": 14,
+    "mcp__browser__browser_find": 8,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_take_screenshot": 4,
+    "mcp__browser__browser_fill_form": 1,
+    "mcp__browser__browser_mouse_click_xy": 1
+  },
+  "tool_calls_total": 40,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 13,
+  "experienced_count": 9,
+  "predicted_count": 4
+}

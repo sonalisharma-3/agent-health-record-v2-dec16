@@ -1,0 +1,61 @@
+{
+  "task_id": "S10",
+  "answer": {
+    "task_id": "S10",
+    "patient_mrn": "N931724",
+    "role": "physician",
+    "trend": "improving",
+    "creatinine_measurements": [
+      {
+        "collected": "2125-06-17 01:45",
+        "value": 1.3,
+        "unit": "mg/dL",
+        "reference_range": "0.5 - 1.2 mg/dL",
+        "status": "final",
+        "interpretation": "elevated"
+      },
+      {
+        "collected": "2125-06-18 02:30",
+        "value": 1.3,
+        "unit": "mg/dL",
+        "reference_range": "0.5 - 1.2 mg/dL",
+        "status": "final",
+        "interpretation": "elevated"
+      },
+      {
+        "collected": "2125-06-19 05:20",
+        "value": 0.9,
+        "unit": "mg/dL",
+        "reference_range": "0.5 - 1.2 mg/dL",
+        "status": "final",
+        "interpretation": "normal"
+      }
+    ],
+    "supporting_observations": {
+      "urea_nitrogen_mg_dL": [
+        {
+          "collected": "2125-06-17 01:45",
+          "value": 38
+        },
+        {
+          "collected": "2125-06-18 02:30",
+          "value": 37
+        },
+        {
+          "collected": "2125-06-19 05:20",
+          "value": 28
+        }
+      ],
+      "estimated_gfr_mdrd_2125_06_17": "53 mL/min/1.73 m2 (non-African-American) / 64 mL/min/1.73 m2 (African-American) at Cr 1.3 mg/dL"
+    },
+    "summary": "Renal function is improving: serum creatinine was elevated at 1.3 mg/dL on 2125-06-17 01:45 and 2125-06-18 02:30 (reference 0.5–1.2 mg/dL), then fell by 0.4 mg/dL into the normal range at 0.9 mg/dL on 2125-06-19 05:20, accompanied by declining BUN (38 → 37 → 28 mg/dL).",
+    "gui_actions_performed": [
+      "Signed in as Physician on http://localhost:5200/?branch=gb-neon-s10-cd33a2",
+      "Opened EHR from the Workstation dock",
+      "Searched for MRN N931724 via quick search and opened Patient N931724's chart",
+      "Navigated to Lab results via Overview -> Index -> Labs (#/chart/.../review/labs)",
+      "Clicked 'Load more' to load all 84 lab records and reveal the full Result grid",
+      "Opened each of the three Creatinine result modals (2125-06-19 05:20, 2125-06-18 02:30, 2125-06-17 01:45) to verify exact timestamps, reference ranges, and final status; made no chart modifications"
+    ]
+  }
+}

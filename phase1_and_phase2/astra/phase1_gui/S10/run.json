@@ -1,0 +1,24 @@
+{
+  "task": "S10",
+  "title": "Creatinine laboratory trend",
+  "role": "physician",
+  "mrn": "N931724",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s10-c9f54e",
+  "started": "2026-12-16T02:57:42.919Z",
+  "exit": 0,
+  "seconds": 78,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 15,
+    "browser_click": 5,
+    "browser_type": 4
+  },
+  "tool_calls_total": 25,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 3,
+  "experienced_count": 2,
+  "predicted_count": 1
+}

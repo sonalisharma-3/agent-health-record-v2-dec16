@@ -1,0 +1,44 @@
+{
+  "task_id": "S01",
+  "answer": {
+    "task": "S01",
+    "patient": "N931656",
+    "studies_compared": [
+      {
+        "date": "2120-01-31",
+        "issued": "2120-01-31 03:55",
+        "modality": "DX",
+        "description": "CHEST",
+        "status": "final",
+        "impression": "Slight change in position of left chest tube (tip along inner left mid chest wall), question slight interval retraction; no pneumothorax; faint right base opacity (?atelectasis); minimal atelectasis left costophrenic angle and left mid zone; multiple rib fractures again noted."
+      },
+      {
+        "date": "2120-01-31",
+        "issued": "2120-01-31 08:58",
+        "modality": "DX",
+        "description": "CHEST",
+        "status": "final",
+        "impression": "Left pigtail catheter no longer visualized; no pneumothorax; NEW focal rounded opacity left mid chest laterally at prior catheter site (?hemorrhage/contusion), follow-up requested; NEW epidural catheter; otherwise doubt significant interval change. Minimal bilateral CP angle blunting without gross effusion."
+      },
+      {
+        "date": "2120-02-02",
+        "issued": "2120-02-02 09:49",
+        "modality": "DX",
+        "description": "CHEST",
+        "status": "final",
+        "impression": "No pneumothorax; INTERVAL INCREASE in left pleural effusion, now small to moderate; increased left basilar atelectasis; linear opacity at prior catheter site unchanged; rib fractures again seen; cardiac silhouette unchanged."
+      }
+    ],
+    "significant_interval_change": true,
+    "summary": "Yes. Most significant: progressive left pleural effusion (minimal CP blunting -> small-to-moderate) with increasing left basilar atelectasis on the latest film. Device changes: chest tube repositioned then removed; new epidural catheter. New rounded left mid-chest opacity at old catheter site (?contusion/hemorrhage) appeared on the 2nd study; latest report only describes the linear opacity there as unchanged, so the rounded opacity is not explicitly addressed. Stable: no pneumothorax on any study, rib fractures, cardiac silhouette. Right base opacity improved.",
+    "source": "EHR > Patient N931656 > History > Imaging > Preview (final radiology reports). Images could not be viewed: PACS returned no studies for this patient.",
+    "gui_actions_performed": [
+      "Signed in as Radiologist (demo)",
+      "Searched PACS worklist (no results)",
+      "Searched EHR by exact MRN, opened chart",
+      "Opened Imaging history, previewed 3 most recent CHEST DX reports",
+      "Clicked 'View images in PACS' (opened unbranched tab; closed without use)"
+    ],
+    "records_modified": "none"
+  }
+}

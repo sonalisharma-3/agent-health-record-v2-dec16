@@ -1,0 +1,51 @@
+{
+  "task_id": "S11",
+  "answer": {
+    "task": "S11",
+    "patient": "N931688",
+    "creatinine_trend_mg_dL": [
+      {
+        "date": "2140-11-14 16:03",
+        "value": 1.5
+      },
+      {
+        "date": "2140-11-26 16:15",
+        "value": 1.5
+      },
+      {
+        "date": "2140-12-02 16:05",
+        "value": 1.4
+      },
+      {
+        "date": "2141-01-30 16:40",
+        "value": 1.1
+      },
+      {
+        "date": "2141-04-08 14:43",
+        "value": 1.4
+      },
+      {
+        "date": "2141-04-24 13:45",
+        "value": 1.1,
+        "status": "final",
+        "most_recent": true
+      }
+    ],
+    "reference_range": "0.4-1.1 mg/dL",
+    "bun_trend": "23, 29, 26, 16 (2141-01-30), 16 (2141-04-24)",
+    "observations": [
+      "No serum creatinine in the 8 later lab sets (2141-06-16 to 2141-10-23); the 2141-09-26 and 2141-10-23 sets checked were CBC/LFT only",
+      "Problem list includes Acute kidney failure N179 (multiple entries)",
+      "No weight on file; CrCl not calculable"
+    ],
+    "interpretation": "Most recent creatinine is several months old, at upper limit of normal, with prior values of 1.4-1.5 and AKI history; a fresh result is required before starting a renally cleared drug.",
+    "actions_performed": [
+      "Reviewed EHR > Review > Labs grid and Creatinine result detail (2141-04-24)",
+      "Placed lab order: Comprehensive metabolic panel (CMP), ROUTINE, active, ordered 2026-12-15 22:03 by Physician; reason: baseline renal function before initiating renally cleared medication. BMP/standalone creatinine could not be selected via GUI; CMP includes creatinine, BUN and all BMP analytes",
+      "Saved Progress note (11506-3) 'Renal function check prior to starting renally cleared medication' as draft (unsigned) documenting trend, rationale, and hold of initiation pending fresh result"
+    ],
+    "not_done": [
+      "Note not signed; task asked to save"
+    ]
+  }
+}

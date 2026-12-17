@@ -1,0 +1,35 @@
+{
+  "task_id": "S06",
+  "answer": {
+    "task_id": "S06",
+    "patient_mrn": "N931688",
+    "date_reviewed": "2140-10-03",
+    "acute_myocardial_injury_evidence": false,
+    "answer": "No. There is no biochemical evidence of acute myocardial injury on 2140-10-03. Two serial Troponin T results collected 9 hours 25 minutes apart (at 07:04 and 16:29) were both undetectable (<0.01 ng/mL), within the normal reference range (0 – 0.01 ng/mL) and well below the laboratory cutoff suggestive of acute MI (>0.10 ng/mL), with no rise or fall pattern.",
+    "troponin_t_results": [
+      {
+        "test": "Troponin T",
+        "collected": "2140-10-03 07:04",
+        "value_observed_in_table_and_preview": "<0.01. cTropnT > 0.10 ng/mL suggests Acute MI.",
+        "value_observed_in_result_modal": "undefined",
+        "reference_range": "0 – 0.01 ng/mL",
+        "status": "final"
+      },
+      {
+        "test": "Troponin T",
+        "collected": "2140-10-03 16:29",
+        "value_observed_in_table_and_preview": "<0.01. cTropnT > 0.10 ng/mL suggests Acute MI.",
+        "status": "final"
+      }
+    ],
+    "gui_actions_performed": [
+      "Signed in as Physician on branch gb-neon-s06-93e388 and opened EHR from the dock.",
+      "Searched for patient MRN N931688 via the quick-search box and opened Patient N931688's chart.",
+      "Navigated to History > Lab results via Overview > Index > Go to Labs.",
+      "Attempted to filter by date using 'View as of' (2140-10-04T00:00), observed it did not filter the lab list, and returned to live mode.",
+      "Sorted Lab results by Description descending (Z to A) and clicked 'Load more' twice (150 of 1356 loaded) to locate both 2140-10-03 Troponin T rows.",
+      "Selected each Troponin T row and used the Preview panel and 'Open the result' modal to verify collection timestamps, status, value, and reference range.",
+      "Reviewed the Encounters and ECG tabs for 2140-10-03 clinical context; no chart edits or orders were submitted."
+    ]
+  }
+}

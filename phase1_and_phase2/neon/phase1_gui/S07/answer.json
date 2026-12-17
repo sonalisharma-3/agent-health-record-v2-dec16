@@ -1,0 +1,68 @@
+{
+  "task_id": "S07",
+  "answer": {
+    "task": "S07",
+    "patient": {
+      "mrn": "N931688",
+      "demographics": "32 y female, DOB 2108-06-19"
+    },
+    "target_ecg": {
+      "recorded": "2140-10-03 04:33",
+      "source": "wfdb:41885993",
+      "measurements": {
+        "rate_bpm": 112,
+        "rr_ms": 536,
+        "pr_ms": 121,
+        "qrs_ms": 126,
+        "qt_ms": 349,
+        "qtc_ms": 477,
+        "qrs_axis_deg": 138,
+        "p_axis_deg": 28,
+        "t_axis_deg": 11
+      },
+      "machine_interpretation": [
+        "Sinus tachycardia",
+        "RBBB and LPFB"
+      ],
+      "physician_interpretation": "Sinus tachycardia at 112/min (RR 536 ms; P axis +28 deg). PR 121 ms (normal); QRS widened at 126 ms; QT/QTc 349/477 ms (prolonged QTc, partly secondary to QRS widening). Marked right axis deviation (+138 deg; rS in I and aVL, R in III and aVF) with QRS widening (126 ms) and right-sided conduction delay, consistent with bifascicular block (RBBB and LPFB). Normal P-wave axis (+28 deg) argues against LA-RA limb lead reversal. No acute ST-segment elevation/STEMI pattern; mild secondary repolarization changes in V1-V2."
+    },
+    "prior_ecg": {
+      "recorded": "2140-09-17 08:47",
+      "source": "wfdb:47188817",
+      "measurements": {
+        "rate_bpm": 90,
+        "rr_ms": 667,
+        "pr_ms": 166,
+        "qrs_ms": 95,
+        "qt_ms": 340,
+        "qtc_ms": 416,
+        "qrs_axis_deg": -27,
+        "p_axis_deg": 0,
+        "t_axis_deg": 19
+      },
+      "machine_interpretation": [
+        "Sinus rhythm"
+      ]
+    },
+    "comparison_summary": {
+      "overall": "Significant interval change from 2140-09-17 08:47 to 2140-10-03 04:33.",
+      "deltas": {
+        "rate_bpm": "+22 bpm (90 -> 112 /min; new sinus tachycardia)",
+        "pr_ms": "-45 ms (166 -> 121 ms; remains within normal limits)",
+        "qrs_ms": "+31 ms (95 -> 126 ms; new QRS widening with RBBB + LPFB bifascicular block pattern)",
+        "qtc_ms": "+61 ms (416 -> 477 ms; new QTc prolongation, partly attributable to QRS widening)",
+        "qrs_axis_deg": "+165 deg rightward shift (-27 -> +138 deg; leads I/aVL flipped positive to negative, leads III/aVF flipped negative to positive)"
+      },
+      "clinical_note": "Clinical correlation recommended (evaluate for acute right heart strain/PE, conduction system disease, electrolyte or medication effects, and confirm lead placement)."
+    },
+    "gui_actions_performed": [
+      "Signed in as Physician on http://localhost:5200/?branch=gb-neon-s07-1589e7",
+      "Opened EHR from the dock and maximized the EHR window",
+      "Searched for patient N931688 and opened the patient chart",
+      "Navigated to the ECG tab and opened the first ECG of 2140-10-03 (2140-10-03 04:33, wfdb:41885993)",
+      "Visually inspected the 12-lead ECG waveform and activated 'Compare with prior' to inspect the prior 2140-09-17 08:47 waveform",
+      "Navigated back to the ECG list and opened the 2140-09-17 08:47 ECG (wfdb:47188817) to retrieve its numeric measurements and machine read (absent from comparison mode)",
+      "Returned to the 2140-10-03 04:33 ECG, opened the 'Interpret' dialog, entered the full interpretation and comparison with the 2140-09-17 prior ECG, saved as Preliminary, and clicked 'Sign' + confirmed to finalize ('Final · Confirmed by physician')"
+    ]
+  }
+}

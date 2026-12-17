@@ -1,0 +1,24 @@
+{
+  "task_id": "S11",
+  "answer": {
+    "patient": "N931688",
+    "role": "Physician",
+    "status": "Partially completed",
+    "creatinine_trend": [
+      {
+        "date": "2141-01-30",
+        "value": 1.1
+      },
+      {
+        "date": "2141-04-08",
+        "value": 1.4
+      },
+      {
+        "date": "2141-04-24",
+        "value": 1.1
+      }
+    ],
+    "lab_order": "Still needed. The EHR rejected the free-text BMP order and showed no selectable BMP or creatinine catalogue match.",
+    "note": "Saved “Renal function before medication initiation” as a draft. It documents the trend, the unconfirmed order, and the plan to defer therapy until a fresh BMP/creatinine can guide dosing. The draft count increased from 3 to 4."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "task": "S14",
+  "title": "Check whether a CT angiogram needs prior authorization",
+  "role": "billing",
+  "mrn": "N931724",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s14-45a250",
+  "started": "2026-12-16T04:00:56.941Z",
+  "exit": 0,
+  "seconds": 230,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 29,
+    "read_file": 12
+  },
+  "tool_calls_total": 41,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 9,
+  "experienced_count": 5,
+  "predicted_count": 4
+}

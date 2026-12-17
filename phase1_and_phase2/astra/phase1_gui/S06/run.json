@@ -1,0 +1,25 @@
+{
+  "task": "S06",
+  "title": "Troponin review",
+  "role": "physician",
+  "mrn": "N931688",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s06-b7018d",
+  "started": "2026-12-16T02:54:47.198Z",
+  "exit": 0,
+  "seconds": 76,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 21,
+    "browser_click": 6,
+    "browser_type": 2,
+    "browser_fill_form": 1
+  },
+  "tool_calls_total": 31,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 2,
+  "experienced_count": 1,
+  "predicted_count": 1
+}

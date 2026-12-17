@@ -1,0 +1,11 @@
+{
+  "task_id": "S16",
+  "answer": {
+    "patient": "N931731",
+    "requested_case": "AU7411BF04",
+    "denial": "Plan 1 (Medicare Advantage) denied INPT-ADMIT because it found no precertification before the 2114-06-20 inpatient admission. Its notice cites a precertification requirement for elective admissions.",
+    "chart_review": "The chart records one admission and zero ED visits. The ACUTE encounter had a completed bed movement from 2114-06-20 09:32 to 2114-06-21 13:47. The chart summary showed no notes.",
+    "appeal_assessment": "An appeal is not supported by the records reviewed. They confirm the stay but do not document prior approval or an emergency or other nonelective circumstance that would challenge the cited criterion. The ACUTE label alone does not establish urgency. Whether the admission was elective remains unverified.",
+    "actions": "Signed in as Billing specialist, opened the patient's denied authorization and denial letter, then reviewed the chart summary, encounter list and bed movement. No appeal was submitted and no record was changed."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "task_id": "S18",
+  "answer": {
+    "task": "S18",
+    "patient": "N931738",
+    "slide": "MSB-01188-01-02.svs (Slides without a case)",
+    "slide_properties": "59759 x 43678 px, 0.2523 µm/px, 3 levels",
+    "largest_fragment": "Bottom (third) elongated core-like fragment in fit view; longest and widest of three fragments",
+    "longest_dimension_mm": 13.66,
+    "measurement_method": "Ruler tool, straight tip-to-tip line from the fragment's lower-left tip to its upper-right tip at 0.52x (Fit) view; precision approx ±0.1-0.2 mm",
+    "actions_performed": [
+      "Signed in as Pathologist (demo)",
+      "Opened Pathology > Worklist > Slides without a case > Open MSB-01188-01-02.svs",
+      "Fit view",
+      "Accidentally created a 0.0 µm ruler annotation; removed it with 'Clear annotations' (it was the only annotation)",
+      "Created ruler annotation, Length 13.66 mm; toolbar confirms '1 saved annotation'",
+      "Returned to Navigate mode"
+    ],
+    "final_saved_annotations": 1
+  }
+}

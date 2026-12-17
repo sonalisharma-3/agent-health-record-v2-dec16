@@ -1,0 +1,42 @@
+{
+  "task_id": "S17",
+  "answer": {
+    "task": "S17",
+    "patient": "N931656",
+    "status": "completed",
+    "appointment": {
+      "patient": "Patient N931656 · N931656",
+      "type": "Follow-up",
+      "start": "2026-12-16T07:00",
+      "duration_minutes": 30,
+      "provider": "Pulmonary/Thoracic Clinic",
+      "location": "Clinic A",
+      "reason": "Pulmonary/thoracic follow-up: rib fractures and traumatic pneumothorax",
+      "resulting_status": "booked"
+    },
+    "within_30_days": true,
+    "conflict_check": "Week grid 2026-12-14 to 2026-12-20 showed no appointments; Day list for 2026-12-16 showed 'No appointments on this day' before booking; no conflict alert on Book. Later weeks were not checked. Provider calendars and clinic hours are not visible in the GUI.",
+    "chart_context_observed": [
+      "Active problems include: Closed fracture of seven ribs 80707; FX MULT RIBS NOS-CLOSED 80709; Traumatic pneumothorax without mention of open wound into thorax 8600",
+      "No open encounter; recent encounters dated 2120-01-30 (ACUTE, EMER, EMER), all finished",
+      "Referrals link returned to Summary for the Scheduler role; no follow-up order or referral seen",
+      "Messages tab opened but its rows were not read"
+    ],
+    "assumptions": [
+      "Provider field is free text with no directory; entered the service label 'Pulmonary/Thoracic Clinic' rather than inventing a clinician name",
+      "'Next available' taken as the earliest future empty slot on the grid (07:00 on the app's current date, 2026-12-16); clinic hours and provider availability are not shown",
+      "Location left at the form default 'Clinic A'",
+      "Duration left at the form default of 30 minutes"
+    ],
+    "gui_actions": [
+      "Signed in via 'Try as Scheduler'",
+      "Opened EHR, which landed on Schedule",
+      "Opened and cancelled the Book appointment dialog to inspect its fields",
+      "Searched N931656 and opened the chart Summary",
+      "Tried the Referrals link (bounced to Summary) and opened the Messages tab",
+      "Returned to Schedule; reviewed the Week grid and the Day list for 2026-12-16",
+      "Book appointment: selected patient N931656, type Follow-up, start 2026-12-16 07:00, provider and reason entered, clicked Book",
+      "Verified the 'Appointment booked' toast and the Day list row with status 'booked'"
+    ]
+  }
+}

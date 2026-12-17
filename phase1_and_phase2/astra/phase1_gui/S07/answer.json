@@ -1,0 +1,10 @@
+{
+  "task_id": "S07",
+  "answer": {
+    "patient": "N931688",
+    "ecg": "2140-10-03 04:33",
+    "prior_ecg": "2140-09-17 08:47",
+    "interpretation": "Sinus tachycardia at 112 bpm with new bifascicular block (right bundle branch block and left posterior fascicular block). The prior ECG showed sinus rhythm at 90 bpm. QRS widened from 95 to 126 ms, QRS axis shifted from −27° to +138°, and reported QTc increased from 416 to 477 ms.",
+    "actions": "Opened the earlier of the two October 3 ECGs, used Compare with prior, reviewed the September 17 study details, and saved the interpretation on the 04:33 ECG. Verified the saved text in the Interpretation panel."
+  }
+}

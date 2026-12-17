@@ -1,0 +1,48 @@
+{
+  "task_id": "S04",
+  "answer": {
+    "task": "S04",
+    "patient": "N931737",
+    "study": {
+      "description": "CT pulmonary angiogram",
+      "accession": "NII261114201532",
+      "date": "2026-11-14 15:15",
+      "series": 1,
+      "images": 358,
+      "status_at_open": "Unread"
+    },
+    "findings": {
+      "pulmonary_embolism": "Not seen. Main pulmonary artery, bifurcation, right and left main pulmonary arteries and visible lobar branches opacify homogeneously with no filling defect on sampled axial images 190-220.",
+      "rv_strain": "Not seen. Right ventricle smaller than left ventricle by visual estimate on images 130 and 150; interventricular septum not flattened or bowed. No RV/LV ratio measured.",
+      "pleural_effusion": "Present, left-sided, posterior/dependent, with adjacent enhancing collapsed left lower lobe (compressive atelectasis). No right effusion on sampled slices.",
+      "laterality_basis": "Inferred from anatomy (descending aorta on the effusion side); the image pane shows no L/R orientation markers."
+    },
+    "limitations": [
+      "Sampled review only: axial images 130, 150, 170, 180, 190, 200, 210, 220 of 358; small segmental or subsegmental emboli not excluded.",
+      "Lung bases, apices and coronal/sagittal reformats not reviewed.",
+      "Read from browser screenshots at 165% zoom in a manually set window (W 642 / L 110)."
+    ],
+    "measurement_saved": {
+      "tool": "Length",
+      "value_mm": 35.8,
+      "name": "Left pleural effusion depth",
+      "location": "series 1, image 170 (Loc -101.1 mm)",
+      "persistence_evidence": "Toolbar shows '1 saved measurement'; Measurements panel lists 'Length 35.8 mm (series 1, image 170)'"
+    },
+    "gui_actions": [
+      "Signed in via 'Try as Radiologist'",
+      "Opened PACS from the dock and filtered the worklist by N931737",
+      "Opened the study 'CT pulmonary angiogram'",
+      "Switched layout to 1 x 1, applied the Mediastinum preset, then adjusted window/level by drag to W 642 / L 110",
+      "Zoomed to 165% and paged through axial images with Page Up / Page Down",
+      "Drew a Length measurement on image 170 across the left pleural effusion (35.8 mm)",
+      "Opened the Measurements panel and named the measurement 'Left pleural effusion depth'"
+    ],
+    "not_done": [
+      "No report drafted or signed",
+      "'Save as DICOM SR' not clicked",
+      "'Add to report' not clicked",
+      "Study priority and critical-finding flag left unchanged"
+    ]
+  }
+}

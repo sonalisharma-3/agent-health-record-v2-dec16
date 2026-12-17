@@ -1,0 +1,44 @@
+{
+  "task_id": "S04",
+  "answer": {
+    "task_id": "S04",
+    "patient_mrn": "N931737",
+    "study": {
+      "description": "CT pulmonary angiogram",
+      "accession": "NII261114201532",
+      "date_time": "2026-11-14 15:15",
+      "modality": "CT",
+      "body_part": "CHEST",
+      "series_count": 1,
+      "image_count": 358,
+      "slice_thickness_mm": 0.7
+    },
+    "findings": {
+      "pulmonary_embolism": {
+        "present": true,
+        "summary": "Bilateral interlobar / lower lobe acute pulmonary embolism with distinct intraluminal filling defects in the left interlobar/lower lobe pulmonary artery and right interlobar/lower lobe pulmonary artery (clearly seen on slices 198-208, e.g., image 203, Loc -78.0 mm). Main PA and proximal right/left main PAs are opacified without central saddle embolus."
+      },
+      "rv_strain": {
+        "present": false,
+        "summary": "No CT evidence of RV strain on four-chamber axial views (slices 128-148, Loc -116.5 to -130.5 mm): RV diameter is smaller than LV diameter (RV/LV < 1.0) and the interventricular septum maintains normal convexity toward the RV without flattening or leftward bowing."
+      },
+      "pleural_effusion": {
+        "present": true,
+        "side": "left",
+        "severity": "moderate-to-large",
+        "associated_findings": "Compressive/passive atelectasis of the left lower lobe; no right pleural effusion.",
+        "measured_ap_depth_mm": 43.7,
+        "measurement_slice": "Series 1, Image 203 (Loc -78.0 mm)"
+      }
+    },
+    "gui_actions_performed": [
+      "Signed in as Radiologist on branch gb-neon-s04-6ae2f8",
+      "Opened PACS from the workstation dock and filtered worklist by MRN N931737",
+      "Selected and opened CT pulmonary angiogram (Accession NII261114201532)",
+      "Switched layout to 1 x 1 (Single), zoomed to 182%, and manually adjusted W/L to vascular/PE window (W 784, L 243)",
+      "Reviewed pulmonary arteries, cardiac chambers, and pleural spaces across slices 128-238",
+      "Measured left pleural effusion AP depth (43.7 mm) on Series 1, Image 203 using the Length tool",
+      "Opened Measurements panel, labeled measurement 'Left pleural effusion AP depth', and clicked 'Save as DICOM SR' (confirmed: '1 measurement saved as a DICOM structured report')"
+    ]
+  }
+}

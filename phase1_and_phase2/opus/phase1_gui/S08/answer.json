@@ -1,0 +1,22 @@
+{
+  "task_id": "S08",
+  "answer": {
+    "patient": "N931635",
+    "opioid_administered": "Morphine Sulfate",
+    "doses_given": 5,
+    "dose_each": "2.5 mg (displayed as 2.500000176951289 mg)",
+    "total_dose": "12.5 mg",
+    "administration_date": "2146-12-15 (all 5)",
+    "status": "completed (all 5)",
+    "opioids_ordered_but_not_administered": [
+      "Oxycodone-Acetaminophen 5mg/325mg Tablet (orders 2146-12-15 10:17 and 2146-12-16 11:36)",
+      "TraMADOL (Ultram) 50mg Tablet (order 2146-12-17 19:02)"
+    ],
+    "morphine_orders": [
+      "Morphine Sulfate 2mg Syringe (2146-12-15 10:17)",
+      "Morphine Sulfate 5 mg Vial (2146-12-15 10:17)"
+    ],
+    "source": "EHR > Chart > History > Administrations (all 58 records loaded via 'Load more'); EHR > Medications (Past)",
+    "gui_actions_performed": "Read-only review; nothing saved or submitted"
+  }
+}

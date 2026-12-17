@@ -1,0 +1,39 @@
+{
+  "task_id": "S03",
+  "answer": {
+    "task_id": "S03",
+    "patient_mrn": "N931758",
+    "study": {
+      "date": "2019-02-06 04:00",
+      "modality": "DX",
+      "description": "CHEST (PORTABLE AP)",
+      "accession": "CXP17102001",
+      "series": "1: AP (1 image, JPEG baseline)",
+      "pixel_spacing_displayed": "1.00 x 1.00 mm"
+    },
+    "measurements": {
+      "cardiac_transverse_diameter": {
+        "label": "Cardiac transverse diameter",
+        "canvas_value": "132 px",
+        "panel_value": "131.9 mm"
+      },
+      "internal_thoracic_diameter": {
+        "label": "Internal thoracic diameter",
+        "canvas_value": "263 px",
+        "panel_value": "263.0 mm"
+      },
+      "cardiothoracic_ratio": 0.502,
+      "cardiothoracic_ratio_percent": "50.2%",
+      "clinical_interpretation": "Normal/borderline CTR (~0.50) on a portable AP chest radiograph, where AP geometric magnification slightly enlarges the cardiac silhouette; consistent with the signed report ('The heart size is normal')."
+    },
+    "gui_actions_performed": [
+      "Signed in as Radiologist via 'Try as Radiologist' on http://localhost:5200/?branch=gb-neon-s03-e7d33c.",
+      "Opened PACS from the Dock, switched worklist from 'To be reported' to 'All studies', and filtered by 'N931758'.",
+      "Opened the 2019-02-06 04:00 'CHEST (PORTABLE AP)' study (accession CXP17102001).",
+      "Selected the Length measurement tool and drew two horizontal length measurements across the maximum transverse cardiac silhouette (131.9 mm / 132 px) and the maximum internal thoracic rib-to-rib diameter (263.0 mm / 263 px).",
+      "Opened the Measurements panel, labeled the measurements 'Cardiac transverse diameter' and 'Internal thoracic diameter', and clicked 'Save as DICOM SR'.",
+      "Closed the study back to the worklist and reopened it to confirm both saved measurements persisted on the image."
+    ],
+    "saved": true
+  }
+}

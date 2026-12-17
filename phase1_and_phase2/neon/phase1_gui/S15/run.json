@@ -1,0 +1,23 @@
+{
+  "task": "S15",
+  "title": "Insurance coverage and precertification review",
+  "role": "billing",
+  "mrn": "N931656",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s15-9fb351",
+  "started": "2026-12-16T04:01:24.088Z",
+  "exit": 0,
+  "seconds": 188,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 26,
+    "read_file": 10
+  },
+  "tool_calls_total": 36,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 9,
+  "experienced_count": 5,
+  "predicted_count": 4
+}

@@ -1,0 +1,21 @@
+You are completing a real clinical workflow task inside Healthcare InSilico using ONLY the graphical web interface in your headless browser.
+
+Hospital website: http://localhost:5200/?branch=gb-astra-s03-0d8cd7
+Sign in by clicking the "Radiologist" button (role: radiologist). Keep ?branch=gb-astra-s03-0d8cd7 on every URL you visit.
+
+TASK S03 — Measure cardiothoracic ratio (Role: Radiologist, Patient: N931758, Apps: PACS)
+In PACS, open patient N931758's frontal AP chest X-ray from 2019-02-06, measure the cardiothoracic ratio, and save your measurements on the image.
+
+STRICT RULES:
+- Use ONLY the supplied browser GUI tools (navigate, snapshot, click, type, fill, select, drag, screenshot).
+- Do NOT execute JavaScript, inspect network requests, call API/FHIR endpoints, open file:// URLs, run shell commands, or read code/data files.
+- Complete the task strictly through the GUI on your ?branch=gb-astra-s03-0d8cd7 copy (only save/submit what the task asks for).
+- Do not invent findings or values; report only what you observe in the chart/images.
+- Aim to complete cleanly within ~60 browser steps; if you hit a genuine GUI dead-end, stop and report it clearly in your friction log.
+
+REQUIRED FINAL OUTPUT (include BOTH fenced JSON blocks at the end of your response):
+1. A ```json:answer fenced block with your concise structured task answer and any actions performed in the GUI.
+2. A ```json:friction fenced block containing a JSON array of friction objects covering BOTH:
+   - "kind": "experienced" — every friction you ACTUALLY encountered in the GUI (with exact screen/step evidence and cost in clicks/time/errors)
+   - "kind": "predicted" — frictions you predict will hurt other tasks, other roles, or future agents/humans on this platform
+   Each object must have keys: id, kind ("experienced"|"predicted"), type (one of: broken functionality; difficult UI; repetitive actions; repeated information gathering; fragmented information; memory burden; manual comparison; hidden temporal relationships; information overload; missing context; conflicting evidence; unclear provenance; hidden uncertainty or missingness; manual calculation; missing capability; poor representation; unclear system state; coordination gaps; dependency management; stale information; error-prone entry; poor recovery; cross-role mismatch; competing priorities), where, what, evidence, cost, also_hits (array of strings).

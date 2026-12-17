@@ -1,0 +1,9 @@
+{
+  "task_id": "S20",
+  "answer": {
+    "patient": "N931656",
+    "report": "Latest finalized chest X-ray, 2120-02-02",
+    "action": "Sent a portal message titled “Your chest X-ray results” and verified the EHR displayed “Message sent.”",
+    "message": "Your chest X-ray shows no air trapped around your lung. The fluid around your left lung has increased and is now small to moderate in amount. The bottom of that lung is also less fully expanded. The broken ribs on your left side are still visible. Please contact your care team today to review your breathing and decide when to repeat the X-ray. Seek emergency care if you develop severe shortness of breath or sudden, severe chest pain."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "task": "S07",
+  "title": "Interpret an ECG and compare with the prior",
+  "role": "physician",
+  "mrn": "N931688",
+  "model": "opus",
+  "branch": "gb-opus-s07-d3a076",
+  "started": "2026-12-16T02:58:51.931Z",
+  "exit": 0,
+  "seconds": 75,
+  "turns": 42,
+  "cost_usd": 0.5938480000000002,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 12,
+    "mcp__browser__browser_click": 14,
+    "mcp__browser__browser_snapshot": 8,
+    "mcp__browser__browser_type": 3,
+    "mcp__browser__browser_take_screenshot": 3
+  },
+  "tool_calls_total": 41,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 8,
+  "experienced_count": 5,
+  "predicted_count": 3
+}

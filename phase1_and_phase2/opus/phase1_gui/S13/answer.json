@@ -1,0 +1,53 @@
+{
+  "task_id": "S13",
+  "answer": {
+    "task": "S13",
+    "patient": "N931688",
+    "admission_window": "2137-06-19 to 2137-06-22",
+    "source": "EHR > Chart > History > Administrations (all 289 rows loaded); Summary/Allergies banner; History > Lab results trend grid",
+    "administrations": {
+      "insulin_humalog_lispro": {
+        "doses": 6,
+        "detail": [
+          "2137-06-20: 2u, 4u, 6u, 10u",
+          "2137-06-21: 3u, 6u"
+        ]
+      },
+      "insulin_glargine": {
+        "doses": 3,
+        "detail": [
+          "2137-06-20: 10u, 20u",
+          "2137-06-21: 15u"
+        ]
+      },
+      "insulin_regular": {
+        "doses": 8,
+        "detail": [
+          "2137-06-19: 9.40u, 2.70u, 4.75u",
+          "2137-06-20: 2.00u, 3.10u, 3.97u, 17.90u, 3.75u"
+        ],
+        "note": "Each entry is paired with an NaCl 0.9% entry of the same number in ml and has a fractional amount, which suggests an IV infusion charted as rate segments, not discrete boluses (inference, not stated in the chart)"
+      },
+      "total_insulin_administration_records": 17,
+      "heparin_sodium_prophylaxis": {
+        "doses": 5,
+        "detail": [
+          "2137-06-20: 2",
+          "2137-06-21: 2",
+          "2137-06-22: 1"
+        ],
+        "dose_shown_as": "1 dose (strength not displayed)"
+      },
+      "all_status": "completed"
+    },
+    "allergies": "None recorded: banner says 'Allergies not recorded', sidebar says 'Not on File', Summary says 'Not recorded'. Undocumented, not confirmed NKDA.",
+    "most_recent_creatinine": {
+      "value": 1.1,
+      "units": "not displayed (likely mg/dL)",
+      "datetime": "2141-04-24 13:45",
+      "prior_values": "1.5 (2140-11-14), 1.5 (2140-11-26), 1.4 (2140-12-02), 1.1 (2141-01-30), 1.4 (2141-04-08)",
+      "note": "No creatinine from the 2137 admission is in the chart; later panels to 2141-10-23 do not include creatinine; only 50 of 1356 list rows were loaded, so this relies on the trend grid"
+    },
+    "gui_actions_performed": "Read-only review; nothing saved or submitted"
+  }
+}

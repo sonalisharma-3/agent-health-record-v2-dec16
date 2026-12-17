@@ -1,0 +1,29 @@
+{
+  "task": "S14",
+  "title": "Check whether a CT angiogram needs prior authorization",
+  "role": "billing",
+  "mrn": "N931724",
+  "model": "opus",
+  "branch": "gb-opus-s14-cf33bf",
+  "started": "2026-12-16T03:06:07.074Z",
+  "exit": 0,
+  "seconds": 55,
+  "turns": 34,
+  "cost_usd": 0.46190900000000007,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 10,
+    "mcp__browser__browser_click": 10,
+    "mcp__browser__browser_snapshot": 5,
+    "mcp__browser__browser_select_option": 2,
+    "mcp__browser__browser_take_screenshot": 4,
+    "mcp__browser__browser_type": 1
+  },
+  "tool_calls_total": 33,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 7,
+  "experienced_count": 5,
+  "predicted_count": 2
+}

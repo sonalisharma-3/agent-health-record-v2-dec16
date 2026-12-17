@@ -1,0 +1,9 @@
+{
+  "task_id": "S06",
+  "answer": {
+    "patient": "N931688",
+    "date": "2140-10-03",
+    "assessment": "Indeterminate. I could not verify the troponin T values for this date, so I cannot establish or exclude acute myocardial injury.",
+    "gui_actions": "Signed in as Physician, opened the patient's EHR Labs view, reviewed the result grid, and set View as of to 2140-10-03 23:59. No clinical data were entered or submitted."
+  }
+}

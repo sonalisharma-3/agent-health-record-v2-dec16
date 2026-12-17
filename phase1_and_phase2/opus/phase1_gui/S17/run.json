@@ -1,0 +1,29 @@
+{
+  "task": "S17",
+  "title": "Schedule a follow-up appointment",
+  "role": "scheduler",
+  "mrn": "N931656",
+  "model": "opus",
+  "branch": "gb-opus-s17-10aa89",
+  "started": "2026-12-16T03:07:08.050Z",
+  "exit": 0,
+  "seconds": 81,
+  "turns": 49,
+  "cost_usd": 0.8807488,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 12,
+    "mcp__browser__browser_click": 18,
+    "mcp__browser__browser_snapshot": 7,
+    "mcp__browser__browser_take_screenshot": 8,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_fill_form": 1
+  },
+  "tool_calls_total": 48,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 10,
+  "experienced_count": 7,
+  "predicted_count": 3
+}

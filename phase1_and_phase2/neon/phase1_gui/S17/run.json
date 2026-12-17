@@ -1,0 +1,23 @@
+{
+  "task": "S17",
+  "title": "Schedule a follow-up appointment",
+  "role": "scheduler",
+  "mrn": "N931656",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s17-74af2d",
+  "started": "2026-12-16T04:04:48.971Z",
+  "exit": 0,
+  "seconds": 289,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "read_file": 25,
+    "call_mcp_tool": 35
+  },
+  "tool_calls_total": 60,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 10,
+  "experienced_count": 7,
+  "predicted_count": 3
+}

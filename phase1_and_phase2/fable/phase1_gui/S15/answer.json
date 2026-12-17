@@ -1,0 +1,62 @@
+{
+  "task_id": "S15",
+  "answer": {
+    "patient": "N931656",
+    "active_plan": {
+      "name": "Plan 1 (Medicare Advantage)",
+      "rank": "Primary",
+      "insurer": "Insurer 1",
+      "member_number": "514111106",
+      "effective_from": "2026-01-01",
+      "deductible": "$0.00 met of $500.00",
+      "out_of_pocket": "$0.00 of $5,500.00",
+      "how_assigned": "payer mix, seed 20261201"
+    },
+    "plan_setup": {
+      "needs_authorization_codes": [
+        "J0885",
+        "J0881",
+        "S2152",
+        "71275",
+        "1364430",
+        "LTCH-ADMIT",
+        "71250",
+        "71260",
+        "INPT-ADMIT",
+        "72148"
+      ],
+      "inpatient_admission_code_on_list": "INPT-ADMIT",
+      "deadlines_from": "42 CFR 422.568, 422.572, 422.582, 422.590; CMS-0057-F"
+    },
+    "policy_reviewed": {
+      "title": "Inpatient admission precertification (SIMULATED policy)",
+      "id": "SIM-INPT-PRECERT",
+      "listed_version": "1",
+      "status": "Confirmed",
+      "source": "SIMULATED for the TDD study",
+      "applies_to": "INPT-ADMIT (local)",
+      "required_documents": [],
+      "criteria": [
+        {
+          "id": "emergency",
+          "exception": true,
+          "text": "EXCEPTION: admission through the emergency department for an emergency medical condition (no precertification needed)"
+        },
+        {
+          "id": "precert",
+          "text": "Precertification obtained before an elective admission"
+        }
+      ]
+    },
+    "elective_inpatient_admission_requires_precertification": true,
+    "emergency_admissions": "Exempt: admission through the emergency department for an emergency medical condition is a policy exception and needs no precertification.",
+    "conclusion": "Under Plan 1 (Medicare Advantage), an elective inpatient admission (INPT-ADMIT) requires precertification obtained before the admission; emergency admissions via the ED for an emergency medical condition do not.",
+    "gui_actions": [
+      "Signed in as Billing specialist and opened EHR (landed on Billing / Business office)",
+      "Coverage tab: selected Patient N931656 and read the primary plan",
+      "Set-up tab: read the Plans table and Medical policies table",
+      "Clicked the 'Inpatient admission precertification (SIMULATED policy)' row, read the criteria in the 'Confirm a policy' dialog, then pressed Cancel"
+    ],
+    "data_modified": false
+  }
+}

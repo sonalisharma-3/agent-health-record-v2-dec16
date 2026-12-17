@@ -1,0 +1,11 @@
+{
+  "task_id": "S18",
+  "answer": {
+    "patient": "N931738",
+    "slide": "MSB-01188-01-02.svs",
+    "largest_fragment": "Lowermost tissue fragment",
+    "longest_dimension_mm": 13.68,
+    "action": "Used the Ruler to measure the straight-line distance from the fragment’s left tip to its upper-right tip.",
+    "verification": "The viewer displayed “Length 13.68 mm” and “1 saved annotation”."
+  }
+}

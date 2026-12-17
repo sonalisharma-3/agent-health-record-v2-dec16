@@ -1,0 +1,50 @@
+{
+  "task_id": "S07",
+  "answer": {
+    "task": "S07",
+    "patient_mrn": "N931688",
+    "ecg_interpreted": {
+      "recorded": "2140-10-03 04:33",
+      "source": "wfdb:41885993",
+      "selection_reason": "Two ECGs on 2140-10-03 (04:33 and 06:22); 04:33 is the first"
+    },
+    "prior_ecg": {
+      "recorded": "2140-09-17 08:47",
+      "source": "wfdb:47188817"
+    },
+    "measurements_current": {
+      "rate_per_min": 112,
+      "pr_ms": 121,
+      "qrs_ms": 126,
+      "qt_ms": 349,
+      "qtc_ms": 477,
+      "axis_deg": 138,
+      "origin": "device values pre-filled in the form, left unchanged"
+    },
+    "measurements_prior": {
+      "rate_per_min": 90,
+      "pr_ms": 166,
+      "qrs_ms": 95,
+      "qt_ms": 340,
+      "qtc_ms": 416,
+      "axis_deg": -27,
+      "machine_read": "Sinus rhythm"
+    },
+    "interpretation_summary": "Sinus tachycardia 112/min (device read; P waves hard to confirm in limb leads due to baseline artifact). QRS prolonged at 126 ms, QTc prolonged at 477 ms, right axis deviation at 138 deg (lead I predominantly negative, III positive). V1-V3 predominantly negative with poor R-wave progression; RS complexes with upright T waves in V4-V6. No definite ST elevation. Device reads RBBB and LPFB; typical rSR' in V1 not clearly seen on this low-amplitude, artifact-limited tracing.",
+    "comparison_summary": "Versus 2140-09-17: rate faster (90 to 112), QRS newly widened (95 to 126 ms), axis shifted from -27 to 138 deg with reversal of QRS polarity in leads I and III, QTc longer (416 to 477 ms), PR shorter (166 to 121 ms), smaller lateral precordial R waves. New conduction abnormality and right axis deviation; real change versus limb lead misplacement not distinguishable from the tracing; clinical correlation and repeat ECG with verified lead placement recommended.",
+    "critical_finding": "none entered (field left blank)",
+    "actions_performed": [
+      "Signed in as Physician and opened EHR",
+      "Searched MRN N931688 and opened the chart, ECG tab",
+      "Opened the 2140-10-03 04:33 ECG and reviewed the trace at 3x, 4x and 6x zoom",
+      "Used 'Compare with prior' for the side-by-side with 2140-09-17 08:47",
+      "Opened the 2140-09-17 08:47 ECG to read its measurements and device read (nothing saved on it)",
+      "Opened 'Interpret' on the 2140-10-03 04:33 ECG, entered the interpretation with comparison, clicked 'Save interpretation'"
+    ],
+    "final_state": "Toast 'Interpretation saved as preliminary'; status shows Preliminary with 'Edit interpretation' and 'Sign' buttons. Not signed.",
+    "not_done": [
+      "Did not click Sign (task asked only to save)",
+      "Did not re-measure intervals with calipers; numeric fields are device values"
+    ]
+  }
+}

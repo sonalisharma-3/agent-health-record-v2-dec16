@@ -1,0 +1,12 @@
+{
+  "task_id": "S04",
+  "answer": {
+    "patient": "N931737",
+    "study": "CT pulmonary angiogram",
+    "accession": "NII261114201532",
+    "pulmonary_embolism": "No central pulmonary embolus identified on the reviewed images. Distal emboli were not excluded.",
+    "rv_strain": "No obvious RV enlargement or septal bowing on the reviewed axial images.",
+    "pleural_effusion": "Moderate left pleural effusion layering posteriorly.",
+    "annotation": "Saved a 39.2 mm length measurement across the posterior left pleural fluid on axial series 1, image 179 of 358. PACS confirmed 1 saved measurement."
+  }
+}

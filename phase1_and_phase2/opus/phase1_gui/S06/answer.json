@@ -1,0 +1,27 @@
+{
+  "task_id": "S06",
+  "answer": {
+    "task": "S06 Troponin review",
+    "patient": "N931688",
+    "date_reviewed": "2140-10-03",
+    "troponin_T_results": [
+      {
+        "collected": "2140-10-03 07:04",
+        "value": "<0.01",
+        "lab_comment": "cTropnT > 0.10 ng/mL suggests Acute MI.",
+        "status": "final"
+      },
+      {
+        "collected": "2140-10-03 16:29",
+        "value": "<0.01",
+        "lab_comment": "cTropnT > 0.10 ng/mL suggests Acute MI.",
+        "status": "final"
+      }
+    ],
+    "evidence_of_acute_myocardial_injury": false,
+    "interpretation": "Both troponin T values were below the detection limit (<0.01), well under the lab's 0.10 ng/mL acute-MI threshold, with no rise across samples about 9.5 h apart. No biochemical evidence of acute myocardial injury.",
+    "caveats": "The value field shows no units or abnormal flag; units are taken from the lab's comment. No 99th-percentile URL or delta criterion is shown. Clinical notes were not reviewed.",
+    "context_observed": "Encounters on 2140-10-03: EMER 06:20, EMER 09:06, ACUTE 09:07",
+    "gui_actions_performed": "Read-only review. Signed in as Physician, opened EHR, found the patient by MRN, opened History > Lab results, sorted When ascending, clicked Load more 11 times, and used Preview on both Troponin T rows. Briefly set View as of to 2140-10-03 23:59, then clicked Back to live. Nothing was saved or submitted."
+  }
+}

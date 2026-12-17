@@ -1,0 +1,21 @@
+{
+  "task_id": "S14",
+  "answer": {
+    "task": "S14",
+    "patient": "N931724",
+    "service": "CT angiography abdominal aorta, CPT 74175",
+    "indication": "Abdominal aortic dissection (surveillance)",
+    "active_plan": "Primary: Plan 2 (Medicaid managed care), member number 291060517, from 2026-01-01",
+    "prior_authorization_required": false,
+    "system_message": "No authorization needed. None of these services is on this plan's list of services that need authorization",
+    "authorization_request_submitted": false,
+    "actions_performed": [
+      "Signed in as Billing specialist and opened EHR > Billing (Business office)",
+      "Authorization work queue: opened 'Ask for authorization', selected Patient N931724, entered service code 74175",
+      "Clicked 'Check if authorization is needed' and got 'No authorization needed'",
+      "Clicked Cancel, then Discard on the 'Discard changes?' prompt; nothing was sent to the insurer",
+      "Coverage tab: selected Patient N931724 and confirmed the primary plan is Plan 2 (Medicaid managed care)"
+    ],
+    "notes": "Check was run with only patient and CPT code; diagnosis code left blank; place of service (Office), urgency (Standard), kind of request (Before the service) and date of service (blank) left at defaults. No data saved or submitted."
+  }
+}

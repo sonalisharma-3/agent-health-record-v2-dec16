@@ -1,0 +1,23 @@
+{
+  "task": "S03",
+  "title": "Measure cardiothoracic ratio",
+  "role": "radiologist",
+  "mrn": "N931758",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s03-e7d33c",
+  "started": "2026-12-16T04:19:34.252Z",
+  "exit": 0,
+  "seconds": 317,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "read_file": 23,
+    "call_mcp_tool": 39
+  },
+  "tool_calls_total": 62,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 12,
+  "experienced_count": 8,
+  "predicted_count": 4
+}

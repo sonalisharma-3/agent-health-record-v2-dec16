@@ -1,0 +1,40 @@
+{
+  "task_id": "S03",
+  "answer": {
+    "task": "S03 - Measure cardiothoracic ratio",
+    "patient": "N931758",
+    "study": {
+      "date": "2019-02-06 04:00",
+      "modality": "DX",
+      "description": "CHEST (PORTABLE AP)",
+      "accession": "CXP17102001",
+      "status": "Read/Signed 2019-02-06 07:00"
+    },
+    "measurements": [
+      {
+        "name": "Cardiac width (max transverse heart diameter)",
+        "tool": "Length",
+        "value_mm": 135
+      },
+      {
+        "name": "Thoracic width (max internal thoracic diameter)",
+        "tool": "Length",
+        "value_mm": 280.4
+      }
+    ],
+    "cardiothoracic_ratio": 0.48,
+    "ratio_computation": "135.0 / 280.4 = 0.481 (manual; no CTR tool in PACS)",
+    "interpretation": "CTR ~0.48 (<0.50). On an AP portable projection this does not suggest cardiomegaly, consistent with the existing signed impression 'heart size is normal'.",
+    "actions_performed": [
+      "Signed in as Radiologist (demo)",
+      "PACS > filtered by N931758 > switched worklist to 'All studies' > opened 2019-02-06 CHEST (PORTABLE AP)",
+      "Drew 2 Length annotations (cardiac width, thoracic width)",
+      "Named both measurements in the Measurements panel",
+      "Clicked 'Save as DICOM SR' -> toast '2 measurements saved as a DICOM structured report'"
+    ],
+    "not_done": [
+      "No report addendum, no Add to report, no patient-portal release (not requested)"
+    ],
+    "uncertainty": "Line endpoints placed visually at unzoomed resolution; estimated CTR precision about ±0.02. On-canvas labels read 'px' while the panel reads 'mm'; header spacing of 1.00 mm may not be true physical calibration."
+  }
+}

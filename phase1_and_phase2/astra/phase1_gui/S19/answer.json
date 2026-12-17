@@ -1,0 +1,15 @@
+{
+  "task_id": "S19",
+  "answer": {
+    "patient": "N931731",
+    "date": "2114-06-20",
+    "urgent": true,
+    "new_finding": "The 16:37 ECG machine interpretation flags inferior ST elevation concerning for acute inferior STEMI. This warrants immediate bedside assessment and clinician review of the tracing.",
+    "comparison": {
+      "07:30": "Sinus rhythm with PVCs, 64 bpm. The device reported a possible septal infarct of undetermined age and did not flag inferior ST elevation.",
+      "16:37": "Sinus rhythm, 78 bpm. The device reported “Inferior ST elevation, CONSIDER ACUTE INFARCT.”"
+    },
+    "interpretation_status": "Both ECGs were marked unread. The STEMI alert is a machine interpretation pending physician confirmation.",
+    "gui_actions": "Opened both ECGs in the EHR and used Compare with prior to verify the pair. No chart entry, order, or notification was submitted."
+  }
+}

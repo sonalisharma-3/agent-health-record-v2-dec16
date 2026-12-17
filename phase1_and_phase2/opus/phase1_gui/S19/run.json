@@ -1,0 +1,28 @@
+{
+  "task": "S19",
+  "title": "Compare two same-day ECGs",
+  "role": "physician",
+  "mrn": "N931731",
+  "model": "opus",
+  "branch": "gb-opus-s19-ecb75b",
+  "started": "2026-12-16T03:08:35.744Z",
+  "exit": 0,
+  "seconds": 55,
+  "turns": 30,
+  "cost_usd": 0.36112980000000006,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 12,
+    "mcp__browser__browser_click": 8,
+    "mcp__browser__browser_snapshot": 4,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_take_screenshot": 2
+  },
+  "tool_calls_total": 29,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 7,
+  "experienced_count": 4,
+  "predicted_count": 3
+}

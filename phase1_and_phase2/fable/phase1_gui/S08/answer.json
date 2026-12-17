@@ -1,0 +1,39 @@
+{
+  "task_id": "S08",
+  "answer": {
+    "patient": "N931635",
+    "opioid_administered": "Morphine Sulfate",
+    "doses_given": 5,
+    "dose_each": "2.5 mg (displayed as 2.500000176951289 mg)",
+    "total_administered_mg": 12.5,
+    "administration_date": "2146-12-15 (all 5 doses)",
+    "administration_status": "completed (all 5)",
+    "opioids_ordered_but_no_administration_recorded": [
+      "Oxycodone-Acetaminophen 5mg/325mg Tablet (orders dated 2146-12-15 and 2146-12-16, status completed)",
+      "TraMADOL (Ultram) 50mg Tablet (order dated 2146-12-17, status completed)"
+    ],
+    "morphine_orders_seen": [
+      "Morphine Sulfate 5 mg Vial (2146-12-15)",
+      "Morphine Sulfate 2mg Syringe (2146-12-15)"
+    ],
+    "evidence": {
+      "medication_history": "EHR > chart > History > Medications: 77 of 77 rows loaded; 5 opioid order rows (2 morphine, 2 oxycodone-acetaminophen, 1 tramadol)",
+      "administrations": "EHR > chart > History > Administrations: 58 of 58 rows loaded; exactly 5 opioid rows, all Morphine Sulfate 2.5 mg, dated 2146-12-15; no oxycodone or tramadol rows",
+      "mar_tab": "MAR tab shows only the current real-time shift (2026-12-15 21:00 to 2026-12-16 09:00) and reads 'No active medication orders'; no historical administrations visible there"
+    },
+    "limitations": [
+      "Administration times and routes were not visible in the list; only the date is shown",
+      "Pharmacy app was not opened; the answer rests on the EHR History lists",
+      "The MAR tab could not corroborate the count because it has no view of the historical admission"
+    ],
+    "gui_actions_performed": [
+      "Signed in as Pharmacist",
+      "Opened EHR, searched MRN N931635, opened chart",
+      "Viewed MAR tab (read-only)",
+      "Viewed History > Medications and clicked Load more",
+      "Viewed History > Administrations and clicked Load more",
+      "Selected one morphine administration row (no detail shown)"
+    ],
+    "data_modified": false
+  }
+}

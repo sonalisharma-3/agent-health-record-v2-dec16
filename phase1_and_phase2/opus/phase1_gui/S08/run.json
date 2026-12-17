@@ -1,0 +1,27 @@
+{
+  "task": "S08",
+  "title": "Opioid medication administration history",
+  "role": "pharmacist",
+  "mrn": "N931635",
+  "model": "opus",
+  "branch": "gb-opus-s08-707593",
+  "started": "2026-12-16T03:00:09.574Z",
+  "exit": 0,
+  "seconds": 62,
+  "turns": 30,
+  "cost_usd": 0.6942772,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 10,
+    "mcp__browser__browser_click": 10,
+    "mcp__browser__browser_snapshot": 7,
+    "mcp__browser__browser_type": 1
+  },
+  "tool_calls_total": 29,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 9,
+  "experienced_count": 7,
+  "predicted_count": 2
+}

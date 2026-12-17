@@ -1,0 +1,58 @@
+{
+  "task_id": "S02",
+  "answer": {
+    "task": "S02",
+    "role": "radiologist",
+    "patient_mrn": "N931756",
+    "current_study": {
+      "accession": "CXP09458006",
+      "date": "2019-04-11 07:00",
+      "description": "CHEST (PORTABLE AP)",
+      "modality": "DX",
+      "status_before": "Unread",
+      "status_after": "Draft report"
+    },
+    "other_unread_study": {
+      "accession": "CXP09458005",
+      "date": "2019-04-02 06:00",
+      "description": "CHEST (lateral, LL)",
+      "status": "Unread (not reported in this task)"
+    },
+    "prior_reported_study_used_for_comparison": {
+      "accession": "CXP09458004",
+      "date": "2019-03-24 05:00",
+      "description": "CHEST (PORTABLE AP)",
+      "status": "Read / Signed 2019-03-24 08:00",
+      "prior_report_impression": "1. STABLE POSITION OF THE LEFT PICC. 2. LUNG VOLUMES REMAIN DIMINISHED AND THERE IS PERSISTENT ELEVATION OF THE RIGHT HEMIDIAPHRAGM. 3. WORSENING RIGHT BASILAR OPACITY WITH PERSISTENT SMALL RIGHT PLEURAL EFFUSION.",
+      "prior_report_technique_and_findings": "empty"
+    },
+    "report_saved": {
+      "state": "preliminary draft (Save draft; not signed final)",
+      "confirmation": "'Draft saved 00:01' shown in report panel; worklist status 'Draft report'",
+      "technique": "Single frontal (AP) view of the chest, labelled CHEST (PORTABLE AP), dated 2019-04-11 (accession CXP09458006). Indication: not given. Comparison: portable AP chest of 2019-03-24 (CXP09458004) and its signed report; portable AP chest of 2019-03-15 viewed; lateral chest of 2019-04-02 (CXP09458005, unreported at time of this read).",
+      "findings_summary": "No left PICC or other line/tube seen. Lung volumes adequate, improved vs 2019-03-24. Right basilar opacity described on 2019-03-24 no longer seen; no focal consolidation. No pleural effusion or pneumothorax. Right hemidiaphragm slightly higher than left; marked elevation not apparent. Cardiomediastinal silhouette not enlarged allowing for AP technique. No acute osseous abnormality. Note that image appearance differs substantially from the 2019-03-24 and 2019-03-15 examinations.",
+      "impression": "PRELIMINARY REPORT. 1. No focal consolidation, pleural effusion or pneumothorax on this single frontal view. 2. Compared with 2019-03-24: previously described right basilar opacity and small right pleural effusion no longer seen; lung volumes improved. 3. Left PICC described on 2019-03-24 not seen; correlate with interval removal. 4. Marked interval change in overall appearance from prior portable examinations; recommend confirming patient identity/image labelling and clinical correlation before final sign-off.",
+      "critical_finding_flag": false
+    },
+    "actions_performed": [
+      "Signed in via 'Try as Radiologist'",
+      "Opened PACS and filtered the worklist by MRN N931756",
+      "Reviewed 'To be reported' (2 unread) and 'All studies' (6 studies: 4 read, 2 unread)",
+      "Opened newest unread study CXP09458006 (2019-04-11)",
+      "Expanded 'Prior reports (4)' and opened the 2019-03-24 prior study to read its signed report and view its image",
+      "Returned to the current study, entered Technique/Findings/Impression, clicked 'Save draft'",
+      "Closed to the worklist and confirmed status 'Draft report'"
+    ],
+    "not_done": [
+      "Did not sign final",
+      "Did not release anything to the Patient Portal",
+      "Did not report the 2019-04-02 lateral study",
+      "Could not change the structured 'Comparison' header (remains CHEST · 2019-04-02)",
+      "Did not view the 2019-03-24 image side by side with the current image"
+    ],
+    "caveats": [
+      "Findings were read from screenshots of 8-bit JPEG images at default window; they need radiologist confirmation",
+      "Current image differs markedly from the prior portables (habitus, lung volumes, no PICC); possible mislabelled or mismatched image, flagged in the report"
+    ]
+  }
+}

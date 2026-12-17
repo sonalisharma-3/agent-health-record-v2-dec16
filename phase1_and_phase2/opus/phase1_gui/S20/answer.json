@@ -1,0 +1,30 @@
+{
+  "task_id": "S20",
+  "answer": {
+    "patient": "N931656 (Patient N931656, F, 59 y)",
+    "report_reviewed": {
+      "study": "CHEST (DX)",
+      "status": "final",
+      "issued": "2120-02-02 09:49",
+      "selection_basis": "Newest of 4 final DX CHEST studies in EHR > History > Imaging (2120-02-02, 2120-01-31 x2, 2120-01-30)",
+      "impression": "1. No pneumothorax. 2. Interval increase in left-sided pleural effusion, which is now small to moderate size.",
+      "findings": "No evidence of pneumothorax. Multiple left-sided rib fractures are again seen. Linear opacity at original pigtail catheter site in left mid lung unchanged. Left basilar atelectasis increased; left pleural effusion increased, now small to moderate. Cardiac silhouette unchanged.",
+      "technique": "blank in report"
+    },
+    "actions_performed": [
+      "Signed in as Physician (demo) on branch gb-opus-s20-201ae0",
+      "EHR: searched N931656, opened chart, then History > Imaging and opened the Preview of the 2120-02-02 CHEST report",
+      "EHR chart > Messages > New message: sent portal message to patient"
+    ],
+    "message_sent": {
+      "subject": "Your chest X-ray results (Feb 2, 2120)",
+      "summary": "Plain-language explanation: no collapsed lung; old chest tube site unchanged; left rib fractures still visible while healing; more fluid around the bottom of the left lung, now small-to-moderate, and the lower left lung not fully expanding; heart unchanged. Follow-up: team will contact patient for a follow-up visit and repeat chest imaging; deep-breathing exercises; return precautions (worsening shortness of breath, chest pain, fever, coughing up blood); invitation to reply.",
+      "confirmation": "Toast 'Message sent'; thread listed in chart Messages tab, 1 message, 2026-12-15 22:10, author Physician"
+    },
+    "caveats": [
+      "No documented follow-up plan exists in the chart (0 notes, 0 open orders, no open encounter); follow-up wording is my own and is not a placed order and should be confirmed by the treating physician",
+      "Report was NOT released to the portal (the task did not ask for this)",
+      "Did not verify the message from the patient side in the Portal app"
+    ]
+  }
+}

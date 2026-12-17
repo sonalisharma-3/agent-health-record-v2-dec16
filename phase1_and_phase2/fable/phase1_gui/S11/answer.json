@@ -1,0 +1,74 @@
+{
+  "task_id": "S11",
+  "answer": {
+    "task": "S11",
+    "patient": "N931688",
+    "role": "physician",
+    "creatinine_review": {
+      "source": "EHR > chart > History > Lab results grid, plus Creatinine result detail dialog",
+      "unit": "mg/dL",
+      "reference_range": "0.4-1.1",
+      "trend": [
+        {
+          "collected": "2140-11-14 16:03",
+          "value": 1.5
+        },
+        {
+          "collected": "2140-11-26 16:15",
+          "value": 1.5
+        },
+        {
+          "collected": "2140-12-02 16:05",
+          "value": 1.4
+        },
+        {
+          "collected": "2141-01-30 16:40",
+          "value": 1.1
+        },
+        {
+          "collected": "2141-04-08 14:43",
+          "value": 1.4
+        },
+        {
+          "collected": "2141-04-24 13:45",
+          "value": 1.1,
+          "status": "final",
+          "most_recent": true
+        }
+      ],
+      "later_lab_dates_without_creatinine": "2141-06-16 through 2141-10-23 (8 grid columns, creatinine cells empty)",
+      "egfr": "Estimated GFR (MDRD equation) cells display 'undefined' - no usable value",
+      "other_context_observed": "Urea nitrogen 16 and potassium 4.4 on 2141-04-24; problem list includes Acute kidney failure, unspecified (N179) and type 1 diabetes; no current medications, allergies not recorded, no weight on file",
+      "interpretation": "Latest creatinine is at the upper reference limit and not current; earlier values ranged 1.1-1.5 mg/dL. Current renal function is unknown, so a fresh result is needed before starting a renally cleared medication."
+    },
+    "order_placed": {
+      "name": "Comprehensive metabolic panel (CMP)",
+      "code": "LOINC 24323-8",
+      "category": "laboratory",
+      "priority": "ROUTINE",
+      "status": "active",
+      "ordered": "2026-12-16 00:12 by Physician",
+      "reason_for_exam": "Baseline renal function (creatinine/BMP) before starting renally cleared medication; last creatinine 1.1 mg/dL on 2141-04-24 is not current",
+      "deviation": "A standalone BMP or creatinine order could not be placed: the catalogue picker rejected all four typed names and its option list was not visible or selectable. The CMP was signed by a single click on the 'CMP' panel-template button, which I expected to only pre-fill the field. I kept it on the basis that a CMP includes creatinine and the BMP analytes; the order Details dialog lists no components, so this rests on the standard panel definition, not on anything shown in the GUI."
+    },
+    "note_saved": {
+      "type": "Progress note (11506-3)",
+      "title": "Renal function check before starting renally cleared medication - initiation on hold pending fresh creatinine",
+      "status": "draft (saved, not signed)",
+      "dated": "2026-12-16 00:12",
+      "content_summary": "SOAP note: creatinine trend 1.5/1.5/1.4/1.1/1.4/1.1 mg/dL with latest 2141-04-24; no later creatinine; eGFR not displayed; AKI on problem list; CMP ordered as the creatinine-containing prerequisite lab; initiation HELD until the fresh creatinine is resulted and reviewed; no prescription written; reassess dose and eligibility once resulted."
+    },
+    "not_done": [
+      "Note not signed (task asked to save; the app reports 'Draft saved. Sign it to finalise.')",
+      "No medication prescribed",
+      "No results entered, corrected or released to the portal"
+    ],
+    "gui_actions": [
+      "Signed in via 'Try as Physician', opened EHR, searched MRN N931688, opened chart",
+      "Overview > Labs: reviewed Creatinine row and opened the 2141-04-24 result detail",
+      "Global Orders worklist viewed once to look for catalogue naming (read-only)",
+      "Chart > Orders: four failed 'Sign order' attempts with typed names, then 'CMP' template click created the order; verified in Details",
+      "Chart > Notes > New note: filled title and body, clicked 'Save draft'"
+    ]
+  }
+}

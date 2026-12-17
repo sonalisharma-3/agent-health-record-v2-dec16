@@ -1,0 +1,62 @@
+{
+  "task_id": "S05",
+  "answer": {
+    "task": "S05",
+    "patient_mrn": "N931695",
+    "admission": {
+      "class": "ACUTE",
+      "start": "2148-09-10 13:19",
+      "status": "finished"
+    },
+    "metoprolol_given": true,
+    "doses_administered": 5,
+    "dose_each": "5 mg (chart displays 5.000000353902578 mg)",
+    "route": "not recorded in administration records",
+    "administrations": [
+      {
+        "time": "2148-09-10 14:56",
+        "dose": "5 mg",
+        "status": "completed"
+      },
+      {
+        "time": "2148-09-11 18:01",
+        "dose": "5 mg",
+        "status": "completed"
+      },
+      {
+        "time": "2148-09-15 09:23",
+        "dose": "5 mg",
+        "status": "completed"
+      },
+      {
+        "time": "2148-09-15 13:31",
+        "dose": "5 mg",
+        "status": "completed"
+      },
+      {
+        "time": "2148-09-15 19:07",
+        "dose": "5 mg",
+        "status": "completed"
+      }
+    ],
+    "last_dose_given": "2148-09-15 19:07",
+    "total_recorded_dose": "25 mg",
+    "caveats": [
+      "No administration records of any medication exist in the chart after 2148-09-15; metoprolol orders dated 2148-09-16 (x2, one stopped), 2148-09-17 (25 mg tablet) and 2148-09-20 have no matching administration records, so later doses cannot be confirmed or excluded.",
+      "Route is blank on all five administration records."
+    ],
+    "source": "EHR > chart > History > Administrations (all 232 records loaded; per-row Preview used for timestamps)",
+    "actions_performed": [
+      "Signed in as Physician, opened EHR, opened chart N931695",
+      "Checked MAR tab (empty: current shift only, 'No active medication orders')",
+      "Reviewed History > Medications (orders) and History > Administrations (loaded all 232 records, previewed each of the 5 metoprolol rows)",
+      "Checked Encounters tab for admission start time",
+      "Created Progress note titled 'Metoprolol administration check', saved draft, then signed it (status final/signed, 2026-12-16 00:05)"
+    ],
+    "note": {
+      "type": "Progress note (11506-3)",
+      "title": "Metoprolol administration check",
+      "status": "final / signed"
+    }
+  }
+}

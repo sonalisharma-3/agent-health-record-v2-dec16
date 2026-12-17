@@ -1,0 +1,23 @@
+{
+  "task": "S05",
+  "title": "Metoprolol administration check",
+  "role": "physician",
+  "mrn": "N931695",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s05-ced6fa",
+  "started": "2026-12-16T03:24:16.170Z",
+  "exit": 0,
+  "seconds": 415,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 58,
+    "read_file": 34
+  },
+  "tool_calls_total": 92,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 10,
+  "experienced_count": 7,
+  "predicted_count": 3
+}

@@ -1,0 +1,29 @@
+{
+  "task": "S20",
+  "title": "Patient portal communication",
+  "role": "physician",
+  "mrn": "N931656",
+  "model": "opus",
+  "branch": "gb-opus-s20-201ae0",
+  "started": "2026-12-16T03:09:32.220Z",
+  "exit": 0,
+  "seconds": 74,
+  "turns": 35,
+  "cost_usd": 0.5192452,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 10,
+    "mcp__browser__browser_click": 9,
+    "mcp__browser__browser_snapshot": 8,
+    "mcp__browser__browser_type": 2,
+    "mcp__browser__browser_take_screenshot": 3,
+    "mcp__browser__browser_fill_form": 1
+  },
+  "tool_calls_total": 34,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 9,
+  "experienced_count": 5,
+  "predicted_count": 4
+}

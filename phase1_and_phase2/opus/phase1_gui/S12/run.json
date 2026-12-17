@@ -1,0 +1,33 @@
+{
+  "task": "S12",
+  "title": "Abnormal liver function consultation",
+  "role": "physician",
+  "mrn": "N931695",
+  "model": "opus",
+  "branch": "gb-opus-s12-af9ac9",
+  "started": "2026-12-16T03:02:09.960Z",
+  "exit": 0,
+  "seconds": 237,
+  "turns": 106,
+  "cost_usd": 1.6358698,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 29,
+    "mcp__browser__browser_click": 23,
+    "mcp__browser__browser_snapshot": 17,
+    "mcp__browser__browser_type": 8,
+    "mcp__browser__browser_press_key": 7,
+    "mcp__browser__browser_select_option": 1,
+    "mcp__browser__browser_fill_form": 11,
+    "mcp__browser__browser_take_screenshot": 6,
+    "mcp__browser__browser_hover": 1,
+    "mcp__browser__browser_navigate_back": 1
+  },
+  "tool_calls_total": 105,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 10,
+  "experienced_count": 8,
+  "predicted_count": 2
+}

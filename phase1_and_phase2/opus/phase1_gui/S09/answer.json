@@ -1,0 +1,73 @@
+{
+  "task_id": "S09",
+  "answer": {
+    "patient": "N931656",
+    "role": "nurse",
+    "data_location": "EHR > Chart > History > Administrations (77 records; MAR tab empty for current shift)",
+    "hydromorphone_administered": true,
+    "hydromorphone_administered_doses": 3,
+    "hydromorphone_detail": [
+      {
+        "date": "2120-01-30",
+        "label": "Hydromorphone (Dilaudid)",
+        "dose": "0.3 mg",
+        "status": "completed"
+      },
+      {
+        "date": "2120-01-30",
+        "label": "Hydromorphone (Dilaudid)",
+        "dose": "0.2 mg",
+        "status": "completed"
+      },
+      {
+        "datetime": "2120-02-02 12:34",
+        "label": "HYDR2",
+        "dose": "2 mg",
+        "status": "completed"
+      }
+    ],
+    "hydromorphone_ambiguous": "5 'H1B1ED' entries (01-31 x1, 02-01 x3, 02-02 x1) marked completed with no dose or route; possibly the Bupivacaine 0.1%|Hydromorphone epidural (order 2120-01-31, stopped). Not counted.",
+    "prophylactic_heparin_given": true,
+    "heparin_administered_doses": 6,
+    "heparin_detail": [
+      {
+        "datetime": "2120-01-31 00:15",
+        "label": "Heparin Sodium (Prophylaxis)",
+        "dose": "1 dose",
+        "status": "completed"
+      },
+      {
+        "datetime": "2120-01-31 20:09",
+        "label": "HEPA5I",
+        "dose": "5000 UNIT",
+        "status": "completed"
+      },
+      {
+        "date": "2120-02-01",
+        "label": "HEPA5I",
+        "dose": "5000 UNIT",
+        "status": "completed",
+        "count": 2
+      },
+      {
+        "date": "2120-02-02",
+        "label": "HEPA5I",
+        "dose": "5000 UNIT",
+        "status": "completed",
+        "count": 2
+      }
+    ],
+    "related_orders": {
+      "hydromorphone": [
+        "1mg/1mL syringe 2120-01-30 completed",
+        "Bupivacaine 0.1%|Hydromorphone epidural 2120-01-31 stopped",
+        "2mg tablet 2120-02-02 completed"
+      ],
+      "heparin": [
+        "5000 Units/mL 1mL vial 2120-01-30 stopped",
+        "5000 Units/mL 1mL vial 2120-02-02 completed"
+      ]
+    },
+    "gui_actions_performed": "Read-only chart review; nothing saved or submitted"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "task": "S02",
+  "title": "Interpret and report a new chest X-ray",
+  "role": "radiologist",
+  "mrn": "N931756",
+  "model": "opus",
+  "branch": "gb-opus-s02-da8011",
+  "started": "2026-12-16T03:38:13.235Z",
+  "exit": 0,
+  "seconds": 145,
+  "turns": 33,
+  "cost_usd": 0.615468,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_find": 7,
+    "mcp__browser__browser_click": 11,
+    "mcp__browser__browser_snapshot": 8,
+    "mcp__browser__browser_type": 1,
+    "mcp__browser__browser_navigate_back": 1,
+    "mcp__browser__browser_take_screenshot": 2,
+    "mcp__browser__browser_fill_form": 1
+  },
+  "tool_calls_total": 32,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 8,
+  "predicted_count": 3
+}

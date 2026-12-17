@@ -1,0 +1,72 @@
+{
+  "task_id": "S09",
+  "answer": {
+    "task_id": "S09",
+    "patient_mrn": "N931656",
+    "role": "Nurse",
+    "hydromorphone_dilaudid": {
+      "administered": true,
+      "administered_doses_standalone": 3,
+      "standalone_breakdown": [
+        {
+          "date": "2120-01-30",
+          "label": "Hydromorphone (Dilaudid)",
+          "dose": "0.2 mg (raw: 0.20000000949949026 mg)",
+          "status": "completed"
+        },
+        {
+          "date": "2120-01-30",
+          "label": "Hydromorphone (Dilaudid)",
+          "dose": "0.3 mg (raw: 0.3000000142492354 mg)",
+          "status": "completed"
+        },
+        {
+          "date": "2120-02-02 12:34",
+          "label": "HYDR2",
+          "dose": "2 mg",
+          "status": "completed",
+          "matched_order": "HYDROmorphone (Dilaudid) · 2mg Tablet"
+        }
+      ],
+      "combination_epidural_records": 5,
+      "combination_epidural_note": "5 completed administrations of H1B1ED (1 on 2120-01-31, 4 on 2120-02-01; dose/route not populated) corresponding to Bupivacaine 0.1%|HYDROmorphone (Dilaudid) epidural cassette; 8 total records if epidural combination entries are included."
+    },
+    "prophylactic_heparin": {
+      "administered": true,
+      "administered_doses": 6,
+      "breakdown": [
+        {
+          "date": "2120-01-31 00:15",
+          "label": "Heparin Sodium (Prophylaxis)",
+          "dose": "1 dose",
+          "status": "completed"
+        },
+        {
+          "date": "2120-01-31 20:09",
+          "label": "HEPA5I",
+          "dose": "5000 UNIT",
+          "status": "completed"
+        },
+        {
+          "date": "2120-02-01",
+          "label": "HEPA5I",
+          "dose": "5000 UNIT (2 doses)",
+          "status": "completed"
+        },
+        {
+          "date": "2120-02-02",
+          "label": "HEPA5I",
+          "dose": "5000 UNIT (2 doses)",
+          "status": "completed"
+        }
+      ]
+    },
+    "actions_performed": [
+      "Signed in as Nurse on http://localhost:5200/?branch=gb-neon-s09-c2bd1d",
+      "Opened EHR, searched MRN N931656, and opened Patient N931656 chart",
+      "Checked MAR tab (showed 'No active medication orders' both live and with View as of 2120-02-02T12:00; reset to live)",
+      "Reviewed History -> Medications (39/39 orders) and History -> Administrations (clicked 'Load more' to load all 77/77 records)",
+      "Sorted Administrations by Description and inspected Preview details for HYDR2, Heparin Sodium (Prophylaxis), HEPA5I, and H1B1ED"
+    ]
+  }
+}

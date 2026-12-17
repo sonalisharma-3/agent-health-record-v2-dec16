@@ -1,0 +1,88 @@
+{
+  "task_id": "S13",
+  "answer": {
+    "task_id": "S13",
+    "role": "pharmacist",
+    "patient_mrn": "N931688",
+    "admission_period": "2137-06-19 to 2137-06-22",
+    "administered_doses": {
+      "insulin": {
+        "Insulin - Regular": {
+          "count": 8,
+          "by_date": {
+            "2137-06-19": [
+              "4.750000141561031 units",
+              "2.700472377240658 units",
+              "9.401644572615623 units"
+            ],
+            "2137-06-20": [
+              "3.7491532042622566 units",
+              "17.899713531136513 units",
+              "3.974936582148075 units",
+              "3.1012983173131943 units",
+              "2.0000001043081284 units"
+            ]
+          }
+        },
+        "Insulin - Humalog": {
+          "count": 6,
+          "by_date": {
+            "2137-06-20": [
+              "10 units",
+              "6 units",
+              "4 units",
+              "2 units"
+            ],
+            "2137-06-21": [
+              "6 units",
+              "3 units"
+            ]
+          }
+        },
+        "Insulin - Glargine": {
+          "count": 3,
+          "by_date": {
+            "2137-06-20": [
+              "20 units",
+              "10 units"
+            ],
+            "2137-06-21": [
+              "15 units"
+            ]
+          }
+        },
+        "total_insulin_doses": 17
+      },
+      "prophylactic_heparin": {
+        "medication": "Heparin Sodium (Prophylaxis)",
+        "count": 5,
+        "by_date": {
+          "2137-06-20": 2,
+          "2137-06-21": 2,
+          "2137-06-22": 1
+        },
+        "recorded_dose_text": "1 dose"
+      }
+    },
+    "allergies_recorded": false,
+    "allergies_detail": "No allergies recorded ('Allergies not recorded' / 'Not on File' in sidebar, 'Not recorded' on Summary, 'No data to display' in Allergies tab). No Known Allergies (NKA) is also not documented.",
+    "most_recent_creatinine": {
+      "value": 1.1,
+      "unit": "mg/dL",
+      "reference_range": "0.4 – 1.1 mg/dL",
+      "collected": "2141-04-24 13:45",
+      "status": "final",
+      "code": "50912"
+    },
+    "actions_performed": [
+      "Signed in as Pharmacist on branch gb-neon-s13-086360",
+      "Opened EHR and searched for patient MRN N931688",
+      "Opened patient N931688 chart and verified Allergies tab",
+      "Checked MAR tab (current shift only; no active orders)",
+      "Navigated to History -> Visits to confirm 2137-06-19 to 2137-06-22 ACUTE admission",
+      "Navigated to History -> Administrations, sorted ascending by When, and loaded additional records to review all 55 rows from 2137-06-19 to 2137-06-22",
+      "Navigated to History -> Lab results -> Result grid and opened the 2141-04-24 13:45 Creatinine cell dialog",
+      "Minimized EHR and checked Pharmacy app (Verification queue empty)"
+    ]
+  }
+}

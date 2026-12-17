@@ -1,0 +1,42 @@
+{
+  "task_id": "S15",
+  "answer": {
+    "task": "S15",
+    "patient": "N931656",
+    "active_insurance": {
+      "plan": "Plan 1 (Medicare Advantage)",
+      "insurer": "Insurer 1",
+      "member_number": "514111106",
+      "covered_from": "2026-01-01",
+      "active_as_of": "2026-12-15",
+      "deductible_met": "$0.00 of $500.00",
+      "out_of_pocket": "$0.00 of $5,500.00",
+      "existing_authorizations": "None",
+      "claims": "None"
+    },
+    "plan_setup": {
+      "needs_authorization_includes_INPT_ADMIT": true,
+      "needs_authorization_list": "J0885, J0881, S2152, 71275, 1364430, LTCH-ADMIT, 71250, 71260, INPT-ADMIT, 72148",
+      "deadline_rules": "42 CFR 422.568, 422.572, 422.582, 422.590; CMS-0057-F"
+    },
+    "policy": {
+      "title": "Inpatient admission precertification (SIMULATED policy)",
+      "id": "SIM-INPT-PRECERT",
+      "listed_version": "1",
+      "status": "Confirmed",
+      "source": "SIMULATED for the TDD study",
+      "applies_to": "INPT-ADMIT (local)",
+      "required_documents": []
+    },
+    "elective_inpatient_admission_requires_precert": true,
+    "elective_rule_text": "Precertification obtained before an elective admission",
+    "emergency_admission_handling": "Exception: admission through the emergency department for an emergency medical condition needs no precertification. No post-admission notification window is stated in the policy.",
+    "gui_actions_performed": [
+      "Signed in as Billing specialist",
+      "Opened EHR, searched N931656, opened chart, viewed Coverage tab",
+      "Billing > Set-up: viewed Plans table and Medical policies table",
+      "Opened the inpatient precert policy row (opened an editable 'Confirm a policy' dialog); clicked Cancel, nothing saved"
+    ],
+    "records_modified": "none"
+  }
+}

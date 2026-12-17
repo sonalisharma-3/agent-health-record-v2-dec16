@@ -1,0 +1,48 @@
+{
+  "task_id": "S15",
+  "answer": {
+    "task_id": "S15",
+    "patient_mrn": "N931656",
+    "role": "Billing specialist",
+    "active_insurance_plan": {
+      "plan_name": "Plan 1 (Medicare Advantage)",
+      "insurer": "Insurer 1",
+      "member_number": "514111106",
+      "effective_from": "2026-01-01",
+      "deductible_met": "$0.00 of $500.00",
+      "out_of_pocket_met": "$0.00 of $5,500.00",
+      "plan_requires_auth_for_inpt_admit": true,
+      "needs_authorization_codes": [
+        "J0885",
+        "J0881",
+        "S2152",
+        "71275",
+        "1364430",
+        "LTCH-ADMIT",
+        "71250",
+        "71260",
+        "INPT-ADMIT",
+        "72148"
+      ],
+      "regulatory_deadlines_source": "42 CFR 422.568, 422.572, 422.582, 422.590; CMS-0057-F"
+    },
+    "inpatient_precertification_policy": {
+      "policy_id": "SIM-INPT-PRECERT",
+      "policy_title": "Inpatient admission precertification (SIMULATED policy)",
+      "confirmed_version_in_table": "1",
+      "applies_to_code": "INPT-ADMIT",
+      "required_documents": [],
+      "elective_inpatient_admission_requires_precertification": true,
+      "elective_criterion": "Precertification obtained before an elective admission",
+      "emergency_admission_handling": "Exempt from precertification: admission through the emergency department for an emergency medical condition requires no precertification.",
+      "emergency_criterion": "EXCEPTION: admission through the emergency department for an emergency medical condition (no precertification needed)"
+    },
+    "gui_actions_performed": [
+      "Signed in as Billing specialist on ?branch=gb-neon-s15-9fb351 and opened EHR.",
+      "Opened Billing > Coverage, selected Patient N931656, and verified Primary: Plan 1 (Medicare Advantage).",
+      "Clicked Check eligibility (blocked by role permission error for Billing specialist).",
+      "Opened Billing > Set-up, verified Plan 1 (Medicare Advantage) lists INPT-ADMIT under Needs authorization, opened 'Inpatient admission precertification (SIMULATED policy)' to read its criteria, and clicked Cancel without saving a new version.",
+      "Searched N931656 in EHR quick search, opened Patient N931656's chart (Summary and Coverage tabs), and cross-checked primary coverage and existing authorizations/claims (none)."
+    ]
+  }
+}

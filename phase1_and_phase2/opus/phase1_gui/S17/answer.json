@@ -1,0 +1,27 @@
+{
+  "task_id": "S17",
+  "answer": {
+    "task": "S17",
+    "patient": "N931656",
+    "role": "scheduler",
+    "clinical_basis_observed": [
+      "Traumatic pneumothorax without mention of open wound into thorax (860.0)",
+      "FX MULT RIBS NOS-CLOSED (807.09)",
+      "Closed fracture of seven ribs (807.07)"
+    ],
+    "availability_check": "EHR Schedule week grid had no appointments or blocked slots 2026-12-14 to 2026-12-27; no provider/specialty availability data exists in the GUI. Weeks after 2026-12-27 not checked because the earliest open slot was already in week one",
+    "action_performed": "Booked appointment via EHR > Schedule > slot 'Book at 2026-12-16 7:00' > Book",
+    "appointment": {
+      "patient": "Patient N931656 · N931656",
+      "type": "Follow-up",
+      "start": "2026-12-16T07:00",
+      "duration_min": 30,
+      "provider": "Pulmonology / Thoracic (free text; no provider directory available)",
+      "location": "Pulmonary/Thoracic Clinic (free text)",
+      "reason": "Pulmonary/thoracic follow-up: traumatic pneumothorax and multiple closed rib fractures"
+    },
+    "within_30_days": true,
+    "conflicts": "none visible on grid",
+    "confirmation": "Toast 'Appointment booked'; grid shows '07:00 Patient N931656 Follow-up' on Wed 16"
+  }
+}

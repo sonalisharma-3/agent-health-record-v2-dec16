@@ -1,0 +1,23 @@
+{
+  "task": "S19",
+  "title": "Compare two same-day ECGs",
+  "role": "physician",
+  "mrn": "N931731",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s19-1d95e7",
+  "started": "2026-12-16T04:11:19.448Z",
+  "exit": 0,
+  "seconds": 290,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 37,
+    "read_file": 23
+  },
+  "tool_calls_total": 60,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 10,
+  "experienced_count": 7,
+  "predicted_count": 3
+}

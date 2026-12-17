@@ -1,0 +1,24 @@
+{
+  "task": "S14",
+  "title": "Check whether a CT angiogram needs prior authorization",
+  "role": "billing",
+  "mrn": "N931724",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s14-734205",
+  "started": "2026-12-16T03:01:00.753Z",
+  "exit": 0,
+  "seconds": 131,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 11,
+    "browser_click": 6,
+    "browser_fill_form": 1
+  },
+  "tool_calls_total": 19,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 2,
+  "experienced_count": 1,
+  "predicted_count": 1
+}

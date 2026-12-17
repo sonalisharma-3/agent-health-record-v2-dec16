@@ -1,0 +1,23 @@
+{
+  "task": "S02",
+  "title": "Interpret and report a new chest X-ray",
+  "role": "radiologist",
+  "mrn": "N931756",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s02-fcb594",
+  "started": "2026-12-16T04:19:34.116Z",
+  "exit": 0,
+  "seconds": 418,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 44,
+    "read_file": 21
+  },
+  "tool_calls_total": 65,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 7,
+  "predicted_count": 4
+}

@@ -1,0 +1,66 @@
+{
+  "task_id": "S09",
+  "answer": {
+    "patient": "N931656",
+    "source": "EHR > chart > MAR tab (empty: 'No active medication orders', no open encounter) and History > Administrations (77 of 77 records loaded), cross-checked with History > Medications",
+    "hydromorphone_dilaudid": {
+      "administered": true,
+      "administered_dose_count": 3,
+      "doses": [
+        {
+          "date": "2120-01-30 23:31",
+          "label": "Hydromorphone (Dilaudid)",
+          "dose": "0.3 mg",
+          "status": "completed"
+        },
+        {
+          "date": "2120-01-30",
+          "label": "Hydromorphone (Dilaudid)",
+          "dose": "0.2 mg",
+          "status": "completed"
+        },
+        {
+          "date": "2120-02-02 12:34",
+          "label": "HYDR2",
+          "dose": "2 mg",
+          "status": "completed",
+          "note": "code matched by inference to order 'HYDROmorphone (Dilaudid) 2mg Tablet' dated 2120-02-02"
+        }
+      ],
+      "uncertainty": "5 further completed rows coded 'H1B1ED' with no dose (1 on 2120-01-31, 4 on 2120-02-01) may be the 'Bupivacaine 0.1%|HYDROmorphone (Dilaudid)' order (status stopped); the GUI does not decode the code, so they are not counted. If included, the total would be 8."
+    },
+    "prophylactic_heparin": {
+      "administered": true,
+      "administered_dose_count": 6,
+      "doses": [
+        {
+          "label": "HEPA5I 5000 UNIT",
+          "status": "completed",
+          "count": 5,
+          "dates": {
+            "2120-01-31": 1,
+            "2120-02-01": 2,
+            "2120-02-02": 2
+          }
+        },
+        {
+          "label": "Heparin Sodium (Prophylaxis) 1 dose",
+          "status": "completed",
+          "count": 1,
+          "dates": {
+            "2120-01-31": 1
+          }
+        }
+      ]
+    },
+    "held_refused_or_not_given_entries": "none observed for either drug",
+    "gui_actions": [
+      "Signed in as Nurse",
+      "Opened EHR and searched MRN N931656",
+      "Opened chart and MAR tab",
+      "Opened History > Administrations, clicked Load more, previewed two rows",
+      "Opened History > Medications to map codes to drug names"
+    ],
+    "data_modified": false
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "task": "S13",
+  "title": "Insulin and heparin administration review",
+  "role": "pharmacist",
+  "mrn": "N931688",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s13-6e4a53",
+  "started": "2026-12-16T03:00:35.829Z",
+  "exit": 0,
+  "seconds": 89,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 23,
+    "browser_click": 15,
+    "browser_type": 1
+  },
+  "tool_calls_total": 40,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 4,
+  "experienced_count": 3,
+  "predicted_count": 1
+}

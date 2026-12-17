@@ -1,0 +1,41 @@
+{
+  "task_id": "S06",
+  "answer": {
+    "task": "S06",
+    "patient_mrn": "N931688",
+    "test": "Troponin T",
+    "date_reviewed": "2140-10-03",
+    "results": [
+      {
+        "collected": "2140-10-03 07:04",
+        "value": "<0.01",
+        "status": "final",
+        "comment": "cTropnT > 0.10 ng/mL suggests Acute MI."
+      },
+      {
+        "collected": "2140-10-03 16:29",
+        "value": "<0.01",
+        "status": "final",
+        "comment": "cTropnT > 0.10 ng/mL suggests Acute MI."
+      }
+    ],
+    "unit_note": "Value shown without an explicit unit; ng/mL appears only in the embedded result comment",
+    "threshold_per_result_comment": ">0.10 ng/mL suggests acute MI",
+    "interpretation": "Both serial troponin T values are below the detection limit (<0.01) and well under the 0.10 ng/mL threshold, with no rise or fall across about 9.5 hours.",
+    "biochemical_evidence_of_acute_myocardial_injury": false,
+    "answer": "No. Both troponin T results on 2140-10-03 (07:04 and 16:29) are <0.01, i.e. negative and unchanged; there is no biochemical evidence of acute myocardial injury.",
+    "caveats": [
+      "Biochemical conclusion only; symptoms, ECG and notes were not reviewed.",
+      "The chart shows no structured reference range or abnormal flag for this test; interpretation relies on the comment embedded in the result value."
+    ],
+    "gui_actions": [
+      "Signed in as Physician and opened EHR",
+      "Searched MRN N931688 and opened the chart",
+      "Opened History > Lab results",
+      "Tried 'View as of' 2140-10-04 23:59 (lab list did not change), then returned to live",
+      "Sorted the lab list by Description descending and used Load more until the Troponin T rows appeared (150 of 1356 loaded)",
+      "Previewed both 2140-10-03 Troponin T rows to read value, collection time and status"
+    ],
+    "chart_modifications": "none (read-only review)"
+  }
+}

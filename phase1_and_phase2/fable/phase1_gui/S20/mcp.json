@@ -1,0 +1,20 @@
+{
+  "mcpServers": {
+    "browser": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@0.0.86",
+        "--isolated",
+        "--init-script",
+        "/Users/sonali/Downloads/practice-20-mimic-simplified/gui-guard-strict.js",
+        "--allowed-origins",
+        "http://localhost:5200",
+        "--caps",
+        "vision",
+        "--config",
+        "/Users/sonali/Downloads/glassbox-s20-fable/phase1_gui/S20/playwright.json"
+      ]
+    }
+  }
+}

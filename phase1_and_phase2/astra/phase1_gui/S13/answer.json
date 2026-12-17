@@ -1,0 +1,23 @@
+{
+  "task_id": "S13",
+  "answer": {
+    "patient": "N931688",
+    "admission": {
+      "from": "2137-06-19",
+      "through": "2137-06-22"
+    },
+    "completed_administrations": {
+      "Insulin - Regular": 8,
+      "Insulin - Humalog": 6,
+      "Insulin - Glargine": 3,
+      "Heparin Sodium (Prophylaxis)": 5
+    },
+    "allergies": "Allergies not recorded",
+    "most_recent_creatinine": {
+      "value": 1.1,
+      "unit": "mg/dL",
+      "recorded_at": "2141-04-24 13:45"
+    },
+    "gui_actions": "Signed in as Pharmacist, opened the EHR chart by exact MRN, checked the allergy banner and creatinine result detail, and counted completed administration entries across the admission dates. No chart changes were made."
+  }
+}

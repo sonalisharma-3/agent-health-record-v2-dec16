@@ -1,0 +1,23 @@
+{
+  "task_id": "S01",
+  "answer": {
+    "patient": "N931656",
+    "significant_interval_change": true,
+    "conclusion": "By 2120-02-02, the left pleural effusion had increased to small-to-moderate size, with increased left basilar atelectasis. No pneumothorax was identified on any of the three studies.",
+    "studies_oldest_to_newest": [
+      {
+        "date": "2120-01-31",
+        "findings": "Left chest tube remained visible with possible slight retraction. Minimal left-sided atelectasis and probable mild right basilar atelectasis."
+      },
+      {
+        "date": "2120-01-31",
+        "findings": "Left pigtail catheter was no longer visible. A new rounded opacity at its former site was interpreted as possible contusion or hemorrhage. Minimal costophrenic angle blunting without gross effusion."
+      },
+      {
+        "date": "2120-02-02",
+        "findings": "Increased left pleural effusion and left basilar atelectasis. The linear opacity at the former catheter site was unchanged. Multiple left rib fractures were again seen."
+      }
+    ],
+    "gui_actions": "Signed in as Radiologist, searched PACS All studies by MRN, then opened the patient’s EHR Imaging tab and compared the three latest final chest X-ray reports in Preview. The comparison is report-based. No chart changes were submitted."
+  }
+}

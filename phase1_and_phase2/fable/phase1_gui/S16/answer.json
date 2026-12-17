@@ -1,0 +1,61 @@
+{
+  "task_id": "S16",
+  "answer": {
+    "task": "S16",
+    "patient": "N931731",
+    "authorization_case": "AU7411BF04",
+    "service": "INPT-ADMIT",
+    "plan": "Plan 1 (Medicare Advantage)",
+    "status": "Denied",
+    "history": [
+      "2026-12-01 02:22 submitted (tdd-seed-administrator)",
+      "2026-12-01 02:22 denied (insurer)"
+    ],
+    "denial_reason": "No precertification was obtained before the inpatient admission of 2114-06-20.",
+    "criteria_not_met": "Precertification obtained before an elective admission",
+    "policy": "Inpatient admission precertification (SIMULATED policy), version 1; only exception: admission through the emergency department for an emergency medical condition (no precertification needed)",
+    "denial_letter": {
+      "title": "Notice of denial of coverage",
+      "from": "Plan 1 (Medicare Advantage)",
+      "dated": "2026-12-01 02:22",
+      "decision_maker": "a physician",
+      "appeal_rights": "Reconsideration by the plan within 65 days of the notice (about 2027-02-04, my calculation); fast appeal decided within 72 hours; next level is Independent review entity"
+    },
+    "chart_admission_findings": {
+      "encounter": "ACUTE, start 2114-06-20 09:32, status finished; Type, Reason, Bed, Attending all blank",
+      "movements": "single bed movement 2114-06-20 09:32 to 2114-06-21 13:47 (completed); no ED leg",
+      "other_encounter_same_day": "AMB 2114-06-20 10:15, finished",
+      "visit_counters": {
+        "visits": 1,
+        "ed_visits": 0,
+        "admissions": 1,
+        "notes": 0,
+        "open_orders": 0
+      },
+      "stays_tab": "listed as status 'Outpatient', admitted 2114-06-20 09:32, midnights so far 1, expected midnights blank",
+      "active_problems": [
+        "Benign neoplasm of heart 2127",
+        "Personal history of colonic polyps V1272",
+        "Unspecified gastritis and gastroduodenitis without hemorrhage 53550",
+        "Family history of ischemic heart disease V173",
+        "Unspecified hemorrhoids without complication 4556"
+      ],
+      "coverage": "Plan 1 (Medicare Advantage), member 347814113, covered from 2026-01-01; authorization number blank; no claims; no messages"
+    },
+    "appeal_supported": false,
+    "appeal_rationale": "The chart shows a direct acute admission with 0 ED visits and no documentation of an emergency condition, so the policy's emergency exception is not supported, and there is no evidence precertification was obtained beforehand. The insurer's reason matches the record. An appeal would need new evidence (emergent/urgent presentation or a prior precertification number), which the billing role could not see.",
+    "caveats": [
+      "Notes and orders are not accessible to the billing role (the Notes link returned to Summary); the chart counter shows Notes: 0",
+      "Encounter type/reason fields are blank, so 'elective' is inferred from the absence of ED/emergency evidence, not from an explicit admit-type field",
+      "The Stays tab status 'Outpatient' conflicts with the chart's ACUTE class and Admissions: 1"
+    ],
+    "gui_actions_performed": [
+      "Signed in as Billing specialist, opened EHR > Billing > Authorization work queue",
+      "Opened the N931731 INPT-ADMIT denied row (AU7411BF04) and read the detail and the Notice of denial of coverage",
+      "Opened the patient chart: Summary, Encounters (Movements for the ACUTE encounter), Coverage, Messages",
+      "Viewed Billing > Stays row for the patient (dialog cancelled, nothing saved)",
+      "Viewed Billing > Set-up > Inpatient admission precertification policy (dialog cancelled, not confirmed)"
+    ],
+    "records_changed": "none (no appeal, letter, records, peer-to-peer request, stay status or policy change was saved)"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "task_id": "S18",
+  "answer": {
+    "task_id": "S18",
+    "role": "Pathologist",
+    "patient_id": "N931738",
+    "branch": "gb-neon-s18-d84a53",
+    "slide": {
+      "filename": "MSB-01188-01-02.svs",
+      "location": "Pathology > Worklist > Slides without a case",
+      "dimensions_px": "59759 x 43678",
+      "resolution_um_per_px": 0.2523,
+      "pyramid_levels": 3,
+      "received": "2026-11-14 15:15",
+      "tissue_fragments_observed": 3
+    },
+    "measurement": {
+      "target_fragment": "Largest tissue fragment (bottom curved core biopsy fragment)",
+      "longest_dimension_mm": 13.63,
+      "longest_dimension_um": 13630,
+      "tool_used": "Ruler (two-point straight-line measurement)"
+    },
+    "annotation_saved": true,
+    "saved_annotations_count": 1,
+    "actions_performed": [
+      "Signed in as Pathologist on http://localhost:5200/?branch=gb-neon-s18-d84a53.",
+      "Opened Pathology from the workstation dock.",
+      "Located patient N931738's slide MSB-01188-01-02.svs under 'Slides without a case' and clicked Open.",
+      "Selected the Ruler tool and clicked the two extreme endpoints of the largest (bottom) tissue fragment, yielding 13.63 mm and auto-saving '1 saved annotation'.",
+      "Verified the annotation in Analysis > Measurements (listed as shape type 'ruler') and confirmed persistence by navigating back to Worklist and reopening MSB-01188-01-02.svs."
+    ]
+  }
+}

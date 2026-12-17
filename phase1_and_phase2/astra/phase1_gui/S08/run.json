@@ -1,0 +1,24 @@
+{
+  "task": "S08",
+  "title": "Opioid medication administration history",
+  "role": "pharmacist",
+  "mrn": "N931635",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s08-2e8f67",
+  "started": "2026-12-16T02:56:05.233Z",
+  "exit": 0,
+  "seconds": 96,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 15,
+    "browser_click": 10,
+    "browser_type": 1
+  },
+  "tool_calls_total": 27,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 4,
+  "experienced_count": 3,
+  "predicted_count": 1
+}

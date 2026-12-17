@@ -1,0 +1,30 @@
+{
+  "task": "S11",
+  "title": "Renal function check before starting therapy",
+  "role": "physician",
+  "mrn": "N931688",
+  "model": "opus",
+  "branch": "gb-opus-s11-f41e35",
+  "started": "2026-12-16T03:02:01.780Z",
+  "exit": 0,
+  "seconds": 123,
+  "turns": 65,
+  "cost_usd": 1.118794,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 2,
+    "mcp__browser__browser_find": 21,
+    "mcp__browser__browser_click": 13,
+    "mcp__browser__browser_snapshot": 15,
+    "mcp__browser__browser_type": 4,
+    "mcp__browser__browser_take_screenshot": 4,
+    "mcp__browser__browser_fill_form": 4,
+    "mcp__browser__browser_press_key": 1
+  },
+  "tool_calls_total": 64,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 9,
+  "predicted_count": 2
+}

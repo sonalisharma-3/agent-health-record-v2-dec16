@@ -1,0 +1,29 @@
+{
+  "task": "S07",
+  "title": "Interpret an ECG and compare with the prior",
+  "role": "physician",
+  "mrn": "N931688",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s07-c71246",
+  "started": "2026-12-16T05:06:25.678Z",
+  "exit": 0,
+  "seconds": 128,
+  "turns": 53,
+  "cost_usd": 1.322428,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 9,
+    "mcp__browser__browser_click": 20,
+    "mcp__browser__browser_type": 3,
+    "mcp__browser__browser_find": 8,
+    "mcp__browser__browser_take_screenshot": 10,
+    "mcp__browser__browser_resize": 1
+  },
+  "tool_calls_total": 52,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 13,
+  "experienced_count": 9,
+  "predicted_count": 4
+}

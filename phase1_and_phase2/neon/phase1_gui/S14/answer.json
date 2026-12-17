@@ -1,0 +1,40 @@
+{
+  "task_id": "S14",
+  "answer": {
+    "task_id": "S14",
+    "patient_id": "N931724",
+    "service_description": "Surveillance CT angiography of the abdominal aorta",
+    "cpt_code": "74175",
+    "indication": "Abdominal aortic dissection",
+    "active_plan": {
+      "plan_name": "Plan 2 (Medicaid managed care)",
+      "insurer": "Insurer 1",
+      "coverage_order": "Primary",
+      "member_number": "291060517",
+      "effective_from": "2026-01-01",
+      "deductible_met": "$0.00 of $0.00",
+      "out_of_pocket_so_far": "$0.00 of $0.00",
+      "plan_pa_required_codes": [
+        "J0885",
+        "J0881",
+        "S2152",
+        "71275",
+        "1364430",
+        "LTCH-ADMIT",
+        "72148"
+      ]
+    },
+    "prior_authorization_required": false,
+    "authorization_check_message": "No authorization needed. None of these services is on this plan's list of services that need authorization",
+    "related_policy_checked": "SIM-CTA-AORTA (Surveillance CT angiography of the thoracic aorta) — applies only to CPT 71275, not CPT 74175",
+    "request_submitted": false,
+    "actions_performed": [
+      "Signed in as Billing specialist and opened EHR (landed on Business office / Billing).",
+      "Opened Billing → Coverage tab, selected Patient N931724, and verified Primary: Plan 2 (Medicaid managed care).",
+      "Clicked Check eligibility (blocked for Billing specialist with toast: 'This is done by: administrator, physician, nurse, coder').",
+      "Opened Billing → Set-up tab, inspected Plan 2's 'Needs authorization' list and confirmed CPT 74175 is absent; inspected policy SIM-CTA-AORTA and confirmed it only applies to CPT 71275 (closed via Cancel without modifying).",
+      "Opened Billing → Authorization work queue → Ask for authorization, selected Patient N931724, entered CPT 74175, and clicked 'Check if authorization is needed' — confirmed 'No authorization needed'.",
+      "Exited the authorization form via Cancel → Discard without submitting a request."
+    ]
+  }
+}

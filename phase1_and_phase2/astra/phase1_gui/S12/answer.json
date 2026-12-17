@@ -1,0 +1,17 @@
+{
+  "task_id": "S12",
+  "answer": {
+    "patient": "N931695",
+    "status": "Partially complete",
+    "latest_liver_tests": {
+      "chart_time": "2148-09-19 13:33",
+      "AST": "84 IU/L",
+      "ALT": 64,
+      "alkaline_phosphatase": 167,
+      "total_bilirubin": 0.8
+    },
+    "assessment": "Elevated aminotransferases and alkaline phosphatase with normal total bilirubin. The chart documents alcohol dependence and alcohol withdrawal delirium. Alcohol may contribute, but the cause is uncertain.",
+    "note": "Saved “Abnormal liver tests” as an unsigned draft, including the assessment and plan to repeat the hepatic panel.",
+    "order": "No follow-up order was placed. The EHR required a catalogue selection and showed no selectable hepatic panel."
+  }
+}

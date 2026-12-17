@@ -1,0 +1,48 @@
+{
+  "task_id": "S07",
+  "answer": {
+    "task": "S07",
+    "patient": "N931688",
+    "ecg_interpreted": {
+      "recorded": "2140-10-03 04:33",
+      "source": "wfdb:41885993",
+      "note": "first of two ECGs on 2140-10-03 (other at 06:22)"
+    },
+    "measurements_current": {
+      "rate": 112,
+      "PR_ms": 121,
+      "QRS_ms": 126,
+      "QT_ms": 349,
+      "QTc_ms": 477,
+      "axis_deg": 138
+    },
+    "machine_read_current": [
+      "Sinus tachycardia",
+      "RBBB and LPFB"
+    ],
+    "prior_ecg": {
+      "recorded": "2140-09-17 08:47",
+      "source": "wfdb:47188817",
+      "rate": 90,
+      "PR_ms": 166,
+      "QRS_ms": 95,
+      "QT_ms": 340,
+      "QTc_ms": 416,
+      "axis_deg": -27,
+      "machine_read": [
+        "Sinus rhythm"
+      ]
+    },
+    "interpretation": "Sinus tachycardia 112/min; QRS 126 ms with RBBB pattern + right axis deviation +138 deg (RBBB + LPFB, bifascicular block per device read; RBBB morphology in V1 not independently confirmed); QTc 477 ms; noisy low-amplitude limb leads; no STEMI pattern.",
+    "comparison": "Changed vs 2140-09-17: rate 90->112, new QRS widening 95->126 ms with new RBBB, axis -27 -> +138 deg (new LPFB), QTc 416->477, PR 166->121. Recommend clinical correlation (RV strain/PE), exclude limb-lead misplacement, repeat ECG.",
+    "critical_finding_field": "left blank",
+    "gui_actions": [
+      "Opened EHR > patient N931688 > ECG tab",
+      "Opened 2140-10-03 04:33 ECG",
+      "Used Compare with prior",
+      "Opened the 2140-09-17 ECG to get its measurements",
+      "Interpret > entered text > Save interpretation",
+      "Status: Preliminary (not signed)"
+    ]
+  }
+}

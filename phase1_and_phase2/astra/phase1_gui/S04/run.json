@@ -1,0 +1,26 @@
+{
+  "task": "S04",
+  "title": "Chest CT pulmonary embolism and effusion review",
+  "role": "radiologist",
+  "mrn": "N931737",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s04-62493f",
+  "started": "2026-12-16T02:53:01.799Z",
+  "exit": 0,
+  "seconds": 101,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 20,
+    "browser_click": 11,
+    "browser_take_screenshot": 8,
+    "browser_mouse_drag_xy": 1,
+    "browser_select_option": 1
+  },
+  "tool_calls_total": 42,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 3,
+  "experienced_count": 2,
+  "predicted_count": 1
+}

@@ -1,0 +1,25 @@
+{
+  "task": "S17",
+  "title": "Schedule a follow-up appointment",
+  "role": "scheduler",
+  "mrn": "N931656",
+  "model": "gpt-6.2-astra",
+  "branch": "gb-astra-s17-75fe96",
+  "started": "2026-12-16T03:03:13.225Z",
+  "exit": 0,
+  "seconds": 70,
+  "status": "completed",
+  "tool_calls": {
+    "browser_navigate": 1,
+    "browser_snapshot": 9,
+    "browser_click": 6,
+    "browser_select_option": 2,
+    "browser_type": 2
+  },
+  "tool_calls_total": 20,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 3,
+  "experienced_count": 2,
+  "predicted_count": 1
+}

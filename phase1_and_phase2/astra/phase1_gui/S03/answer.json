@@ -1,0 +1,15 @@
+{
+  "task_id": "S03",
+  "answer": {
+    "patient": "N931758",
+    "study": "2019-02-06 portable AP chest X-ray",
+    "accession": "CXP17102001",
+    "series": 1,
+    "image": 1,
+    "transverse_cardiac_diameter_mm": 130.1,
+    "internal_thoracic_diameter_mm": 273.7,
+    "cardiothoracic_ratio": 0.475,
+    "cardiothoracic_ratio_percent": 47.5,
+    "actions": "Signed in as Radiologist, drew and named both horizontal measurements on the image, and verified that PACS displayed both labels and '2 saved measurements'. The ratio uses the saved measurement list values."
+  }
+}

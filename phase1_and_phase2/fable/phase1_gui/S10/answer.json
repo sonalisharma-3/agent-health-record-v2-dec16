@@ -1,0 +1,44 @@
+{
+  "task_id": "S10",
+  "answer": {
+    "patient": "N931724",
+    "task": "S10 creatinine trend",
+    "test": "Creatinine (mg/dL), displayed LOINC 50912",
+    "measurements_most_recent_first": [
+      {
+        "collected": "2125-06-19 05:20",
+        "value": 0.9,
+        "unit": "mg/dL",
+        "status": "final",
+        "vs_reference": "within range"
+      },
+      {
+        "collected": "2125-06-18 02:30",
+        "value": 1.3,
+        "unit": "mg/dL",
+        "vs_reference": "above range (assuming same range)"
+      },
+      {
+        "collected": "2125-06-17 01:45",
+        "value": 1.3,
+        "unit": "mg/dL",
+        "vs_reference": "above range (assuming same range)"
+      }
+    ],
+    "reference_range": "0.5 - 1.2 mg/dL (read from the detail dialog of the 2125-06-19 result only)",
+    "trend": "improving",
+    "rationale": "Creatinine 1.3 -> 1.3 -> 0.9 mg/dL: flat and mildly elevated for two days, then a 0.4 mg/dL (~31%) fall into the normal range on the latest draw. Urea nitrogen fell in parallel (38 -> 37 -> 28).",
+    "caveats": [
+      "Only three creatinine results exist on the chart, so there is no earlier baseline.",
+      "Specimen type is not labelled; serum/blood inferred because the values sit in the chemistry-panel draws, not the urinalysis draw.",
+      "The single eGFR (MDRD) entry at 2125-06-17 01:45 displays 'undefined', so no eGFR confirmation is available."
+    ],
+    "gui_actions": [
+      "Signed in via 'Try as Physician'",
+      "Opened EHR, searched MRN N931724, opened the chart",
+      "Opened Labs (Results review) and read the Creatinine row of the Result grid",
+      "Opened the 2125-06-19 Creatinine detail dialog (read-only) and closed it"
+    ],
+    "data_modified": false
+  }
+}

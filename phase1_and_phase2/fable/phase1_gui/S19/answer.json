@@ -1,0 +1,80 @@
+{
+  "task_id": "S19",
+  "answer": {
+    "patient": "N931731",
+    "ecgs_compared": {
+      "earlier": {
+        "recorded": "2114-06-20 07:30",
+        "source": "wfdb:40598372",
+        "rate_per_min": 64,
+        "PR_ms": 164,
+        "QRS_ms": 84,
+        "QT_ms": 386,
+        "QTc_ms": 399,
+        "axis_deg": 42,
+        "RR_ms": 937,
+        "P_duration_ms": 118,
+        "P_axis_deg": 71,
+        "T_axis_deg": 68,
+        "machine_interpretation": [
+          "Sinus rhythm with PVC(s)",
+          "Possible septal infarct - age undetermined",
+          "Abnormal ECG"
+        ],
+        "read_status": "Unread"
+      },
+      "later": {
+        "recorded": "2114-06-20 16:37",
+        "source": "wfdb:48669626",
+        "rate_per_min": 78,
+        "PR_ms": 140,
+        "QRS_ms": 80,
+        "QT_ms": 346,
+        "QTc_ms": 395,
+        "axis_deg": 26,
+        "RR_ms": 769,
+        "P_duration_ms": 102,
+        "P_axis_deg": 65,
+        "T_axis_deg": 50,
+        "machine_interpretation": [
+          "*** CONSIDER ACUTE ST ELEVATION MI ***",
+          "Sinus rhythm.",
+          "Possible left atrial abnormality",
+          "Inferior ST elevation, CONSIDER ACUTE INFARCT",
+          "Septal T wave changes are nonspecific",
+          "Abnormal ECG"
+        ],
+        "read_status": "Unread"
+      }
+    },
+    "new_urgent_finding": true,
+    "finding": "New on the later (16:37) ECG versus the 07:30 ECG: machine-flagged inferior ST elevation, '*** CONSIDER ACUTE ST ELEVATION MI ***' / 'Inferior ST elevation, CONSIDER ACUTE INFARCT'. The earlier ECG had no ST-elevation statement.",
+    "other_changes": [
+      "Rate 64 -> 78 /min",
+      "PR 164 -> 140 ms",
+      "QT 386 -> 346 ms (QTc 399 -> 395 ms)",
+      "Axis 42 -> 26 deg",
+      "T axis 68 -> 50 deg",
+      "PVC(s) on earlier trace, none seen or reported on later trace",
+      "New machine statements: possible left atrial abnormality; nonspecific septal T wave changes",
+      "'Possible septal infarct - age undetermined' statement no longer listed"
+    ],
+    "visual_trace_review": "Earlier: sinus rhythm with one wide ectopic beat (PVC). Later: sinus rhythm, no ectopy, slightly faster. Any ST elevation in II/aVF is subtle (about 1 mm or less at 10 mm/mV) and lead III has baseline noise; I could not confirm or exclude it by eye, so the finding rests on the machine statement.",
+    "urgency": "Urgent: possible acute inferior STEMI. Needs immediate physician over-read, clinical correlation and STEMI-pathway evaluation.",
+    "caveats": [
+      "Machine interpretation only; the GUI labels it 'not a physician read' and both ECGs are Unread",
+      "Measurement codes are labelled 'unverified starter set'",
+      "Notes, labs and troponin were not reviewed",
+      "Active problems include benign neoplasm of heart and family history of ischemic heart disease"
+    ],
+    "gui_actions": [
+      "Signed in via 'Try as Physician'",
+      "Opened EHR and searched MRN N931731",
+      "Opened the chart and the ECG tab",
+      "Opened the 2114-06-20 16:37 ECG and used 'Compare with prior' (prior = 07:30)",
+      "Opened the 2114-06-20 07:30 ECG to read its measurements and machine interpretation",
+      "Re-opened the 16:37 ECG at 6x zoom to inspect the limb leads"
+    ],
+    "data_saved_or_submitted": "None"
+  }
+}

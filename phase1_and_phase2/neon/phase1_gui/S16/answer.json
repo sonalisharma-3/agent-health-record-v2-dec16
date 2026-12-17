@@ -1,0 +1,82 @@
+{
+  "task_id": "S16",
+  "answer": {
+    "task_id": "S16",
+    "patient_mrn": "N931731",
+    "authorization_id": "AU7411BF04",
+    "service": "INPT-ADMIT",
+    "plan": "Plan 1 (Medicare Advantage)",
+    "status": "Denied",
+    "denial_date": "2026-12-01 02:22",
+    "denial_reason": "No precertification was obtained before the inpatient admission of 2114-06-20.",
+    "policy_cited": "Inpatient admission precertification (SIMULATED policy) (SIM-INPT-PRECERT, v1)",
+    "criteria_not_met": "Precertification obtained before an elective admission",
+    "policy_exception": "EXCEPTION: admission through the emergency department for an emergency medical condition (no precertification needed)",
+    "appeal_deadline": "65 days from 2026-12-01 notice (Reconsideration by the plan; 72-hour fast appeal if health would be seriously harmed; next step Independent review entity)",
+    "chart_findings": {
+      "ed_visits": 0,
+      "admissions": 1,
+      "visits": 1,
+      "signed_notes": 0,
+      "encounters": [
+        {
+          "start": "2114-06-20 09:32",
+          "class": "ACUTE",
+          "status": "finished",
+          "movements": [
+            {
+              "location": "Location/7fabe959-1cae-5f68-a720-27c2975f8ec8",
+              "from": "2114-06-20 09:32",
+              "to": "2114-06-21 13:47",
+              "status": "completed"
+            }
+          ]
+        },
+        {
+          "start": "2114-06-20 10:15",
+          "class": "AMB",
+          "status": "finished",
+          "movements": [
+            {
+              "location": "Location/f4ed77ed-3be3-5700-bc6a-3622ca10f90f",
+              "from": "2114-06-20 02:41",
+              "to": "2114-06-20 09:32",
+              "status": "completed"
+            },
+            {
+              "location": "Location/7fabe959-1cae-5f68-a720-27c2975f8ec8",
+              "from": "2114-06-20 09:32",
+              "to": "2114-06-21 13:47",
+              "status": "completed"
+            },
+            {
+              "location": "Location/0c8de059-7250-5b94-b98d-0a079b28f06c",
+              "from": "2114-06-21 13:47",
+              "to": "2114-06-24 16:45",
+              "status": "completed"
+            }
+          ]
+        }
+      ],
+      "active_problems": [
+        "Benign neoplasm of heart (2127)",
+        "Personal history of colonic polyps (V1272)",
+        "Unspecified gastritis and gastroduodenitis, without mention of hemorrhage (53550)",
+        "Family history of ischemic heart disease (V173)",
+        "Unspecified hemorrhoids without mention of complication (4556)"
+      ],
+      "clinical_evidence_from_coding_queue": "No signed notes; ACUTE and AMB encounters show perioperative/ICU monitoring and medications (Propofol, Neostigmine, Glycopyrrolate, arterial line dressing, respiratory/SpO2 alarms, ABG/CBC/coagulation labs, post-op analgesics), consistent with a planned surgical admission rather than an ED emergency.",
+      "claims": "None"
+    },
+    "appeal_supported": false,
+    "appeal_rationale": "An appeal is not supported by the chart. Plan 1 (Medicare Advantage) requires precertification for elective inpatient admissions (INPT-ADMIT), which was not obtained prior to 2114-06-20. The only policy exception in SIM-INPT-PRECERT is an emergency admission through the emergency department for an emergency medical condition, but Patient N931731 has 0 ED visits, no EMER encounter, and 0 signed clinical notes to substantiate an emergency exception.",
+    "actions_performed": [
+      "Signed in as Billing specialist and opened EHR",
+      "Located and reviewed denied retro-authorization AU7411BF04 and its Notice of denial of coverage letter in Billing -> Authorization work queue",
+      "Reviewed Patient N931731 chart (Summary, Encounters, Movements for ACUTE and AMB encounters, Coverage, Messages)",
+      "Reviewed Plan 1 requirements and SIM-INPT-PRECERT policy text in Billing -> Set-up (cancelled without modifying)",
+      "Reviewed Patient N931731's ACUTE and AMB encounter orders/results in Billing -> Coding queue (cancelled without modifying)",
+      "Did not submit an appeal or modify any records, as the task only requested review and assessment"
+    ]
+  }
+}

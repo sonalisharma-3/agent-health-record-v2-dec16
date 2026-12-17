@@ -1,0 +1,23 @@
+{
+  "task": "S13",
+  "title": "Insulin and heparin administration review",
+  "role": "pharmacist",
+  "mrn": "N931688",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s13-086360",
+  "started": "2026-12-16T03:54:56.810Z",
+  "exit": 0,
+  "seconds": 385,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 36,
+    "read_file": 18
+  },
+  "tool_calls_total": 54,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 11,
+  "experienced_count": 7,
+  "predicted_count": 4
+}

@@ -1,0 +1,30 @@
+{
+  "task": "S03",
+  "title": "Measure cardiothoracic ratio",
+  "role": "radiologist",
+  "mrn": "N931758",
+  "model": "claude-fable-5-2",
+  "branch": "gb-fable-s03-c3a682",
+  "started": "2026-12-16T05:02:43.031Z",
+  "exit": 0,
+  "seconds": 84,
+  "turns": 30,
+  "cost_usd": 0.7690089999999999,
+  "status": "completed",
+  "tool_calls": {
+    "mcp__browser__browser_navigate": 1,
+    "mcp__browser__browser_snapshot": 6,
+    "mcp__browser__browser_click": 8,
+    "mcp__browser__browser_type": 3,
+    "mcp__browser__browser_find": 3,
+    "mcp__browser__browser_take_screenshot": 5,
+    "mcp__browser__browser_resize": 1,
+    "mcp__browser__browser_mouse_drag_xy": 2
+  },
+  "tool_calls_total": 29,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 14,
+  "experienced_count": 10,
+  "predicted_count": 4
+}

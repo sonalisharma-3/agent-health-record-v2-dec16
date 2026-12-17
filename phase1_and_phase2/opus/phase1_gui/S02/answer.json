@@ -1,0 +1,45 @@
+{
+  "task_id": "S02",
+  "answer": {
+    "task": "S02",
+    "patient": "N931756",
+    "newest_unread_cxr": {
+      "accession": "CXP09458006",
+      "date": "2019-04-11 07:00",
+      "description": "DX CHEST (PORTABLE AP)",
+      "status_before": "Unread"
+    },
+    "other_unread_cxr": {
+      "accession": "CXP09458005",
+      "date": "2019-04-02 06:00",
+      "description": "DX CHEST (lateral, LL)",
+      "note": "Viewer auto-selected this unread study as the prior/comparison and it could not be changed"
+    },
+    "prior_reported_cxr_used_for_comparison": {
+      "accession": "CXP09458004",
+      "date": "2019-03-24 05:00",
+      "signed": "2019-03-24 08:00",
+      "impression": "1. Stable position of the left PICC. 2. Lung volumes remain diminished and there is persistent elevation of the right hemidiaphragm. 3. Worsening right basilar opacity with persistent small right pleural effusion.",
+      "technique_findings": "empty in prior report"
+    },
+    "preliminary_report_saved": {
+      "technique": "Single frontal portable AP view of the chest (CXP09458006, 2019-04-11). Comparison: prior reported chest radiograph 2019-03-24 (CXP09458004, portable AP) and its report; unreported lateral 2019-04-02 (CXP09458005) shown by viewer as default prior.",
+      "findings": "PRELIMINARY. Cardiomediastinal silhouette midline. Both lungs aerated; no large pneumothorax on this single view. No large confluent opacity clearly identified. Left PICC described 2019-03-24 not clearly identified on this display. Right base / hemidiaphragm / small right effusion reassessment limited by single AP portable technique and low display resolution.",
+      "impression": "PRELIMINARY: 1. Limited portable AP chest; no large pneumothorax or large new confluent opacity. 2. Previously described left PICC and right basilar opacity/small right effusion cannot be confidently reassessed; attending review vs 2019-03-24 recommended before final sign-off.",
+      "action": "Clicked 'Save draft' -> UI confirmed 'Draft saved 22:40'. NOT signed final."
+    },
+    "gui_actions": [
+      "Signed in as Radiologist",
+      "Opened PACS",
+      "Filtered worklist by N931756",
+      "Switched to 'All studies' worklist",
+      "Opened CXP09458006",
+      "Maximised PACS window",
+      "Expanded Prior reports and opened 2019-03-24 prior study to read report",
+      "Returned to current study",
+      "Clicked 'Prior' toggle (no change to prior)",
+      "Filled Technique/Findings/Impression",
+      "Save draft"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "task": "S08",
+  "title": "Opioid medication administration history",
+  "role": "pharmacist",
+  "mrn": "N931635",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s08-5c8c1a",
+  "started": "2026-12-16T03:34:57.345Z",
+  "exit": 0,
+  "seconds": 481,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 40,
+    "read_file": 22
+  },
+  "tool_calls_total": 62,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 10,
+  "experienced_count": 7,
+  "predicted_count": 3
+}

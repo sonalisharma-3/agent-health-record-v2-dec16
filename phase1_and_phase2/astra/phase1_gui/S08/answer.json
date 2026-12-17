@@ -1,0 +1,14 @@
+{
+  "task_id": "S08",
+  "answer": {
+    "patient": "N931635",
+    "opioid_administered": "Morphine sulfate",
+    "doses_given": 5,
+    "evidence": "The EHR Administrations history showed five completed morphine sulfate entries, each approximately 2.5 mg.",
+    "gui_actions": [
+      "Signed in as Pharmacist and opened the chart by exact MRN.",
+      "Reviewed Medications and the current-shift MAR.",
+      "Opened the historical Administrations list and loaded all 58 records to verify the count."
+    ]
+  }
+}

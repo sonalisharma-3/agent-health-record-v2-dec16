@@ -1,0 +1,27 @@
+{
+  "task_id": "S10",
+  "answer": {
+    "patient": "N931724",
+    "renal_function_trend": "Improving",
+    "interpretation": "Serum creatinine held at 1.3 mg/dL for two measurements, then fell to 0.9 mg/dL.",
+    "serum_creatinine_oldest_to_newest": [
+      {
+        "chart_time": "2125-06-17 01:45",
+        "mg/dL": 1.3
+      },
+      {
+        "chart_time": "2125-06-18 02:30",
+        "mg/dL": 1.3
+      },
+      {
+        "chart_time": "2125-06-19 05:20",
+        "mg/dL": 0.9
+      }
+    ],
+    "gui_actions": [
+      "Signed in as Physician",
+      "Searched EHR by exact MRN and opened the matching chart",
+      "Opened Labs and reviewed the three dated creatinine results"
+    ]
+  }
+}

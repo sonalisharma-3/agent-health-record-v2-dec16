@@ -1,0 +1,23 @@
+{
+  "task": "S09",
+  "title": "Medication administration verification",
+  "role": "nurse",
+  "mrn": "N931656",
+  "model": "gemini-4-neon-medium",
+  "branch": "gb-neon-s09-c2bd1d",
+  "started": "2026-12-16T03:36:43.540Z",
+  "exit": 0,
+  "seconds": 752,
+  "turns": 1,
+  "status": "SUCCESS",
+  "tool_calls": {
+    "call_mcp_tool": 35,
+    "read_file": 20
+  },
+  "tool_calls_total": 55,
+  "answer_parsed": true,
+  "answer_blocked": false,
+  "friction_count": 10,
+  "experienced_count": 6,
+  "predicted_count": 4
+}

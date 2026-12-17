@@ -1,0 +1,15 @@
+{
+  "task_id": "S17",
+  "answer": {
+    "status": "Booked",
+    "patient": "N931656",
+    "appointment_type": "Follow-up",
+    "start": "2026-12-16 07:00",
+    "duration_minutes": 30,
+    "location": "Clinic A",
+    "provider_field": "Pulmonary/Thoracic",
+    "reason": "Pulmonary/thoracic follow-up",
+    "actions": "Selected the earliest future slot displayed in EHR Schedule, entered the requested service in the Provider field, and retained the displayed duration and location.",
+    "verification": "No conflict warning appeared. EHR displayed “Appointment booked” and a 07:00 calendar entry for N931656. Individual clinician availability was not independently verified."
+  }
+}
